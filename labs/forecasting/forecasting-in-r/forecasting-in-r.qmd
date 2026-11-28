@@ -1,0 +1,121 @@
+---
+title: "Forecasting in R with the forecast package"
+format:
+  gfm:
+    output-file: forecasting-in-r.md
+    df-print: kable
+execute:
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    fig.width: 8
+    fig.height: 4.5
+    dpi: 110
+---
+
+**Level:** intermediate · **Time:** about 40 minutes · **Language:** R · **Data:** [`retail_sales.csv`](../../../data/retail_sales.md)
+
+**Question:** forecast daily chain sales for October to December 2025 and pick the method to trust. This is the R companion to the Python [sales forecasting lab](../sales-forecasting/sales-forecasting.ipynb), using Rob Hyndman's `forecast` package, a standard in business forecasting courses.
+
+**You will learn:** `ts` and `msts` objects for multiple seasonalities, benchmark methods (`naive`, `snaive`), `ets()`, `auto.arima()` with regressors and Fourier terms, `accuracy()` on a hold-out period, and residual checks.
+
+```{r}
+library(tidyverse)
+library(forecast)
+
+path <- "../../../data/retail_sales.csv"
+if (!file.exists(path)) path <- "https://raw.githubusercontent.com/vijayphd/analytics-labs/main/data/retail_sales.csv"
+chain <- read_csv(path) |>
+  group_by(date) |>
+  summarise(sales = sum(sales_inr) / 1e5, festival = max(festival_window), promo = mean(promo), .groups = "drop")
+
+# Two seasonal periods: weekly (7) and yearly (365.25)
+y <- msts(chain$sales, seasonal.periods = c(7, 365.25), start = c(2024, 1))
+n_test <- sum(chain$date >= as.Date("2025-10-01"))
+train <- subset(y, end = length(y) - n_test)
+test <- subset(y, start = length(y) - n_test + 1)
+c(train = length(train), test = length(test))
+```
+
+## 1. Benchmarks
+
+```{r}
+h <- length(test)
+fc_naive <- naive(train, h = h)
+fc_snaive <- snaive(ts(train, frequency = 7), h = h)
+```
+
+## 2. Exponential smoothing (ETS)
+
+`ets()` chooses the error, trend and seasonal form automatically by AIC. It handles one seasonal period, so we give it the weekly one and model log sales (`lambda = 0`).
+
+```{r}
+fit_ets <- ets(ts(train, frequency = 7), lambda = 0)
+fit_ets
+fc_ets <- forecast(fit_ets, h = h)
+```
+
+## 3. Regression with ARIMA errors
+
+`auto.arima()` with `xreg` fits a regression on known inputs (festival days, promotion share, and Fourier terms for the weekly and yearly cycles) and models what is left with ARIMA. Fourier terms are smooth sine-cosine waves; `K` sets how many pairs each season gets.
+
+```{r}
+K <- c(3, 1)
+x_train <- cbind(festival = head(chain$festival, -n_test), promo = head(chain$promo, -n_test), fourier(train, K = K))
+x_test <- cbind(festival = tail(chain$festival, n_test), promo = tail(chain$promo, n_test), fourier(train, K = K, h = h))
+fit_arima <- auto.arima(train, xreg = x_train, lambda = 0, seasonal = FALSE)
+fit_arima
+fc_arima <- forecast(fit_arima, xreg = x_test, h = h)
+```
+
+## 4. Compare on the hold-out quarter
+
+```{r}
+models <- list(naive = fc_naive, `seasonal naive` = fc_snaive, ETS = fc_ets, `regression + ARIMA errors` = fc_arima)
+map_dfr(models, \(f) as_tibble(accuracy(as.numeric(f$mean), as.numeric(test))), .id = "model") |>
+  select(model, ME, MAE, RMSE, MAPE) |>
+  arrange(MAPE) |>
+  mutate(across(where(is.double), \(x) round(x, 2)))
+```
+
+`ME` (mean error) is the bias. `accuracy()` defines errors as actual minus forecast, so a **positive** ME means the forecast is too low on average. Every method without the yearly Fourier terms under-forecasts the busy quarter.
+
+```{r}
+#| fig-height: 4.5
+tail_n <- 60
+plot_df <- tibble(date = chain$date, actual = chain$sales) |> tail(tail_n + h) |>
+  left_join(tibble(date = tail(chain$date, h), ETS = as.numeric(fc_ets$mean),
+                   `regression + ARIMA errors` = as.numeric(fc_arima$mean),
+                   lo = as.numeric(fc_arima$lower[, "80%"]), hi = as.numeric(fc_arima$upper[, "80%"])), by = "date")
+ggplot(plot_df, aes(date)) +
+  geom_ribbon(aes(ymin = lo, ymax = hi), fill = "#2b4c7e", alpha = 0.15) +
+  geom_line(aes(y = actual), colour = "black") +
+  geom_line(aes(y = ETS), colour = "#e08e45") +
+  geom_line(aes(y = `regression + ARIMA errors`), colour = "#2b4c7e", linewidth = 0.9) +
+  geom_vline(xintercept = as.Date("2025-10-01"), linetype = "dotted") +
+  labs(title = "Q4 2025: actual (black), ETS (orange), regression + ARIMA errors (blue, 80% band)", x = NULL, y = "INR lakh per day") +
+  theme_minimal(base_size = 11)
+```
+
+## 5. Check the residuals
+
+Good residuals look like noise: no autocorrelation left for the model to use. `checkresiduals()` plots them and runs a Ljung-Box test.
+
+```{r}
+#| fig-height: 5
+checkresiduals(fit_arima, test = FALSE)
+```
+
+## Takeaways
+
+- Always compare against **naive and seasonal naive** benchmarks.
+- `msts` and **Fourier terms** handle several seasonal cycles, including yearly seasonality from short histories.
+- Known future events go in as **regressors** (`xreg`), which is what lets the model anticipate Diwali.
+- Check **bias (ME)** as well as MAPE, and inspect residuals before trusting intervals.
+
+## Try next
+
+1. Try `K <- c(3, 3)` and `c(2, 0)`. How sensitive is the forecast to the number of Fourier terms?
+2. Fit `tbats(train)`, which handles multiple seasonalities without regressors. How does it compare?
+3. Use `tsCV()` for rolling-origin cross-validation of the seasonal naive method.

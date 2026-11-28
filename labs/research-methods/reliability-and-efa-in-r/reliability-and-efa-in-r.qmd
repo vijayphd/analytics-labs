@@ -1,0 +1,122 @@
+---
+title: "Reliability and exploratory factor analysis in R"
+format:
+  gfm:
+    output-file: reliability-and-efa-in-r.md
+    df-print: kable
+execute:
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    fig.width: 8
+    fig.height: 4.5
+    dpi: 110
+---
+
+**Level:** intermediate · **Time:** about 45 minutes · **Language:** R · **Data:** [`workplace_survey.csv`](../../../data/workplace_survey.md), 600 respondents, 22 Likert items
+
+**Question:** before testing any hypotheses, a survey researcher must show the scales are reliable and measure what they claim. Do the 22 items form five clean constructs?
+
+**You will learn:** Cronbach's alpha and McDonald's omega with `psych`, how alpha exposes a reverse-coded item, KMO and Bartlett's test, parallel analysis for the number of factors, and an oblique EFA with a clean loading table. The confirmatory next step (CFA, CR, AVE, HTMT, invariance, SEM) is in [sem-in-r](https://github.com/vijayphd/sem-in-r).
+
+```{r}
+library(tidyverse)
+library(psych)
+
+path <- "../../../data/workplace_survey.csv"
+if (!file.exists(path)) path <- "https://raw.githubusercontent.com/vijayphd/analytics-labs/main/data/workplace_survey.csv"
+survey <- read_csv(path)
+constructs <- list(PP = paste0("PP", 1:5), PSS = paste0("PSS", 1:4), WE = paste0("WE", 1:4),
+                   CWI = paste0("CWI", 1:4), UPB = paste0("UPB", 1:5))
+items <- unlist(constructs, use.names = FALSE)
+```
+
+## 1. Reliability, first pass
+
+```{r}
+alpha_table <- function(data) {
+  imap_dfr(constructs, \(cols, name) {
+    a <- suppressWarnings(alpha(data[cols], check.keys = FALSE))
+    tibble(construct = name, items = length(cols), alpha = a$total$raw_alpha,
+           lowest_item_total_r = min(a$item.stats$r.drop), weakest_item = rownames(a$item.stats)[which.min(a$item.stats$r.drop)])
+  }) |> mutate(across(where(is.double), \(x) round(x, 3)))
+}
+alpha_table(survey)
+```
+
+Performance pressure has a *negative* item-total correlation for `PP5`. That is the signature of a **reverse-worded item** that was not reverse-scored. `psych::alpha()` warns about this when `check.keys = FALSE`. Reverse it (6 − score on a 1-5 scale) and recompute.
+
+```{r}
+survey <- survey |> mutate(PP5 = 6 - PP5)
+alpha_table(survey)
+```
+
+`PSS4` is now the weakest item: its item-total correlation is low and supervisor-support alpha would rise without it. Check "alpha if item deleted":
+
+```{r}
+alpha(survey[constructs$PSS])$alpha.drop |> select(raw_alpha) |> round(3)
+```
+
+**Omega** is often preferred to alpha because it does not assume all items load equally:
+
+```{r}
+map_dbl(constructs, \(cols) omega(survey[cols], nfactors = 1, plot = FALSE)$omega.tot) |> round(3)
+```
+
+## 2. Is the data suitable for factor analysis?
+
+KMO above about 0.8 is good; Bartlett's test should reject the hypothesis that the items are uncorrelated.
+
+```{r}
+kmo <- KMO(survey[items])
+round(kmo$MSA, 3)
+cortest.bartlett(cor(survey[items]), n = nrow(survey))[c("chisq", "df", "p.value")]
+```
+
+## 3. How many factors?
+
+Parallel analysis compares the eigenvalues of the data with those of random data of the same size.
+
+```{r}
+#| fig-height: 4.5
+pa <- fa.parallel(survey[items], fm = "ml", fa = "fa", plot = TRUE, main = "Parallel analysis")
+pa$nfact
+```
+
+## 4. Exploratory factor analysis
+
+Maximum likelihood extraction with an **oblique** rotation (oblimin), because constructs in social science are usually correlated. Loadings below 0.30 are hidden to make the pattern readable.
+
+```{r}
+efa <- fa(survey[items], nfactors = 5, fm = "ml", rotate = "oblimin")
+loads <- unclass(efa$loadings)
+# name each factor after the construct whose items load most on it
+names_f <- apply(loads, 2, \(col) str_remove(names(which.max(abs(col))), "\\d+$"))
+colnames(loads) <- names_f
+loads <- loads[, names(constructs)]
+loads_tbl <- as_tibble(round(loads, 2), rownames = "item") |>
+  mutate(across(-item, \(x) ifelse(abs(x) < 0.30, "", sprintf("%.2f", x))),
+         communality = round(efa$communality[item], 2))
+loads_tbl
+```
+
+```{r}
+round(efa$Phi[match(names(constructs), names_f), match(names(constructs), names_f)] |> `dimnames<-`(list(names(constructs), names(constructs))), 2)
+efa$TLI; efa$RMSEA["RMSEA"]
+```
+
+Two items need a decision before the confirmatory stage. `PSS4` loads on nothing (communality near zero). `WE3` has the lowest engagement loading despite a healthy communality, which means part of what it shares is with another factor: an orthogonal (varimax) rotation shows it cross-loading on creative work involvement (see the Python [PCA and factor analysis lab](../../machine-learning/pca-and-factor-analysis/pca-and-factor-analysis.ipynb)), while the oblique rotation here absorbs some of that overlap into the WE-CWI factor correlation. Whether to drop, keep or reword such items is the researcher's call, and it must be justified in the write-up.
+
+## Takeaways
+
+- Run **reliability first**; a negative item-total correlation means a reverse-coded item.
+- Report **alpha and omega**, with "alpha if item deleted" for weak items.
+- Use **KMO**, **Bartlett** and **parallel analysis** to justify the EFA.
+- Use **oblique** rotation for correlated constructs, and resolve weak and cross-loading items before CFA.
+
+## Try next
+
+1. Drop `PSS4` and re-run the EFA. What happens to the PSS factor and the overall fit?
+2. Run `fa()` with `rotate = "varimax"` and compare the loadings. Why do they barely change here?
+3. Take the cleaned item set to [sem-in-r](https://github.com/vijayphd/sem-in-r) and run the CFA.

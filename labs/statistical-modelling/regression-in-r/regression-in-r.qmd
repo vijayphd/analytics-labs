@@ -1,0 +1,132 @@
+---
+title: "Multiple regression in R: crop yield"
+format:
+  gfm:
+    output-file: regression-in-r.md
+    df-print: kable
+execute:
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    fig.width: 8
+    fig.height: 4.5
+    dpi: 110
+---
+
+**Level:** intermediate · **Time:** about 40 minutes · **Language:** R · **Data:** [`crop_yield.csv`](../../../data/crop_yield.md)
+
+**Question:** how much do rainfall, irrigation, fertilizer and hybrid seed each contribute to yield? This is the R companion to the Python [linear regression lab](../linear-regression/linear-regression.ipynb), with the tools R users reach for: `lm()`, `broom`, `car` and `predict()`.
+
+**You will learn:** formula syntax for factors, polynomials and interactions; tidy coefficient tables; comparing nested models with an F-test; diagnostics; and prediction intervals.
+
+```{r}
+library(tidyverse)
+library(broom)
+library(car)
+
+path <- "../../../data/crop_yield.csv"
+if (!file.exists(path)) path <- "https://raw.githubusercontent.com/vijayphd/analytics-labs/main/data/crop_yield.csv"
+crops <- read_csv(path) |>
+  group_by(crop) |>
+  mutate(rain_rel = rainfall_mm / median(rainfall_mm)) |>
+  ungroup() |>
+  mutate(hybrid = as.integer(seed_type == "Hybrid"))
+```
+
+## 1. Build up the model in steps
+
+R's formula language does the work: `crop` becomes dummy variables automatically, `I(x^2)` adds a squared term, and `a:b` adds an interaction.
+
+```{r}
+m1 <- lm(yield_t_per_ha ~ rainfall_mm + irrigation_pct + fertilizer_kg_per_ha + hybrid, data = crops)
+m2 <- lm(log(yield_t_per_ha) ~ crop + rainfall_mm + irrigation_pct + fertilizer_kg_per_ha + hybrid, data = crops)
+m3 <- lm(log(yield_t_per_ha) ~ crop + I((rain_rel - 1)^2) * irrigation_pct + fertilizer_kg_per_ha +
+           I(fertilizer_kg_per_ha^2) + hybrid + avg_temp_c, data = crops)
+
+map_dfr(list(naive = m1, `+ crop, log` = m2, full = m3), glance, .id = "model") |>
+  select(model, r.squared, adj.r.squared, AIC, df) |>
+  mutate(across(where(is.double), \(x) round(x, 3)))
+```
+
+Each step adds structure the agronomy calls for, and the fit improves sharply. `m2` and `m3` share the same outcome, so we can test whether the extra terms help with an F-test on the nested models:
+
+```{r}
+anova(m2, m3)
+```
+
+## 2. The coefficient table
+
+```{r}
+tidy(m3, conf.int = TRUE) |>
+  mutate(across(where(is.double), \(x) signif(x, 3)))
+```
+
+With a log outcome, `exp(b) - 1` is the percentage effect:
+
+```{r}
+b <- coef(m3); ci <- confint(m3)
+tibble(
+  effect = c("hybrid seed", "+10 points irrigation"),
+  estimate = c(exp(b["hybrid"]) - 1, exp(10 * b["irrigation_pct"]) - 1),
+  lower = c(exp(ci["hybrid", 1]) - 1, exp(10 * ci["irrigation_pct", 1]) - 1),
+  upper = c(exp(ci["hybrid", 2]) - 1, exp(10 * ci["irrigation_pct", 2]) - 1)
+) |> mutate(across(where(is.double), scales::percent_format(0.1)))
+```
+
+## 3. Diagnostics
+
+`plot()` on an `lm` gives the four standard diagnostic plots; `car::vif()` checks multicollinearity.
+
+```{r}
+#| fig-height: 7
+par(mfrow = c(2, 2)); plot(m3, pch = 20, cex = 0.4); par(mfrow = c(1, 1))
+```
+
+```{r}
+vif(m3, type = "predictor")
+```
+
+With `type = "predictor"`, `car` groups each variable with its own square and interactions, so the values compare like for like. The last column, GVIF^(1/(2·Df)), is on the same scale as the square root of an ordinary VIF; values below about 2.2 (a VIF below 5) are no cause for concern, and all are below that here.
+
+## 4. Visualise the interaction
+
+```{r}
+grid <- expand_grid(rain_rel = seq(0.4, 1.6, by = 0.02), irrigation_pct = c(10, 80)) |>
+  mutate(crop = "Maize", fertilizer_kg_per_ha = 120, hybrid = 0, avg_temp_c = 28.5)
+grid$pred <- exp(predict(m3, newdata = grid))
+
+ggplot(grid, aes(rain_rel, pred, colour = factor(irrigation_pct))) +
+  geom_line(linewidth = 1.2) +
+  geom_vline(xintercept = 1, linetype = "dotted") +
+  scale_colour_manual(values = c(`10` = "#c0392b", `80` = "#2b4c7e"), labels = c("10% irrigated", "80% irrigated")) +
+  labs(title = "Maize: irrigation cushions a poor monsoon", x = "Rainfall relative to a typical season",
+       y = "Predicted yield (t/ha)", colour = NULL) +
+  theme_minimal(base_size = 12) + theme(legend.position = "top")
+```
+
+## 5. Prediction for one farm
+
+`interval = "confidence"` describes the average plot; `interval = "prediction"` describes one plot and is the one to use for advice.
+
+```{r}
+farm <- tibble(crop = "Rice", rain_rel = 0.7, irrigation_pct = 20, fertilizer_kg_per_ha = 100, avg_temp_c = 29, hybrid = c(0, 1))
+bind_cols(
+  seed = c("Traditional", "Hybrid"),
+  exp(predict(m3, farm, interval = "confidence")) |> as_tibble() |> rename_with(\(x) paste0("mean_", x)),
+  exp(predict(m3, farm, interval = "prediction")) |> as_tibble() |> select(-fit) |> rename_with(\(x) paste0("plot_", x))
+) |> mutate(across(where(is.double), \(x) round(x, 2)))
+```
+
+## Takeaways
+
+- R's **formula syntax** expresses factors, curves and interactions in one line.
+- `broom::tidy()` and `glance()` turn models into data frames you can compare, plot and export.
+- Compare **nested models** with `anova()`; check diagnostics and VIFs before trusting p-values.
+- Use **prediction intervals** for single cases.
+
+## Try next
+
+1. Add `state` to `m3`. Does `anova()` say it helps?
+2. Fit `m3` separately for Kharif and Rabi with `group_by(season) |> group_modify(~ tidy(lm(..., data = .x)))`.
+3. Plot the fertilizer response curve with 95% confidence bands.

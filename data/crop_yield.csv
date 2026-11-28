@@ -1,0 +1,1501 @@
+state,year,season,crop,rainfall_mm,avg_temp_c,fertilizer_kg_per_ha,irrigation_pct,seed_type,area_ha,yield_t_per_ha
+Karnataka,2021,Kharif,Maize,902.0,28.2,176.0,10.0,Traditional,1.42,3.8
+Punjab,2015,Rabi,Chickpea,547.0,21.1,224.0,16.0,Traditional,3.36,1.26
+Punjab,2018,Rabi,Chickpea,439.0,20.2,113.0,43.0,Hybrid,0.77,2.11
+Telangana,2022,Kharif,Rice,1035.0,31.1,56.0,58.0,Hybrid,1.14,4.37
+Tamil Nadu,2019,Kharif,Rice,856.0,29.2,144.0,42.0,Traditional,5.8,6.29
+Tamil Nadu,2019,Rabi,Chickpea,423.0,19.3,116.0,43.0,Hybrid,6.22,1.77
+Karnataka,2019,Kharif,Rice,1244.0,29.9,127.0,55.0,Traditional,0.41,4.66
+Andhra Pradesh,2017,Rabi,Wheat,508.0,22.9,125.0,69.0,Traditional,4.23,5.23
+Maharashtra,2021,Kharif,Groundnut,676.0,26.8,84.0,30.0,Traditional,5.72,1.83
+Andhra Pradesh,2024,Kharif,Groundnut,871.0,29.1,169.0,29.0,Traditional,7.42,2.19
+Maharashtra,2015,Kharif,Rice,1083.0,25.4,103.0,55.0,Traditional,4.68,4.31
+Andhra Pradesh,2024,Rabi,Chickpea,463.0,24.9,133.0,86.0,Traditional,3.79,1.33
+Punjab,2016,Kharif,Cotton,802.0,29.0,143.0,82.0,Traditional,5.99,2.55
+Andhra Pradesh,2024,Kharif,Rice,1716.0,27.0,95.0,81.0,Hybrid,3.21,6.56
+Telangana,2019,Kharif,Groundnut,522.0,27.6,49.0,65.0,Hybrid,3.86,2.29
+Andhra Pradesh,2021,Kharif,Rice,1339.0,28.4,145.0,39.0,Traditional,2.71,5.35
+Andhra Pradesh,2021,Rabi,Chickpea,473.0,20.2,114.0,50.0,Hybrid,0.48,1.84
+Maharashtra,2023,Kharif,Maize,631.0,30.7,82.0,41.0,Hybrid,6.73,4.8
+Punjab,2020,Kharif,Groundnut,547.0,30.2,142.0,21.0,Hybrid,5.08,2.83
+Maharashtra,2023,Kharif,Rice,1219.0,27.0,53.0,80.0,Hybrid,0.61,6.46
+Karnataka,2015,Kharif,Rice,1223.0,26.5,152.0,16.0,Traditional,0.17,4.15
+Telangana,2017,Rabi,Chickpea,545.0,23.3,112.0,32.0,Hybrid,2.53,1.82
+Tamil Nadu,2018,Rabi,Wheat,677.0,22.9,169.0,58.0,Traditional,2.0,3.88
+Andhra Pradesh,2021,Kharif,Cotton,632.0,30.6,107.0,64.0,Traditional,1.05,2.48
+Maharashtra,2022,Rabi,Wheat,314.0,22.7,97.0,44.0,Traditional,5.35,3.08
+Telangana,2017,Rabi,Chickpea,417.0,23.5,156.0,19.0,Traditional,3.89,1.62
+Telangana,2022,Kharif,Cotton,726.0,28.9,139.0,69.0,Traditional,2.5,2.32
+Maharashtra,2019,Kharif,Groundnut,128.0,28.1,138.0,30.0,Hybrid,5.21,2.08
+Telangana,2024,Kharif,Cotton,578.0,28.7,201.0,38.0,Traditional,0.51,2.3
+Andhra Pradesh,2019,Kharif,Cotton,862.0,26.6,108.0,58.0,Hybrid,1.54,2.4
+Telangana,2021,Kharif,Rice,1095.0,29.4,153.0,84.0,Traditional,0.3,6.21
+Punjab,2016,Rabi,Chickpea,454.0,23.9,169.0,25.0,Hybrid,4.02,1.55
+Andhra Pradesh,2023,Kharif,Groundnut,688.0,30.5,150.0,29.0,Hybrid,10.97,3.12
+Tamil Nadu,2015,Rabi,Wheat,182.0,21.9,130.0,71.0,Traditional,5.18,4.21
+Telangana,2023,Kharif,Cotton,887.0,29.4,136.0,12.0,Hybrid,3.3,2.05
+Andhra Pradesh,2021,Kharif,Cotton,581.0,32.0,121.0,91.0,Traditional,2.64,2.21
+Andhra Pradesh,2021,Kharif,Maize,962.0,23.7,107.0,53.0,Hybrid,3.34,4.01
+Punjab,2021,Kharif,Maize,709.0,30.5,66.0,50.0,Traditional,4.24,4.07
+Maharashtra,2022,Rabi,Chickpea,548.0,19.1,141.0,13.0,Hybrid,1.61,1.72
+Punjab,2018,Kharif,Groundnut,456.0,29.4,107.0,53.0,Traditional,1.89,2.67
+Maharashtra,2018,Kharif,Maize,822.0,27.3,140.0,36.0,Hybrid,0.77,5.03
+Telangana,2022,Rabi,Wheat,616.0,20.6,164.0,63.0,Traditional,6.96,5.27
+Telangana,2016,Kharif,Cotton,932.0,29.0,86.0,19.0,Hybrid,4.53,1.94
+Karnataka,2024,Kharif,Rice,988.0,31.4,54.0,33.0,Hybrid,1.92,4.38
+Maharashtra,2018,Kharif,Maize,698.0,28.3,47.0,35.0,Traditional,2.56,4.1
+Maharashtra,2024,Kharif,Groundnut,699.0,26.8,78.0,32.0,Hybrid,0.28,2.5
+Telangana,2020,Kharif,Groundnut,837.0,27.1,110.0,57.0,Traditional,2.78,1.93
+Punjab,2023,Kharif,Maize,439.0,26.1,99.0,67.0,Traditional,2.33,4.58
+Maharashtra,2017,Kharif,Groundnut,739.0,29.0,90.0,37.0,Hybrid,1.05,2.43
+Andhra Pradesh,2023,Rabi,Wheat,469.0,22.7,157.0,24.0,Hybrid,4.76,5.4
+Tamil Nadu,2020,Kharif,Groundnut,619.0,31.2,75.0,43.0,Hybrid,0.69,2.65
+Telangana,2021,Kharif,Groundnut,781.0,29.2,123.0,19.0,Hybrid,4.65,2.22
+Maharashtra,2024,Rabi,Wheat,584.0,22.6,106.0,48.0,Traditional,3.17,4.61
+Karnataka,2015,Rabi,Wheat,356.0,23.3,127.0,33.0,Traditional,2.08,3.54
+Karnataka,2023,Rabi,Wheat,393.0,24.4,128.0,21.0,Hybrid,4.46,4.53
+Tamil Nadu,2016,Kharif,Groundnut,199.0,28.5,150.0,79.0,Traditional,0.08,2.75
+Andhra Pradesh,2022,Kharif,Cotton,866.0,28.4,167.0,34.0,Hybrid,2.97,2.65
+Andhra Pradesh,2024,Kharif,Groundnut,408.0,32.0,69.0,22.0,Hybrid,3.41,2.01
+Andhra Pradesh,2017,Rabi,Chickpea,279.0,20.7,117.0,48.0,Hybrid,4.11,1.74
+Telangana,2016,Kharif,Rice,626.0,32.1,97.0,69.0,Traditional,4.33,4.32
+Maharashtra,2021,Kharif,Cotton,629.0,27.0,86.0,6.0,Traditional,0.86,2.07
+Punjab,2024,Rabi,Wheat,532.0,18.8,162.0,30.0,Hybrid,1.84,4.93
+Karnataka,2017,Kharif,Groundnut,536.0,29.5,99.0,72.0,Traditional,2.6,2.28
+Andhra Pradesh,2015,Rabi,Wheat,467.0,23.6,80.0,44.0,Traditional,3.25,4.0
+Maharashtra,2015,Kharif,Groundnut,582.0,28.7,137.0,66.0,Hybrid,3.02,3.65
+Telangana,2024,Kharif,Groundnut,615.0,28.4,120.0,14.0,Traditional,2.5,1.9
+Andhra Pradesh,2020,Rabi,Wheat,501.0,20.4,160.0,72.0,Traditional,0.22,4.54
+Telangana,2016,Rabi,Chickpea,585.0,19.6,75.0,29.0,Traditional,0.28,1.07
+Maharashtra,2018,Kharif,Maize,514.0,29.2,134.0,33.0,Hybrid,2.83,4.4
+Andhra Pradesh,2018,Rabi,Chickpea,412.0,22.7,104.0,70.0,Traditional,2.57,1.62
+Telangana,2015,Rabi,Chickpea,461.0,22.2,126.0,44.0,Hybrid,2.26,1.75
+Maharashtra,2017,Kharif,Cotton,902.0,28.0,158.0,51.0,Traditional,1.38,2.07
+Maharashtra,2017,Kharif,Groundnut,827.0,28.1,152.0,26.0,Hybrid,1.47,2.52
+Andhra Pradesh,2021,Kharif,Groundnut,512.0,27.4,126.0,83.0,Hybrid,3.86,3.24
+Tamil Nadu,2020,Kharif,Maize,958.0,29.5,73.0,49.0,Traditional,3.32,3.68
+Maharashtra,2020,Kharif,Groundnut,629.0,26.5,26.0,62.0,Hybrid,2.92,2.07
+Punjab,2022,Kharif,Cotton,901.0,30.7,82.0,59.0,Traditional,0.97,1.86
+Maharashtra,2017,Rabi,Wheat,244.0,24.6,175.0,35.0,Hybrid,5.45,4.4
+Karnataka,2015,Kharif,Groundnut,651.0,31.4,155.0,68.0,Traditional,1.9,2.13
+Telangana,2021,Rabi,Chickpea,396.0,24.7,158.0,47.0,Traditional,2.85,1.41
+Tamil Nadu,2022,Kharif,Rice,1213.0,29.9,113.0,74.0,Traditional,3.12,5.62
+Telangana,2020,Kharif,Cotton,924.0,30.3,138.0,35.0,Traditional,2.26,1.66
+Punjab,2021,Kharif,Cotton,440.0,27.1,111.0,45.0,Traditional,1.25,1.62
+Andhra Pradesh,2022,Rabi,Chickpea,275.0,21.5,113.0,66.0,Traditional,2.22,1.56
+Tamil Nadu,2019,Kharif,Groundnut,628.0,26.9,195.0,60.0,Hybrid,2.66,2.89
+Karnataka,2017,Kharif,Groundnut,723.0,29.6,64.0,28.0,Hybrid,4.53,2.17
+Telangana,2023,Kharif,Groundnut,1109.0,30.7,120.0,85.0,Traditional,2.9,1.85
+Maharashtra,2017,Rabi,Wheat,608.0,24.4,129.0,21.0,Hybrid,1.84,4.46
+Maharashtra,2024,Rabi,Wheat,307.0,22.8,177.0,72.0,Hybrid,1.05,5.42
+Karnataka,2015,Kharif,Groundnut,456.0,29.8,32.0,62.0,Traditional,1.69,2.07
+Tamil Nadu,2016,Kharif,Rice,1576.0,27.3,150.0,59.0,Traditional,3.62,5.36
+Andhra Pradesh,2020,Rabi,Chickpea,312.0,19.5,16.0,75.0,Traditional,4.04,1.3
+Tamil Nadu,2018,Kharif,Groundnut,373.0,28.3,121.0,46.0,Traditional,4.55,2.5
+Andhra Pradesh,2016,Kharif,Cotton,699.0,28.4,72.0,27.0,Traditional,9.37,1.96
+Tamil Nadu,2015,Kharif,Cotton,829.0,33.0,88.0,56.0,Hybrid,3.28,2.34
+Andhra Pradesh,2019,Kharif,Maize,965.0,28.5,103.0,28.0,Hybrid,1.13,4.06
+Telangana,2016,Rabi,Wheat,447.0,22.2,92.0,21.0,Traditional,3.46,3.97
+Karnataka,2016,Rabi,Chickpea,471.0,22.8,76.0,27.0,Hybrid,2.13,1.83
+Telangana,2017,Rabi,Chickpea,407.0,25.8,132.0,80.0,Traditional,1.16,1.39
+Maharashtra,2016,Kharif,Cotton,506.0,27.6,105.0,29.0,Hybrid,3.87,2.15
+Telangana,2022,Rabi,Wheat,372.0,22.7,157.0,62.0,Hybrid,3.93,5.68
+Punjab,2018,Rabi,Wheat,451.0,22.4,165.0,89.0,Hybrid,1.3,5.02
+Telangana,2019,Rabi,Wheat,635.0,23.5,196.0,17.0,Hybrid,5.22,3.84
+Andhra Pradesh,2024,Kharif,Rice,1214.0,29.9,99.0,56.0,Traditional,1.09,5.33
+Karnataka,2016,Rabi,Chickpea,146.0,20.8,94.0,25.0,Hybrid,1.63,1.48
+Punjab,2017,Kharif,Maize,919.0,27.3,130.0,23.0,Hybrid,0.79,5.46
+Karnataka,2020,Rabi,Chickpea,381.0,22.3,128.0,49.0,Traditional,5.19,1.32
+Maharashtra,2023,Kharif,Maize,642.0,30.2,101.0,78.0,Hybrid,6.32,5.01
+Andhra Pradesh,2024,Rabi,Wheat,567.0,20.8,96.0,58.0,Hybrid,5.22,5.45
+Punjab,2024,Kharif,Rice,1580.0,28.0,130.0,60.0,Traditional,2.49,4.5
+Punjab,2021,Rabi,Wheat,519.0,20.6,111.0,37.0,Hybrid,4.0,5.29
+Tamil Nadu,2024,Rabi,Chickpea,244.0,21.3,119.0,58.0,Hybrid,1.28,1.98
+Telangana,2023,Kharif,Maize,1125.0,28.2,114.0,88.0,Traditional,3.93,4.44
+Maharashtra,2016,Rabi,Chickpea,293.0,21.8,72.0,58.0,Hybrid,3.24,1.79
+Karnataka,2023,Kharif,Maize,660.0,28.7,37.0,69.0,Traditional,1.84,4.45
+Karnataka,2019,Rabi,Wheat,434.0,23.8,95.0,9.0,Traditional,2.25,3.77
+Karnataka,2019,Kharif,Maize,1120.0,30.7,70.0,9.0,Traditional,5.85,2.83
+Karnataka,2022,Kharif,Groundnut,771.0,27.7,95.0,53.0,Traditional,4.26,2.34
+Telangana,2023,Kharif,Rice,1461.0,29.4,144.0,76.0,Traditional,4.52,5.16
+Maharashtra,2021,Rabi,Wheat,316.0,24.0,107.0,49.0,Hybrid,1.05,4.49
+Telangana,2023,Kharif,Maize,576.0,29.4,128.0,28.0,Traditional,9.54,4.32
+Telangana,2015,Rabi,Chickpea,319.0,24.7,173.0,38.0,Traditional,2.83,1.36
+Andhra Pradesh,2023,Kharif,Groundnut,487.0,28.5,180.0,46.0,Traditional,0.98,2.23
+Tamil Nadu,2024,Rabi,Chickpea,493.0,26.4,69.0,75.0,Traditional,5.83,1.14
+Karnataka,2023,Kharif,Cotton,462.0,31.1,108.0,47.0,Hybrid,1.45,2.08
+Karnataka,2016,Rabi,Chickpea,499.0,24.7,101.0,44.0,Traditional,3.81,1.6
+Maharashtra,2023,Rabi,Wheat,284.0,20.3,113.0,4.0,Traditional,2.26,3.92
+Tamil Nadu,2023,Rabi,Wheat,358.0,22.2,102.0,24.0,Traditional,1.8,4.24
+Maharashtra,2017,Rabi,Wheat,554.0,24.6,104.0,45.0,Hybrid,2.01,4.12
+Telangana,2015,Kharif,Maize,808.0,26.6,136.0,28.0,Traditional,2.18,3.95
+Maharashtra,2017,Rabi,Chickpea,532.0,24.8,71.0,3.0,Hybrid,4.19,1.49
+Punjab,2023,Kharif,Groundnut,835.0,27.6,176.0,48.0,Hybrid,3.66,2.5
+Punjab,2022,Rabi,Chickpea,288.0,23.8,142.0,36.0,Traditional,1.06,1.25
+Andhra Pradesh,2015,Rabi,Chickpea,318.0,18.8,138.0,13.0,Traditional,2.06,1.21
+Tamil Nadu,2017,Kharif,Maize,769.0,29.9,67.0,97.0,Traditional,3.97,4.7
+Andhra Pradesh,2020,Kharif,Cotton,478.0,25.6,152.0,55.0,Hybrid,1.58,2.22
+Maharashtra,2018,Rabi,Wheat,316.0,20.3,115.0,22.0,Traditional,3.54,4.29
+Tamil Nadu,2019,Kharif,Cotton,711.0,29.0,162.0,55.0,Traditional,1.1,2.52
+Maharashtra,2017,Kharif,Groundnut,293.0,25.9,83.0,88.0,Hybrid,1.79,2.96
+Maharashtra,2018,Rabi,Wheat,578.0,21.6,107.0,29.0,Traditional,2.32,3.97
+Telangana,2019,Rabi,Wheat,404.0,19.7,81.0,53.0,Hybrid,4.98,4.73
+Karnataka,2020,Kharif,Maize,775.0,29.4,100.0,39.0,Traditional,7.65,3.8
+Tamil Nadu,2022,Kharif,Rice,1237.0,28.9,80.0,30.0,Traditional,4.96,4.52
+Andhra Pradesh,2019,Kharif,Maize,655.0,29.2,128.0,62.0,Hybrid,0.82,4.96
+Karnataka,2024,Kharif,Cotton,527.0,28.1,89.0,54.0,Hybrid,1.89,2.18
+Tamil Nadu,2021,Rabi,Chickpea,478.0,17.8,103.0,34.0,Hybrid,2.15,1.72
+Tamil Nadu,2024,Kharif,Groundnut,725.0,28.6,158.0,23.0,Traditional,2.55,1.86
+Karnataka,2021,Kharif,Groundnut,159.0,32.0,49.0,81.0,Hybrid,0.74,2.09
+Tamil Nadu,2020,Kharif,Cotton,826.0,28.7,141.0,44.0,Traditional,6.55,2.15
+Karnataka,2022,Rabi,Wheat,360.0,20.4,87.0,44.0,Traditional,1.22,4.52
+Andhra Pradesh,2022,Kharif,Rice,1116.0,30.1,188.0,90.0,Hybrid,2.83,6.13
+Maharashtra,2019,Rabi,Wheat,298.0,24.2,179.0,24.0,Traditional,6.51,4.38
+Telangana,2017,Kharif,Cotton,1170.0,27.9,149.0,58.0,Traditional,6.9,1.93
+Andhra Pradesh,2020,Kharif,Groundnut,324.0,29.2,212.0,41.0,Traditional,0.86,2.02
+Tamil Nadu,2016,Rabi,Chickpea,430.0,25.9,122.0,22.0,Traditional,6.47,1.12
+Maharashtra,2016,Rabi,Chickpea,430.0,23.7,85.0,73.0,Hybrid,5.93,1.8
+Tamil Nadu,2022,Rabi,Wheat,266.0,27.3,145.0,39.0,Traditional,3.97,3.14
+Maharashtra,2020,Rabi,Wheat,527.0,22.5,196.0,53.0,Hybrid,3.2,5.24
+Karnataka,2024,Rabi,Chickpea,394.0,23.1,124.0,40.0,Hybrid,1.63,1.52
+Telangana,2020,Rabi,Wheat,482.0,21.8,108.0,61.0,Traditional,0.38,4.86
+Maharashtra,2023,Kharif,Rice,1141.0,27.6,178.0,85.0,Traditional,2.01,5.37
+Karnataka,2021,Kharif,Rice,1336.0,27.6,50.0,88.0,Hybrid,3.22,5.28
+Telangana,2017,Kharif,Maize,738.0,27.3,127.0,20.0,Traditional,3.33,3.34
+Punjab,2023,Kharif,Maize,658.0,30.7,85.0,63.0,Hybrid,6.13,4.93
+Karnataka,2024,Kharif,Maize,834.0,28.9,136.0,37.0,Traditional,1.74,4.83
+Tamil Nadu,2018,Rabi,Chickpea,598.0,21.4,153.0,27.0,Traditional,3.68,1.3
+Maharashtra,2016,Kharif,Maize,889.0,30.5,96.0,67.0,Traditional,1.49,4.73
+Tamil Nadu,2017,Kharif,Groundnut,353.0,28.2,152.0,46.0,Traditional,4.76,2.28
+Karnataka,2021,Rabi,Chickpea,491.0,22.1,79.0,34.0,Traditional,0.57,1.23
+Karnataka,2018,Kharif,Cotton,931.0,27.1,126.0,28.0,Hybrid,2.29,2.38
+Andhra Pradesh,2020,Rabi,Wheat,410.0,23.8,134.0,58.0,Hybrid,1.34,6.02
+Telangana,2016,Kharif,Rice,1565.0,30.7,84.0,34.0,Traditional,1.82,3.62
+Maharashtra,2018,Kharif,Maize,803.0,32.2,134.0,29.0,Traditional,0.12,3.65
+Maharashtra,2020,Kharif,Maize,350.0,28.0,78.0,16.0,Hybrid,5.81,4.61
+Andhra Pradesh,2017,Rabi,Chickpea,580.0,23.0,125.0,6.0,Traditional,4.68,1.37
+Maharashtra,2022,Rabi,Wheat,420.0,21.3,47.0,59.0,Traditional,1.94,4.69
+Punjab,2022,Kharif,Rice,926.0,27.7,130.0,67.0,Traditional,5.81,5.52
+Punjab,2018,Rabi,Wheat,549.0,21.0,156.0,51.0,Hybrid,1.93,5.81
+Punjab,2016,Kharif,Maize,508.0,28.7,70.0,29.0,Hybrid,2.11,4.81
+Tamil Nadu,2016,Rabi,Chickpea,504.0,22.6,69.0,12.0,Traditional,2.11,1.28
+Telangana,2015,Rabi,Chickpea,410.0,23.7,125.0,58.0,Hybrid,2.3,1.66
+Tamil Nadu,2022,Kharif,Cotton,848.0,29.4,125.0,73.0,Hybrid,2.23,2.76
+Tamil Nadu,2024,Kharif,Maize,989.0,29.9,151.0,28.0,Traditional,1.17,3.72
+Maharashtra,2024,Rabi,Chickpea,327.0,22.6,151.0,47.0,Traditional,2.11,1.61
+Andhra Pradesh,2023,Kharif,Maize,1043.0,28.1,150.0,62.0,Hybrid,4.47,5.36
+Telangana,2022,Rabi,Chickpea,252.0,23.7,111.0,3.0,Hybrid,1.93,1.65
+Punjab,2017,Rabi,Wheat,221.0,22.3,130.0,38.0,Traditional,4.84,4.24
+Maharashtra,2019,Kharif,Maize,954.0,28.9,73.0,40.0,Traditional,2.36,3.7
+Andhra Pradesh,2018,Rabi,Chickpea,582.0,23.5,108.0,14.0,Hybrid,3.79,1.66
+Karnataka,2018,Kharif,Rice,1556.0,31.9,161.0,40.0,Hybrid,0.71,4.81
+Andhra Pradesh,2022,Kharif,Groundnut,747.0,30.0,159.0,48.0,Traditional,2.84,1.76
+Karnataka,2016,Kharif,Cotton,1022.0,31.1,130.0,55.0,Traditional,1.61,1.77
+Telangana,2016,Rabi,Wheat,694.0,18.1,35.0,21.0,Hybrid,2.79,3.73
+Punjab,2016,Rabi,Wheat,406.0,19.3,154.0,25.0,Hybrid,0.87,4.99
+Andhra Pradesh,2017,Kharif,Cotton,617.0,28.5,121.0,72.0,Traditional,2.83,2.03
+Punjab,2022,Kharif,Rice,1518.0,30.8,119.0,11.0,Traditional,6.09,4.16
+Tamil Nadu,2016,Kharif,Rice,964.0,31.2,131.0,44.0,Traditional,3.46,4.79
+Karnataka,2023,Kharif,Maize,763.0,28.3,142.0,30.0,Traditional,3.72,4.23
+Andhra Pradesh,2017,Rabi,Chickpea,275.0,20.0,94.0,69.0,Traditional,1.47,1.47
+Karnataka,2015,Rabi,Wheat,616.0,20.7,110.0,22.0,Traditional,3.88,3.42
+Andhra Pradesh,2017,Kharif,Maize,538.0,30.7,113.0,22.0,Traditional,2.68,4.21
+Telangana,2019,Rabi,Wheat,220.0,24.4,183.0,51.0,Hybrid,0.73,4.79
+Andhra Pradesh,2024,Rabi,Chickpea,401.0,21.9,133.0,57.0,Traditional,2.93,1.77
+Punjab,2023,Rabi,Chickpea,503.0,20.2,89.0,42.0,Hybrid,2.5,1.78
+Punjab,2020,Rabi,Chickpea,361.0,24.0,111.0,59.0,Traditional,4.1,1.64
+Punjab,2015,Kharif,Cotton,485.0,29.1,179.0,52.0,Hybrid,2.51,2.37
+Karnataka,2021,Kharif,Rice,1922.0,28.3,141.0,29.0,Traditional,3.5,4.16
+Karnataka,2022,Kharif,Maize,532.0,28.0,60.0,88.0,Hybrid,0.24,5.91
+Maharashtra,2018,Kharif,Cotton,681.0,29.1,140.0,17.0,Hybrid,2.23,2.38
+Maharashtra,2022,Rabi,Chickpea,350.0,20.3,66.0,72.0,Traditional,4.0,1.26
+Karnataka,2017,Kharif,Groundnut,486.0,27.8,107.0,75.0,Traditional,2.63,2.62
+Karnataka,2021,Rabi,Wheat,431.0,22.0,173.0,29.0,Hybrid,7.05,5.87
+Tamil Nadu,2023,Rabi,Chickpea,347.0,23.0,111.0,75.0,Hybrid,1.06,1.65
+Karnataka,2015,Kharif,Rice,898.0,29.8,145.0,81.0,Traditional,1.65,6.38
+Tamil Nadu,2021,Rabi,Wheat,366.0,25.9,190.0,31.0,Hybrid,1.86,4.26
+Tamil Nadu,2015,Rabi,Chickpea,443.0,20.1,135.0,20.0,Hybrid,2.11,1.62
+Telangana,2022,Rabi,Wheat,498.0,23.2,74.0,83.0,Hybrid,0.33,5.62
+Tamil Nadu,2018,Kharif,Groundnut,491.0,30.1,131.0,62.0,Traditional,0.96,2.06
+Andhra Pradesh,2020,Kharif,Cotton,226.0,28.1,107.0,52.0,Hybrid,2.55,2.15
+Maharashtra,2022,Rabi,Wheat,324.0,21.7,98.0,44.0,Traditional,1.19,4.73
+Karnataka,2016,Rabi,Wheat,199.0,24.9,106.0,51.0,Traditional,0.97,3.84
+Karnataka,2021,Rabi,Wheat,450.0,23.3,128.0,27.0,Hybrid,3.52,4.18
+Tamil Nadu,2021,Rabi,Wheat,463.0,22.2,79.0,53.0,Traditional,4.17,4.43
+Karnataka,2024,Rabi,Chickpea,265.0,21.8,78.0,33.0,Traditional,1.11,1.59
+Punjab,2023,Kharif,Maize,669.0,28.2,110.0,54.0,Traditional,7.13,5.17
+Punjab,2024,Kharif,Maize,1005.0,27.7,90.0,74.0,Traditional,3.84,4.55
+Tamil Nadu,2018,Rabi,Chickpea,398.0,23.1,121.0,28.0,Hybrid,0.31,1.36
+Punjab,2021,Kharif,Rice,1063.0,32.0,102.0,59.0,Traditional,1.15,4.7
+Andhra Pradesh,2023,Kharif,Rice,922.0,26.2,100.0,10.0,Traditional,1.27,4.47
+Tamil Nadu,2017,Rabi,Wheat,456.0,22.0,108.0,50.0,Traditional,5.03,4.35
+Tamil Nadu,2020,Rabi,Wheat,477.0,20.2,91.0,44.0,Traditional,16.64,4.22
+Andhra Pradesh,2023,Kharif,Rice,868.0,27.7,197.0,42.0,Traditional,0.95,5.54
+Punjab,2019,Rabi,Chickpea,529.0,23.9,225.0,28.0,Traditional,0.72,1.53
+Maharashtra,2021,Kharif,Maize,599.0,29.0,175.0,38.0,Traditional,2.85,4.33
+Telangana,2017,Kharif,Groundnut,129.0,29.6,143.0,83.0,Traditional,2.05,2.09
+Andhra Pradesh,2019,Rabi,Chickpea,409.0,21.6,171.0,20.0,Hybrid,1.92,1.82
+Telangana,2020,Kharif,Rice,1307.0,31.8,0.0,53.0,Traditional,5.31,4.74
+Andhra Pradesh,2021,Kharif,Cotton,794.0,28.3,90.0,16.0,Hybrid,0.84,2.89
+Karnataka,2017,Kharif,Groundnut,599.0,28.3,51.0,26.0,Hybrid,2.89,2.53
+Telangana,2021,Rabi,Chickpea,381.0,22.8,142.0,45.0,Hybrid,0.32,1.64
+Andhra Pradesh,2017,Kharif,Cotton,539.0,27.4,161.0,48.0,Traditional,0.58,2.02
+Maharashtra,2017,Rabi,Chickpea,367.0,21.2,123.0,36.0,Hybrid,2.87,1.51
+Telangana,2018,Rabi,Wheat,448.0,21.7,136.0,32.0,Hybrid,4.89,5.86
+Andhra Pradesh,2020,Rabi,Wheat,390.0,22.5,102.0,23.0,Hybrid,0.93,5.43
+Karnataka,2023,Rabi,Wheat,514.0,21.6,117.0,76.0,Hybrid,7.62,5.05
+Maharashtra,2023,Rabi,Wheat,492.0,25.6,92.0,55.0,Hybrid,1.72,4.74
+Karnataka,2017,Kharif,Groundnut,659.0,27.2,82.0,11.0,Hybrid,7.63,2.51
+Andhra Pradesh,2020,Kharif,Rice,1399.0,30.5,74.0,59.0,Hybrid,1.49,6.26
+Andhra Pradesh,2019,Rabi,Wheat,514.0,21.5,181.0,42.0,Hybrid,0.7,5.14
+Karnataka,2015,Kharif,Groundnut,850.0,29.9,127.0,63.0,Hybrid,3.78,2.85
+Telangana,2024,Kharif,Groundnut,536.0,29.4,99.0,31.0,Traditional,4.33,2.04
+Andhra Pradesh,2017,Rabi,Chickpea,343.0,23.1,164.0,59.0,Hybrid,3.02,1.48
+Andhra Pradesh,2023,Kharif,Cotton,858.0,29.3,158.0,70.0,Traditional,9.95,2.46
+Punjab,2018,Kharif,Rice,993.0,27.6,144.0,53.0,Traditional,0.65,5.05
+Tamil Nadu,2023,Kharif,Rice,1702.0,31.6,50.0,53.0,Traditional,2.21,4.39
+Maharashtra,2020,Kharif,Maize,923.0,27.3,121.0,95.0,Traditional,2.27,4.81
+Punjab,2016,Rabi,Wheat,616.0,17.9,132.0,55.0,Traditional,0.36,3.61
+Karnataka,2017,Kharif,Rice,2078.0,28.1,116.0,9.0,Hybrid,3.88,4.56
+Karnataka,2022,Kharif,Cotton,680.0,28.2,56.0,60.0,Traditional,1.2,2.34
+Tamil Nadu,2022,Kharif,Cotton,973.0,29.5,101.0,41.0,Hybrid,2.41,2.44
+Tamil Nadu,2020,Kharif,Cotton,612.0,29.7,46.0,24.0,Traditional,2.3,1.84
+Andhra Pradesh,2015,Rabi,Chickpea,456.0,23.0,153.0,82.0,Traditional,3.24,1.53
+Tamil Nadu,2019,Rabi,Wheat,395.0,22.4,138.0,71.0,Traditional,1.56,4.48
+Punjab,2021,Kharif,Rice,1141.0,32.9,86.0,21.0,Traditional,1.95,3.87
+Maharashtra,2020,Rabi,Wheat,356.0,21.0,149.0,28.0,Traditional,4.84,4.25
+Telangana,2023,Kharif,Groundnut,530.0,29.1,28.0,21.0,Traditional,0.44,1.59
+Maharashtra,2015,Kharif,Rice,1752.0,29.5,116.0,27.0,Hybrid,3.65,5.32
+Tamil Nadu,2020,Kharif,Groundnut,715.0,27.2,96.0,54.0,Traditional,3.53,2.25
+Telangana,2019,Rabi,Wheat,391.0,24.2,180.0,46.0,Hybrid,6.14,4.81
+Tamil Nadu,2017,Kharif,Groundnut,655.0,28.8,101.0,66.0,Hybrid,2.66,2.57
+Punjab,2022,Kharif,Rice,1307.0,25.0,140.0,33.0,Traditional,1.09,4.17
+Maharashtra,2021,Rabi,Chickpea,425.0,23.1,155.0,68.0,Traditional,1.83,1.95
+Andhra Pradesh,2017,Rabi,Wheat,587.0,22.3,102.0,19.0,Hybrid,1.2,4.32
+Karnataka,2021,Kharif,Maize,946.0,28.6,69.0,22.0,Traditional,1.8,3.48
+Andhra Pradesh,2018,Kharif,Rice,1584.0,29.9,39.0,12.0,Traditional,0.19,3.87
+Punjab,2016,Kharif,Groundnut,641.0,27.3,159.0,46.0,Traditional,2.01,2.0
+Andhra Pradesh,2022,Rabi,Wheat,506.0,20.9,89.0,3.0,Traditional,3.17,4.11
+Andhra Pradesh,2018,Kharif,Groundnut,454.0,30.1,122.0,39.0,Hybrid,3.77,2.54
+Telangana,2015,Rabi,Chickpea,323.0,24.7,129.0,58.0,Hybrid,1.91,1.81
+Telangana,2022,Kharif,Groundnut,618.0,32.0,135.0,47.0,Traditional,2.02,1.83
+Tamil Nadu,2020,Rabi,Wheat,662.0,18.2,51.0,39.0,Traditional,1.53,4.24
+Andhra Pradesh,2020,Rabi,Chickpea,260.0,20.2,111.0,35.0,Hybrid,4.51,1.7
+Andhra Pradesh,2023,Kharif,Groundnut,96.0,28.8,115.0,15.0,Traditional,2.31,1.83
+Tamil Nadu,2021,Kharif,Groundnut,293.0,28.8,70.0,25.0,Hybrid,2.27,2.24
+Karnataka,2015,Rabi,Wheat,396.0,19.7,173.0,35.0,Traditional,6.33,4.4
+Andhra Pradesh,2018,Kharif,Groundnut,598.0,29.6,158.0,24.0,Traditional,1.57,2.23
+Punjab,2015,Kharif,Groundnut,844.0,31.3,143.0,27.0,Hybrid,3.3,2.34
+Maharashtra,2021,Kharif,Rice,1289.0,30.0,101.0,40.0,Hybrid,2.75,4.97
+Tamil Nadu,2020,Kharif,Cotton,1014.0,30.4,158.0,23.0,Hybrid,1.3,2.09
+Tamil Nadu,2020,Kharif,Groundnut,770.0,27.5,138.0,90.0,Traditional,6.03,2.34
+Andhra Pradesh,2018,Kharif,Cotton,101.0,23.2,37.0,49.0,Traditional,6.55,1.28
+Andhra Pradesh,2021,Kharif,Maize,1004.0,27.5,118.0,49.0,Hybrid,0.46,4.59
+Punjab,2024,Kharif,Cotton,930.0,29.7,113.0,68.0,Traditional,9.99,2.17
+Telangana,2018,Rabi,Chickpea,373.0,24.6,71.0,93.0,Traditional,0.83,1.67
+Karnataka,2018,Kharif,Cotton,543.0,30.1,60.0,44.0,Hybrid,2.54,2.38
+Karnataka,2020,Rabi,Wheat,498.0,22.3,137.0,37.0,Hybrid,0.68,4.32
+Tamil Nadu,2016,Kharif,Groundnut,744.0,31.2,141.0,38.0,Traditional,1.49,2.57
+Tamil Nadu,2019,Rabi,Chickpea,278.0,20.0,123.0,40.0,Traditional,0.36,1.3
+Telangana,2016,Rabi,Wheat,496.0,20.4,172.0,26.0,Traditional,11.9,5.2
+Tamil Nadu,2019,Rabi,Chickpea,133.0,23.4,105.0,54.0,Traditional,1.18,1.53
+Andhra Pradesh,2018,Rabi,Wheat,627.0,22.1,135.0,5.0,Hybrid,1.51,4.09
+Tamil Nadu,2018,Kharif,Cotton,732.0,29.6,198.0,42.0,Traditional,1.52,2.05
+Maharashtra,2016,Rabi,Chickpea,434.0,23.3,185.0,44.0,Traditional,0.57,1.95
+Maharashtra,2020,Kharif,Rice,1232.0,31.0,76.0,14.0,Traditional,3.57,4.04
+Karnataka,2018,Rabi,Chickpea,299.0,23.0,142.0,47.0,Traditional,0.65,1.47
+Punjab,2023,Kharif,Maize,982.0,29.2,80.0,51.0,Hybrid,2.53,4.29
+Andhra Pradesh,2020,Rabi,Chickpea,399.0,23.2,104.0,17.0,Traditional,3.52,1.46
+Maharashtra,2019,Rabi,Wheat,310.0,22.2,103.0,78.0,Hybrid,2.71,6.44
+Punjab,2021,Kharif,Groundnut,370.0,28.1,64.0,28.0,Hybrid,1.76,2.06
+Telangana,2019,Kharif,Groundnut,611.0,29.8,109.0,9.0,Hybrid,3.02,2.59
+Andhra Pradesh,2024,Rabi,Wheat,377.0,21.1,161.0,31.0,Hybrid,2.92,5.0
+Telangana,2019,Kharif,Groundnut,782.0,27.5,140.0,53.0,Traditional,3.15,2.08
+Karnataka,2019,Kharif,Maize,100.0,30.7,124.0,45.0,Traditional,1.07,3.18
+Maharashtra,2017,Kharif,Maize,669.0,29.2,134.0,36.0,Hybrid,0.82,4.86
+Tamil Nadu,2015,Kharif,Groundnut,716.0,26.6,162.0,35.0,Hybrid,3.35,2.55
+Karnataka,2018,Rabi,Wheat,678.0,22.4,83.0,23.0,Traditional,1.59,4.0
+Telangana,2015,Rabi,Chickpea,497.0,18.4,142.0,51.0,Hybrid,2.34,1.67
+Maharashtra,2019,Rabi,Wheat,527.0,23.9,97.0,53.0,Traditional,0.5,4.3
+Punjab,2021,Rabi,Wheat,386.0,23.3,171.0,28.0,Hybrid,3.09,6.05
+Punjab,2020,Kharif,Rice,746.0,29.4,149.0,67.0,Hybrid,0.57,6.51
+Telangana,2023,Kharif,Cotton,530.0,28.3,59.0,63.0,Traditional,1.39,1.89
+Telangana,2020,Kharif,Maize,264.0,27.0,160.0,12.0,Hybrid,8.44,3.42
+Telangana,2022,Kharif,Maize,609.0,29.3,67.0,71.0,Hybrid,2.54,4.7
+Maharashtra,2021,Kharif,Maize,615.0,27.9,77.0,23.0,Traditional,2.71,4.01
+Maharashtra,2017,Kharif,Maize,380.0,30.7,102.0,10.0,Hybrid,3.18,4.38
+Telangana,2017,Kharif,Maize,539.0,30.3,66.0,51.0,Hybrid,1.65,4.47
+Maharashtra,2023,Kharif,Maize,565.0,26.0,107.0,51.0,Traditional,1.75,4.37
+Karnataka,2020,Kharif,Maize,683.0,30.1,174.0,31.0,Hybrid,7.22,4.83
+Punjab,2022,Kharif,Maize,649.0,26.0,138.0,92.0,Traditional,6.74,4.55
+Maharashtra,2019,Rabi,Chickpea,503.0,24.3,147.0,9.0,Hybrid,1.43,1.36
+Tamil Nadu,2016,Kharif,Cotton,509.0,31.2,131.0,57.0,Hybrid,1.79,2.5
+Tamil Nadu,2022,Rabi,Chickpea,466.0,20.2,45.0,32.0,Hybrid,3.41,1.73
+Punjab,2023,Kharif,Groundnut,613.0,27.1,129.0,14.0,Traditional,4.0,2.07
+Telangana,2015,Rabi,Chickpea,432.0,20.4,117.0,38.0,Traditional,0.45,1.57
+Punjab,2019,Kharif,Cotton,759.0,29.4,134.0,42.0,Hybrid,3.7,2.56
+Maharashtra,2018,Rabi,Wheat,305.0,20.6,157.0,44.0,Traditional,19.98,5.13
+Maharashtra,2015,Kharif,Maize,1048.0,29.4,126.0,36.0,Hybrid,2.06,4.3
+Maharashtra,2018,Kharif,Groundnut,887.0,26.9,98.0,40.0,Hybrid,0.71,2.56
+Andhra Pradesh,2015,Rabi,Chickpea,343.0,22.2,117.0,68.0,Hybrid,5.47,2.15
+Karnataka,2021,Rabi,Chickpea,324.0,23.0,102.0,45.0,Hybrid,9.71,1.82
+Karnataka,2023,Kharif,Rice,375.0,29.6,67.0,7.0,Hybrid,5.31,4.34
+Punjab,2017,Kharif,Maize,1056.0,28.1,209.0,28.0,Traditional,2.87,3.43
+Telangana,2020,Kharif,Cotton,771.0,31.7,106.0,67.0,Hybrid,5.51,2.33
+Maharashtra,2024,Rabi,Chickpea,298.0,22.9,144.0,38.0,Traditional,2.35,1.52
+Maharashtra,2019,Kharif,Cotton,963.0,34.4,128.0,40.0,Traditional,1.32,1.96
+Tamil Nadu,2018,Rabi,Chickpea,604.0,25.4,69.0,20.0,Traditional,7.93,1.16
+Punjab,2017,Rabi,Chickpea,340.0,22.1,77.0,38.0,Hybrid,1.03,1.82
+Andhra Pradesh,2016,Kharif,Maize,472.0,26.4,89.0,45.0,Traditional,0.93,3.69
+Telangana,2022,Kharif,Rice,1368.0,28.9,58.0,61.0,Traditional,2.43,4.63
+Tamil Nadu,2019,Rabi,Wheat,317.0,22.2,139.0,5.0,Hybrid,4.13,4.12
+Telangana,2023,Kharif,Groundnut,757.0,30.0,77.0,65.0,Traditional,2.35,2.52
+Tamil Nadu,2016,Kharif,Groundnut,437.0,30.7,119.0,33.0,Traditional,0.45,2.0
+Karnataka,2021,Rabi,Chickpea,372.0,18.9,107.0,33.0,Hybrid,3.8,1.96
+Tamil Nadu,2017,Kharif,Cotton,902.0,30.4,55.0,73.0,Traditional,1.75,1.53
+Telangana,2024,Rabi,Chickpea,493.0,19.4,85.0,27.0,Hybrid,0.55,1.47
+Karnataka,2017,Kharif,Cotton,767.0,29.7,146.0,10.0,Traditional,6.27,2.59
+Telangana,2015,Kharif,Groundnut,735.0,30.6,123.0,78.0,Hybrid,2.92,2.92
+Andhra Pradesh,2016,Kharif,Maize,854.0,30.0,129.0,16.0,Traditional,2.4,3.58
+Andhra Pradesh,2023,Kharif,Maize,616.0,29.7,139.0,32.0,Traditional,4.16,3.4
+Tamil Nadu,2021,Rabi,Chickpea,345.0,20.8,61.0,50.0,Hybrid,6.92,1.64
+Telangana,2024,Rabi,Wheat,559.0,23.6,141.0,31.0,Traditional,1.69,4.8
+Maharashtra,2019,Kharif,Maize,840.0,28.8,125.0,24.0,Traditional,7.67,3.71
+Karnataka,2019,Rabi,Wheat,522.0,20.7,125.0,56.0,Hybrid,1.86,5.02
+Andhra Pradesh,2024,Rabi,Chickpea,192.0,21.3,0.0,36.0,Traditional,1.88,0.97
+Andhra Pradesh,2015,Rabi,Chickpea,529.0,22.6,144.0,54.0,Traditional,6.61,1.2
+Maharashtra,2022,Kharif,Cotton,1242.0,31.1,114.0,14.0,Hybrid,2.8,1.94
+Karnataka,2024,Kharif,Maize,557.0,25.6,152.0,17.0,Traditional,1.05,4.22
+Telangana,2024,Kharif,Rice,1235.0,32.7,84.0,47.0,Hybrid,1.8,5.66
+Andhra Pradesh,2016,Kharif,Maize,648.0,25.5,128.0,43.0,Hybrid,1.96,5.02
+Karnataka,2015,Rabi,Chickpea,163.0,20.1,102.0,3.0,Traditional,1.95,1.35
+Maharashtra,2016,Kharif,Maize,428.0,26.6,166.0,44.0,Traditional,1.04,3.93
+Telangana,2018,Rabi,Wheat,525.0,20.6,130.0,53.0,Hybrid,3.5,6.27
+Andhra Pradesh,2018,Kharif,Maize,664.0,28.1,142.0,91.0,Traditional,1.32,4.81
+Telangana,2024,Rabi,Wheat,545.0,20.6,179.0,45.0,Hybrid,2.58,4.65
+Andhra Pradesh,2020,Rabi,Wheat,414.0,21.4,50.0,27.0,Traditional,7.71,4.18
+Tamil Nadu,2023,Kharif,Cotton,765.0,29.0,118.0,18.0,Hybrid,1.58,2.53
+Karnataka,2023,Rabi,Wheat,343.0,20.1,156.0,53.0,Hybrid,2.14,5.43
+Maharashtra,2023,Kharif,Maize,712.0,26.3,88.0,41.0,Traditional,4.81,3.93
+Tamil Nadu,2023,Rabi,Chickpea,456.0,21.9,119.0,29.0,Traditional,3.32,1.63
+Tamil Nadu,2019,Kharif,Maize,862.0,31.3,134.0,51.0,Traditional,2.8,3.82
+Telangana,2019,Rabi,Wheat,374.0,22.3,110.0,27.0,Hybrid,1.78,5.04
+Karnataka,2016,Kharif,Groundnut,380.0,30.2,115.0,22.0,Traditional,1.02,2.02
+Tamil Nadu,2023,Kharif,Maize,696.0,28.5,74.0,36.0,Traditional,1.82,4.02
+Telangana,2015,Kharif,Cotton,911.0,28.3,168.0,14.0,Traditional,2.17,2.09
+Punjab,2016,Kharif,Maize,1090.0,29.2,120.0,27.0,Hybrid,1.45,4.03
+Telangana,2017,Kharif,Rice,836.0,30.1,101.0,57.0,Traditional,5.98,4.59
+Tamil Nadu,2022,Rabi,Chickpea,404.0,22.7,135.0,23.0,Hybrid,1.96,1.54
+Maharashtra,2023,Rabi,Wheat,456.0,20.6,127.0,22.0,Traditional,2.04,4.28
+Maharashtra,2023,Kharif,Maize,972.0,30.8,100.0,42.0,Traditional,4.57,3.73
+Karnataka,2023,Kharif,Maize,515.0,27.4,101.0,85.0,Traditional,4.21,4.03
+Maharashtra,2016,Kharif,Cotton,557.0,31.2,110.0,66.0,Hybrid,4.39,2.39
+Punjab,2015,Kharif,Rice,1908.0,28.1,131.0,15.0,Traditional,1.66,4.11
+Tamil Nadu,2017,Rabi,Chickpea,237.0,22.4,156.0,30.0,Traditional,3.44,1.47
+Punjab,2024,Kharif,Groundnut,489.0,28.6,162.0,40.0,Hybrid,3.06,2.59
+Maharashtra,2019,Rabi,Chickpea,264.0,24.0,129.0,16.0,Traditional,5.58,1.06
+Andhra Pradesh,2021,Kharif,Maize,1054.0,27.8,42.0,20.0,Traditional,3.98,3.06
+Punjab,2019,Rabi,Wheat,378.0,20.9,98.0,53.0,Traditional,4.5,4.11
+Andhra Pradesh,2021,Kharif,Maize,909.0,30.5,42.0,19.0,Traditional,2.36,3.53
+Tamil Nadu,2022,Rabi,Chickpea,476.0,27.1,99.0,9.0,Traditional,4.41,1.37
+Tamil Nadu,2017,Kharif,Maize,1145.0,30.0,68.0,45.0,Traditional,0.81,3.27
+Punjab,2015,Kharif,Cotton,661.0,31.2,122.0,39.0,Hybrid,1.55,2.08
+Andhra Pradesh,2020,Kharif,Groundnut,510.0,29.7,141.0,42.0,Traditional,0.99,2.13
+Andhra Pradesh,2016,Kharif,Cotton,456.0,29.5,87.0,76.0,Hybrid,4.38,2.92
+Tamil Nadu,2023,Kharif,Rice,462.0,28.7,96.0,88.0,Traditional,3.27,5.43
+Telangana,2019,Rabi,Chickpea,482.0,22.4,154.0,44.0,Traditional,8.54,1.44
+Andhra Pradesh,2019,Kharif,Groundnut,732.0,28.9,55.0,19.0,Traditional,2.19,1.74
+Karnataka,2020,Rabi,Wheat,457.0,20.2,54.0,78.0,Hybrid,6.45,6.13
+Punjab,2020,Kharif,Groundnut,766.0,29.4,88.0,58.0,Traditional,5.06,2.25
+Telangana,2022,Kharif,Rice,1667.0,34.2,165.0,32.0,Traditional,4.53,3.38
+Telangana,2019,Kharif,Groundnut,593.0,27.0,79.0,44.0,Hybrid,0.99,2.49
+Punjab,2019,Kharif,Groundnut,661.0,29.9,133.0,34.0,Traditional,3.88,1.98
+Andhra Pradesh,2018,Kharif,Cotton,1155.0,28.5,153.0,32.0,Traditional,1.81,1.82
+Andhra Pradesh,2020,Rabi,Wheat,409.0,24.3,107.0,43.0,Traditional,1.93,4.39
+Punjab,2015,Kharif,Cotton,725.0,31.0,140.0,79.0,Traditional,6.12,2.64
+Telangana,2023,Rabi,Wheat,594.0,24.6,62.0,77.0,Hybrid,0.23,4.94
+Tamil Nadu,2023,Kharif,Maize,666.0,28.4,118.0,26.0,Traditional,4.65,3.97
+Punjab,2018,Rabi,Wheat,176.0,23.9,187.0,52.0,Traditional,4.13,3.96
+Karnataka,2021,Kharif,Rice,1619.0,28.2,151.0,59.0,Hybrid,1.62,5.43
+Karnataka,2019,Kharif,Maize,948.0,31.4,151.0,53.0,Hybrid,6.5,4.76
+Andhra Pradesh,2020,Rabi,Wheat,501.0,18.9,208.0,17.0,Traditional,2.87,3.69
+Tamil Nadu,2017,Kharif,Groundnut,654.0,27.5,107.0,9.0,Hybrid,2.63,2.39
+Maharashtra,2016,Kharif,Rice,1422.0,29.9,124.0,75.0,Hybrid,7.9,6.07
+Andhra Pradesh,2016,Kharif,Groundnut,372.0,29.1,174.0,12.0,Hybrid,2.53,2.36
+Telangana,2015,Kharif,Maize,432.0,29.5,99.0,17.0,Traditional,1.99,3.88
+Punjab,2020,Kharif,Cotton,821.0,30.3,107.0,67.0,Hybrid,0.59,2.11
+Karnataka,2024,Rabi,Chickpea,655.0,24.0,149.0,34.0,Traditional,1.66,1.28
+Punjab,2021,Kharif,Cotton,1013.0,29.7,94.0,76.0,Hybrid,7.69,2.4
+Punjab,2018,Kharif,Cotton,749.0,28.2,143.0,39.0,Hybrid,1.74,2.62
+Karnataka,2020,Rabi,Chickpea,229.0,20.8,114.0,36.0,Traditional,2.66,1.23
+Punjab,2021,Kharif,Maize,738.0,25.5,119.0,80.0,Hybrid,0.91,5.74
+Punjab,2020,Kharif,Groundnut,335.0,30.2,114.0,7.0,Traditional,1.28,2.24
+Punjab,2018,Kharif,Cotton,1066.0,31.3,176.0,72.0,Traditional,1.11,2.16
+Telangana,2024,Kharif,Rice,1270.0,29.7,107.0,30.0,Traditional,1.53,4.58
+Karnataka,2015,Rabi,Chickpea,510.0,18.2,135.0,61.0,Hybrid,2.88,1.74
+Telangana,2015,Kharif,Maize,1255.0,28.9,97.0,62.0,Hybrid,0.32,3.63
+Andhra Pradesh,2017,Rabi,Wheat,385.0,22.0,38.0,23.0,Traditional,3.88,4.47
+Tamil Nadu,2017,Rabi,Wheat,523.0,23.1,145.0,67.0,Hybrid,10.22,4.87
+Telangana,2023,Rabi,Wheat,319.0,24.3,148.0,14.0,Traditional,1.69,3.49
+Karnataka,2017,Rabi,Chickpea,566.0,21.9,143.0,98.0,Hybrid,2.22,1.85
+Maharashtra,2016,Rabi,Wheat,573.0,23.8,88.0,29.0,Traditional,0.74,4.33
+Karnataka,2021,Kharif,Rice,1084.0,28.6,106.0,21.0,Traditional,4.61,4.4
+Maharashtra,2015,Rabi,Wheat,348.0,21.4,109.0,42.0,Hybrid,1.23,5.79
+Punjab,2024,Rabi,Wheat,688.0,18.1,138.0,29.0,Traditional,4.28,3.61
+Telangana,2020,Rabi,Chickpea,545.0,22.9,109.0,35.0,Hybrid,3.1,1.59
+Tamil Nadu,2021,Kharif,Cotton,515.0,25.0,199.0,62.0,Hybrid,3.74,2.18
+Punjab,2018,Kharif,Rice,990.0,26.9,73.0,8.0,Hybrid,3.26,6.04
+Karnataka,2017,Kharif,Cotton,708.0,30.6,144.0,18.0,Hybrid,2.13,2.04
+Punjab,2024,Kharif,Maize,1021.0,27.5,87.0,34.0,Hybrid,0.66,4.32
+Maharashtra,2019,Kharif,Groundnut,711.0,30.1,122.0,15.0,Hybrid,3.16,2.28
+Andhra Pradesh,2022,Rabi,Chickpea,488.0,21.6,137.0,43.0,Hybrid,0.93,2.41
+Maharashtra,2022,Kharif,Rice,1776.0,27.7,137.0,22.0,Traditional,1.6,3.64
+Telangana,2022,Rabi,Chickpea,369.0,19.6,131.0,80.0,Traditional,1.1,1.84
+Karnataka,2016,Rabi,Wheat,482.0,22.3,109.0,33.0,Hybrid,1.88,4.36
+Maharashtra,2019,Rabi,Wheat,506.0,22.6,82.0,80.0,Traditional,2.08,4.92
+Telangana,2015,Kharif,Rice,1348.0,27.2,37.0,48.0,Hybrid,0.75,6.18
+Karnataka,2017,Kharif,Cotton,489.0,31.8,124.0,57.0,Traditional,1.8,1.92
+Maharashtra,2015,Kharif,Maize,681.0,29.4,126.0,52.0,Traditional,2.64,4.2
+Karnataka,2016,Kharif,Maize,1014.0,32.1,94.0,27.0,Hybrid,1.99,3.85
+Maharashtra,2021,Rabi,Wheat,534.0,20.0,55.0,24.0,Traditional,9.36,3.72
+Punjab,2021,Rabi,Wheat,406.0,22.6,140.0,51.0,Hybrid,5.19,5.95
+Maharashtra,2019,Kharif,Cotton,772.0,30.0,214.0,18.0,Hybrid,5.74,2.57
+Andhra Pradesh,2018,Kharif,Groundnut,379.0,29.8,87.0,18.0,Traditional,2.01,1.84
+Maharashtra,2023,Kharif,Maize,208.0,30.4,96.0,51.0,Hybrid,4.65,4.14
+Karnataka,2017,Kharif,Groundnut,600.0,28.5,109.0,34.0,Hybrid,3.07,2.72
+Tamil Nadu,2015,Rabi,Chickpea,432.0,21.9,144.0,70.0,Hybrid,1.06,2.29
+Punjab,2022,Kharif,Rice,1504.0,28.4,100.0,71.0,Traditional,4.36,5.58
+Punjab,2018,Kharif,Groundnut,888.0,27.4,135.0,56.0,Hybrid,0.55,2.14
+Karnataka,2016,Rabi,Wheat,255.0,25.1,115.0,44.0,Hybrid,3.8,4.69
+Tamil Nadu,2015,Kharif,Cotton,877.0,29.4,185.0,64.0,Hybrid,1.66,2.83
+Andhra Pradesh,2023,Kharif,Cotton,1279.0,29.6,144.0,65.0,Traditional,3.09,1.7
+Maharashtra,2015,Kharif,Groundnut,526.0,30.3,97.0,53.0,Traditional,1.85,2.31
+Punjab,2017,Kharif,Cotton,180.0,31.4,91.0,55.0,Hybrid,1.98,1.86
+Punjab,2020,Kharif,Groundnut,928.0,30.1,111.0,30.0,Hybrid,2.46,2.79
+Punjab,2022,Rabi,Wheat,609.0,21.7,165.0,30.0,Traditional,1.3,4.02
+Andhra Pradesh,2018,Kharif,Rice,1559.0,29.9,120.0,42.0,Traditional,2.84,4.01
+Punjab,2019,Rabi,Chickpea,291.0,21.7,158.0,42.0,Hybrid,0.73,2.0
+Andhra Pradesh,2016,Rabi,Wheat,538.0,19.2,171.0,60.0,Traditional,1.08,4.95
+Maharashtra,2015,Kharif,Maize,613.0,29.7,196.0,21.0,Traditional,2.05,4.03
+Karnataka,2019,Kharif,Maize,730.0,26.1,111.0,46.0,Traditional,6.83,3.57
+Telangana,2020,Rabi,Wheat,673.0,19.6,117.0,33.0,Traditional,2.57,3.95
+Karnataka,2016,Kharif,Maize,637.0,26.6,89.0,25.0,Traditional,3.87,3.69
+Punjab,2016,Kharif,Groundnut,809.0,30.9,186.0,30.0,Traditional,2.73,2.05
+Maharashtra,2019,Kharif,Maize,536.0,29.0,127.0,7.0,Traditional,2.5,4.19
+Punjab,2016,Kharif,Maize,563.0,28.7,143.0,27.0,Hybrid,1.64,4.71
+Tamil Nadu,2018,Kharif,Maize,678.0,26.3,140.0,67.0,Hybrid,2.01,4.37
+Punjab,2016,Kharif,Maize,693.0,26.5,89.0,7.0,Hybrid,1.33,3.96
+Andhra Pradesh,2016,Kharif,Rice,786.0,30.2,113.0,14.0,Traditional,0.38,4.29
+Karnataka,2016,Kharif,Groundnut,517.0,28.6,150.0,51.0,Traditional,2.77,2.78
+Karnataka,2022,Kharif,Maize,753.0,30.9,132.0,28.0,Traditional,7.67,3.55
+Telangana,2019,Rabi,Wheat,549.0,25.3,147.0,22.0,Traditional,0.83,3.68
+Karnataka,2018,Kharif,Cotton,691.0,28.1,117.0,16.0,Hybrid,0.56,2.41
+Karnataka,2020,Kharif,Rice,1204.0,30.5,128.0,73.0,Traditional,2.25,5.46
+Punjab,2018,Rabi,Chickpea,292.0,22.7,154.0,18.0,Hybrid,1.15,1.49
+Andhra Pradesh,2024,Kharif,Rice,812.0,29.8,138.0,43.0,Hybrid,0.59,4.93
+Tamil Nadu,2019,Rabi,Wheat,594.0,16.5,140.0,25.0,Traditional,0.78,3.43
+Tamil Nadu,2016,Kharif,Rice,487.0,29.4,127.0,31.0,Hybrid,2.44,4.78
+Karnataka,2015,Rabi,Chickpea,333.0,24.0,167.0,55.0,Hybrid,2.56,1.92
+Tamil Nadu,2023,Kharif,Maize,598.0,29.1,145.0,47.0,Hybrid,3.8,4.55
+Maharashtra,2016,Rabi,Wheat,206.0,22.3,105.0,36.0,Traditional,0.69,3.69
+Maharashtra,2015,Kharif,Groundnut,962.0,28.0,123.0,34.0,Hybrid,2.92,2.29
+Tamil Nadu,2015,Rabi,Chickpea,413.0,24.6,175.0,63.0,Hybrid,1.62,2.07
+Tamil Nadu,2024,Kharif,Cotton,679.0,28.7,140.0,7.0,Hybrid,0.91,2.01
+Tamil Nadu,2020,Kharif,Rice,1059.0,31.2,100.0,58.0,Traditional,3.1,4.83
+Tamil Nadu,2017,Rabi,Wheat,615.0,22.0,83.0,70.0,Hybrid,1.61,4.58
+Tamil Nadu,2021,Kharif,Rice,796.0,28.0,91.0,26.0,Hybrid,3.62,5.45
+Andhra Pradesh,2016,Rabi,Wheat,621.0,19.5,77.0,73.0,Traditional,3.02,4.32
+Karnataka,2019,Kharif,Groundnut,1086.0,31.6,142.0,41.0,Hybrid,1.74,2.01
+Andhra Pradesh,2017,Kharif,Rice,1046.0,26.7,132.0,52.0,Traditional,4.06,4.66
+Andhra Pradesh,2021,Kharif,Maize,641.0,28.0,68.0,12.0,Hybrid,4.17,4.11
+Punjab,2024,Kharif,Rice,664.0,29.2,10.0,18.0,Traditional,1.56,4.1
+Tamil Nadu,2017,Kharif,Cotton,617.0,30.5,129.0,49.0,Traditional,1.2,1.74
+Karnataka,2020,Kharif,Maize,872.0,28.7,142.0,53.0,Traditional,2.63,3.78
+Karnataka,2016,Rabi,Wheat,703.0,17.3,0.0,71.0,Hybrid,6.78,4.05
+Tamil Nadu,2023,Rabi,Chickpea,424.0,24.5,100.0,16.0,Hybrid,0.68,1.72
+Maharashtra,2021,Kharif,Maize,578.0,26.7,180.0,35.0,Traditional,0.98,4.46
+Karnataka,2018,Kharif,Maize,601.0,27.3,192.0,78.0,Hybrid,1.64,5.13
+Andhra Pradesh,2016,Kharif,Groundnut,681.0,29.2,84.0,30.0,Traditional,1.95,1.99
+Karnataka,2023,Rabi,Wheat,722.0,20.7,155.0,40.0,Traditional,1.94,4.24
+Andhra Pradesh,2023,Kharif,Cotton,658.0,29.9,33.0,20.0,Traditional,1.3,1.74
+Maharashtra,2021,Kharif,Maize,692.0,28.3,184.0,29.0,Traditional,6.61,5.31
+Telangana,2019,Kharif,Groundnut,871.0,27.0,167.0,67.0,Traditional,0.61,2.39
+Andhra Pradesh,2017,Kharif,Groundnut,727.0,31.2,59.0,18.0,Hybrid,1.37,2.6
+Tamil Nadu,2016,Kharif,Rice,1490.0,26.8,194.0,36.0,Traditional,2.63,4.94
+Andhra Pradesh,2015,Rabi,Chickpea,488.0,20.8,93.0,43.0,Hybrid,4.3,1.72
+Telangana,2019,Kharif,Groundnut,505.0,30.6,130.0,33.0,Traditional,1.79,2.12
+Andhra Pradesh,2022,Kharif,Rice,869.0,26.6,147.0,64.0,Hybrid,1.52,5.82
+Tamil Nadu,2017,Kharif,Rice,1537.0,32.5,165.0,89.0,Traditional,1.26,5.09
+Punjab,2021,Rabi,Wheat,425.0,24.3,112.0,60.0,Hybrid,0.7,4.65
+Tamil Nadu,2015,Kharif,Groundnut,369.0,27.5,121.0,46.0,Traditional,3.77,2.12
+Karnataka,2015,Rabi,Wheat,462.0,22.3,164.0,40.0,Traditional,1.38,4.48
+Telangana,2015,Kharif,Cotton,442.0,30.2,155.0,51.0,Traditional,3.13,2.09
+Tamil Nadu,2022,Kharif,Maize,828.0,28.4,142.0,4.0,Hybrid,3.51,4.13
+Tamil Nadu,2024,Kharif,Rice,1619.0,27.6,162.0,25.0,Traditional,7.7,4.42
+Telangana,2020,Kharif,Cotton,584.0,28.1,88.0,26.0,Traditional,3.27,1.89
+Karnataka,2022,Kharif,Maize,797.0,27.2,165.0,80.0,Hybrid,1.27,6.26
+Maharashtra,2023,Kharif,Groundnut,1036.0,28.1,11.0,39.0,Hybrid,3.0,2.03
+Karnataka,2019,Kharif,Rice,1611.0,31.7,133.0,65.0,Traditional,3.13,4.25
+Telangana,2023,Kharif,Cotton,660.0,30.6,88.0,90.0,Traditional,3.52,2.03
+Karnataka,2020,Kharif,Rice,1354.0,28.8,150.0,20.0,Traditional,3.67,4.81
+Telangana,2015,Kharif,Groundnut,627.0,30.8,142.0,30.0,Traditional,1.61,2.33
+Maharashtra,2017,Kharif,Maize,982.0,29.9,152.0,79.0,Traditional,1.28,4.15
+Tamil Nadu,2024,Rabi,Chickpea,376.0,23.3,111.0,35.0,Traditional,0.35,1.32
+Andhra Pradesh,2022,Kharif,Rice,1350.0,28.7,157.0,54.0,Traditional,4.27,6.54
+Telangana,2016,Kharif,Rice,1555.0,28.2,124.0,67.0,Hybrid,2.59,6.51
+Andhra Pradesh,2022,Rabi,Chickpea,406.0,24.4,100.0,28.0,Traditional,2.57,1.15
+Maharashtra,2022,Rabi,Wheat,718.0,17.4,101.0,25.0,Hybrid,2.15,3.57
+Telangana,2015,Kharif,Rice,1615.0,26.3,88.0,67.0,Traditional,2.97,3.94
+Tamil Nadu,2019,Kharif,Rice,920.0,27.4,169.0,76.0,Hybrid,3.13,7.13
+Punjab,2017,Rabi,Chickpea,476.0,20.2,80.0,33.0,Traditional,1.46,1.5
+Punjab,2023,Rabi,Wheat,348.0,22.5,74.0,21.0,Hybrid,3.93,4.0
+Andhra Pradesh,2024,Kharif,Maize,650.0,28.9,71.0,76.0,Traditional,2.07,4.87
+Tamil Nadu,2018,Kharif,Rice,1019.0,31.9,146.0,65.0,Hybrid,4.21,5.96
+Punjab,2017,Rabi,Wheat,240.0,17.8,123.0,33.0,Traditional,1.27,3.75
+Maharashtra,2015,Kharif,Maize,962.0,31.6,123.0,35.0,Traditional,4.68,3.99
+Karnataka,2022,Kharif,Rice,1329.0,26.3,120.0,30.0,Hybrid,3.37,5.07
+Tamil Nadu,2016,Kharif,Groundnut,741.0,27.9,116.0,39.0,Traditional,2.8,2.88
+Maharashtra,2016,Kharif,Groundnut,604.0,29.5,141.0,53.0,Traditional,1.54,2.49
+Telangana,2024,Rabi,Wheat,506.0,20.1,165.0,58.0,Hybrid,1.05,4.6
+Telangana,2022,Kharif,Groundnut,655.0,27.3,136.0,27.0,Traditional,0.28,2.19
+Karnataka,2023,Rabi,Chickpea,654.0,19.0,72.0,17.0,Traditional,2.16,1.19
+Telangana,2017,Rabi,Chickpea,486.0,24.3,109.0,21.0,Traditional,2.58,1.12
+Telangana,2019,Kharif,Rice,1243.0,30.6,129.0,20.0,Hybrid,3.1,5.28
+Andhra Pradesh,2021,Kharif,Rice,988.0,31.2,174.0,62.0,Traditional,2.41,4.44
+Maharashtra,2018,Kharif,Cotton,726.0,30.2,197.0,53.0,Hybrid,5.01,2.51
+Andhra Pradesh,2016,Kharif,Cotton,706.0,26.4,117.0,33.0,Hybrid,4.21,2.22
+Karnataka,2022,Kharif,Maize,894.0,26.7,101.0,87.0,Traditional,2.56,4.43
+Andhra Pradesh,2019,Kharif,Rice,1036.0,26.0,130.0,45.0,Traditional,1.47,4.57
+Maharashtra,2020,Kharif,Groundnut,639.0,30.9,106.0,48.0,Hybrid,3.92,2.5
+Punjab,2024,Kharif,Rice,1108.0,26.0,132.0,65.0,Traditional,4.73,4.95
+Andhra Pradesh,2021,Rabi,Wheat,615.0,25.2,92.0,51.0,Traditional,4.66,3.49
+Punjab,2024,Kharif,Maize,512.0,29.0,135.0,60.0,Hybrid,0.53,5.39
+Tamil Nadu,2020,Kharif,Groundnut,723.0,27.3,142.0,63.0,Hybrid,1.73,3.0
+Punjab,2024,Kharif,Groundnut,516.0,29.1,123.0,35.0,Traditional,1.89,2.41
+Punjab,2023,Rabi,Chickpea,439.0,19.8,85.0,26.0,Traditional,1.57,1.53
+Telangana,2021,Kharif,Groundnut,686.0,27.7,114.0,11.0,Hybrid,5.42,2.49
+Andhra Pradesh,2020,Kharif,Maize,338.0,26.8,102.0,46.0,Traditional,2.67,4.38
+Maharashtra,2018,Rabi,Chickpea,400.0,24.1,118.0,27.0,Traditional,5.03,1.52
+Andhra Pradesh,2021,Kharif,Cotton,453.0,27.9,152.0,14.0,Traditional,4.27,2.1
+Punjab,2016,Kharif,Groundnut,862.0,28.8,133.0,26.0,Traditional,5.89,1.79
+Tamil Nadu,2023,Rabi,Wheat,446.0,19.5,207.0,8.0,Hybrid,2.27,5.26
+Andhra Pradesh,2018,Kharif,Groundnut,718.0,27.5,144.0,35.0,Hybrid,3.65,2.65
+Telangana,2018,Rabi,Wheat,420.0,18.2,109.0,39.0,Hybrid,2.33,4.7
+Andhra Pradesh,2020,Kharif,Maize,599.0,29.1,173.0,36.0,Traditional,3.35,3.82
+Punjab,2023,Kharif,Rice,1023.0,28.3,99.0,15.0,Traditional,1.51,4.53
+Andhra Pradesh,2023,Rabi,Chickpea,565.0,21.2,68.0,49.0,Traditional,3.73,1.37
+Tamil Nadu,2018,Rabi,Wheat,569.0,23.1,186.0,33.0,Traditional,6.03,3.95
+Karnataka,2020,Kharif,Maize,1111.0,30.1,77.0,44.0,Traditional,2.65,3.44
+Karnataka,2019,Rabi,Wheat,432.0,23.4,130.0,29.0,Traditional,3.95,4.51
+Karnataka,2017,Kharif,Groundnut,433.0,26.5,124.0,54.0,Traditional,1.72,2.36
+Andhra Pradesh,2023,Kharif,Groundnut,815.0,29.1,68.0,39.0,Hybrid,4.47,2.79
+Punjab,2020,Kharif,Groundnut,709.0,27.6,142.0,65.0,Traditional,1.5,2.2
+Andhra Pradesh,2019,Kharif,Maize,718.0,27.6,62.0,31.0,Hybrid,5.32,4.23
+Telangana,2017,Kharif,Maize,904.0,27.7,179.0,34.0,Traditional,5.14,3.5
+Maharashtra,2016,Kharif,Cotton,929.0,29.0,101.0,56.0,Traditional,7.82,1.96
+Tamil Nadu,2015,Rabi,Chickpea,453.0,23.4,187.0,21.0,Hybrid,7.26,1.66
+Tamil Nadu,2022,Rabi,Chickpea,204.0,20.6,89.0,34.0,Traditional,5.26,1.4
+Maharashtra,2022,Kharif,Cotton,728.0,27.3,137.0,12.0,Hybrid,0.54,2.18
+Tamil Nadu,2022,Kharif,Cotton,862.0,30.9,102.0,80.0,Traditional,3.29,2.39
+Maharashtra,2015,Rabi,Wheat,519.0,22.4,96.0,74.0,Hybrid,0.83,4.51
+Punjab,2023,Kharif,Rice,873.0,30.8,163.0,61.0,Hybrid,2.3,5.66
+Karnataka,2021,Kharif,Rice,1308.0,30.5,142.0,51.0,Traditional,1.9,5.3
+Karnataka,2019,Kharif,Rice,1544.0,31.5,200.0,55.0,Traditional,2.65,4.1
+Telangana,2015,Kharif,Rice,988.0,29.3,98.0,41.0,Hybrid,1.07,5.08
+Punjab,2017,Kharif,Cotton,761.0,29.8,57.0,72.0,Hybrid,0.28,2.32
+Maharashtra,2018,Rabi,Wheat,507.0,20.2,109.0,31.0,Hybrid,0.87,4.55
+Maharashtra,2016,Kharif,Rice,1439.0,29.5,159.0,31.0,Hybrid,11.02,4.83
+Tamil Nadu,2021,Kharif,Cotton,674.0,30.2,115.0,7.0,Traditional,3.99,1.68
+Karnataka,2019,Kharif,Groundnut,675.0,28.9,166.0,70.0,Traditional,1.43,2.91
+Tamil Nadu,2020,Kharif,Maize,1011.0,28.9,83.0,22.0,Hybrid,5.27,4.6
+Telangana,2016,Kharif,Groundnut,589.0,31.6,76.0,62.0,Hybrid,1.89,2.73
+Tamil Nadu,2022,Rabi,Chickpea,391.0,18.4,70.0,65.0,Traditional,4.59,1.33
+Telangana,2023,Kharif,Groundnut,768.0,27.8,173.0,61.0,Traditional,3.39,2.09
+Karnataka,2023,Kharif,Cotton,1134.0,29.2,45.0,72.0,Traditional,2.17,1.91
+Telangana,2017,Kharif,Rice,1184.0,28.4,185.0,4.0,Traditional,0.83,5.1
+Punjab,2020,Rabi,Chickpea,408.0,20.8,106.0,24.0,Hybrid,2.9,1.67
+Tamil Nadu,2019,Kharif,Maize,523.0,28.6,70.0,76.0,Traditional,4.16,3.99
+Andhra Pradesh,2019,Kharif,Cotton,205.0,28.4,101.0,69.0,Hybrid,7.3,2.32
+Maharashtra,2019,Rabi,Chickpea,467.0,23.9,131.0,16.0,Traditional,1.38,1.45
+Karnataka,2015,Kharif,Rice,197.0,27.7,104.0,12.0,Traditional,2.32,3.38
+Telangana,2015,Kharif,Rice,925.0,28.4,131.0,69.0,Traditional,2.71,6.15
+Telangana,2023,Kharif,Rice,1508.0,30.5,104.0,79.0,Hybrid,0.42,5.87
+Telangana,2021,Rabi,Wheat,457.0,23.6,82.0,28.0,Traditional,4.82,3.85
+Telangana,2020,Kharif,Maize,537.0,29.4,184.0,40.0,Hybrid,3.19,5.18
+Telangana,2023,Rabi,Wheat,314.0,22.7,111.0,34.0,Traditional,2.79,3.96
+Andhra Pradesh,2016,Kharif,Cotton,1009.0,32.1,112.0,17.0,Traditional,2.64,1.62
+Punjab,2021,Kharif,Cotton,907.0,27.7,146.0,23.0,Traditional,2.3,2.35
+Maharashtra,2024,Kharif,Groundnut,479.0,29.4,130.0,69.0,Traditional,2.06,2.19
+Maharashtra,2018,Rabi,Wheat,447.0,21.8,37.0,19.0,Hybrid,1.78,4.15
+Telangana,2015,Kharif,Maize,631.0,29.3,129.0,48.0,Traditional,4.1,4.36
+Andhra Pradesh,2023,Kharif,Cotton,759.0,26.1,103.0,10.0,Hybrid,1.71,1.99
+Maharashtra,2017,Kharif,Maize,450.0,31.0,124.0,31.0,Traditional,3.7,3.67
+Maharashtra,2016,Kharif,Maize,558.0,30.0,49.0,34.0,Hybrid,5.87,4.56
+Tamil Nadu,2021,Kharif,Groundnut,502.0,31.1,117.0,19.0,Hybrid,2.69,2.42
+Andhra Pradesh,2019,Kharif,Maize,730.0,28.3,76.0,18.0,Hybrid,4.71,5.47
+Punjab,2023,Rabi,Wheat,250.0,20.0,158.0,56.0,Traditional,1.32,4.1
+Maharashtra,2022,Kharif,Cotton,1029.0,29.4,21.0,9.0,Hybrid,1.63,1.55
+Andhra Pradesh,2024,Rabi,Chickpea,354.0,21.5,129.0,7.0,Traditional,1.22,1.27
+Telangana,2016,Kharif,Maize,846.0,28.8,98.0,60.0,Hybrid,1.88,5.35
+Tamil Nadu,2021,Kharif,Cotton,855.0,30.5,95.0,46.0,Traditional,1.36,1.69
+Tamil Nadu,2020,Kharif,Groundnut,630.0,30.5,162.0,48.0,Hybrid,3.43,2.91
+Tamil Nadu,2020,Rabi,Chickpea,192.0,22.5,109.0,55.0,Traditional,2.58,1.55
+Andhra Pradesh,2023,Kharif,Maize,643.0,29.7,60.0,75.0,Traditional,4.83,5.35
+Telangana,2024,Kharif,Groundnut,613.0,31.4,179.0,28.0,Hybrid,1.76,2.62
+Maharashtra,2016,Rabi,Wheat,422.0,21.5,80.0,70.0,Hybrid,1.72,5.35
+Andhra Pradesh,2018,Rabi,Chickpea,601.0,24.0,169.0,57.0,Traditional,1.25,1.83
+Andhra Pradesh,2020,Kharif,Groundnut,629.0,27.5,50.0,45.0,Traditional,5.79,1.95
+Andhra Pradesh,2015,Kharif,Rice,1353.0,29.5,140.0,45.0,Traditional,1.84,4.78
+Telangana,2024,Kharif,Maize,1016.0,29.7,140.0,34.0,Traditional,5.12,3.12
+Andhra Pradesh,2019,Kharif,Cotton,895.0,31.4,110.0,72.0,Traditional,1.88,2.34
+Karnataka,2020,Rabi,Chickpea,566.0,24.3,169.0,18.0,Hybrid,5.39,1.55
+Tamil Nadu,2021,Kharif,Rice,1429.0,29.7,142.0,25.0,Traditional,1.99,5.0
+Maharashtra,2023,Rabi,Wheat,572.0,20.7,130.0,40.0,Traditional,1.97,4.07
+Andhra Pradesh,2020,Rabi,Chickpea,524.0,22.9,97.0,50.0,Traditional,2.55,1.44
+Andhra Pradesh,2023,Rabi,Wheat,467.0,22.3,93.0,34.0,Hybrid,1.63,4.75
+Maharashtra,2015,Rabi,Chickpea,323.0,20.9,94.0,75.0,Hybrid,0.86,2.31
+Andhra Pradesh,2020,Kharif,Groundnut,911.0,28.8,23.0,62.0,Traditional,3.12,2.05
+Andhra Pradesh,2022,Kharif,Rice,1297.0,27.7,128.0,76.0,Hybrid,2.24,7.41
+Telangana,2021,Kharif,Maize,790.0,30.6,66.0,38.0,Hybrid,1.5,3.91
+Telangana,2017,Rabi,Chickpea,459.0,21.9,97.0,53.0,Traditional,3.5,1.74
+Tamil Nadu,2017,Kharif,Groundnut,462.0,29.6,64.0,62.0,Hybrid,0.86,2.42
+Punjab,2015,Kharif,Rice,1679.0,26.9,93.0,51.0,Hybrid,1.14,5.11
+Maharashtra,2020,Kharif,Cotton,657.0,27.9,94.0,56.0,Hybrid,2.2,2.28
+Maharashtra,2023,Kharif,Rice,1299.0,29.0,101.0,35.0,Hybrid,1.72,5.61
+Tamil Nadu,2024,Kharif,Groundnut,695.0,27.9,96.0,75.0,Traditional,2.18,2.33
+Karnataka,2020,Kharif,Maize,836.0,26.1,158.0,21.0,Traditional,0.59,3.92
+Punjab,2022,Kharif,Maize,786.0,27.1,91.0,27.0,Traditional,1.11,3.79
+Karnataka,2017,Kharif,Maize,990.0,27.2,82.0,28.0,Traditional,4.4,3.55
+Maharashtra,2021,Rabi,Wheat,272.0,23.6,156.0,77.0,Traditional,0.74,5.24
+Maharashtra,2020,Kharif,Cotton,614.0,25.9,100.0,45.0,Hybrid,2.68,2.26
+Maharashtra,2017,Kharif,Groundnut,659.0,29.9,119.0,79.0,Traditional,3.6,2.69
+Andhra Pradesh,2015,Kharif,Cotton,585.0,29.8,144.0,56.0,Hybrid,1.35,2.67
+Karnataka,2016,Kharif,Groundnut,570.0,31.8,79.0,21.0,Hybrid,1.98,2.52
+Karnataka,2022,Kharif,Maize,444.0,27.2,146.0,43.0,Traditional,2.15,3.89
+Maharashtra,2015,Rabi,Chickpea,591.0,22.0,97.0,27.0,Hybrid,7.07,1.45
+Maharashtra,2016,Rabi,Chickpea,372.0,23.7,83.0,6.0,Traditional,0.98,1.55
+Punjab,2020,Rabi,Chickpea,406.0,20.1,127.0,41.0,Hybrid,1.31,1.78
+Telangana,2023,Rabi,Chickpea,430.0,19.0,97.0,72.0,Traditional,2.2,1.45
+Telangana,2022,Rabi,Wheat,205.0,26.4,25.0,49.0,Hybrid,4.38,3.97
+Tamil Nadu,2018,Kharif,Maize,591.0,28.6,166.0,58.0,Traditional,1.33,4.48
+Karnataka,2023,Rabi,Chickpea,491.0,23.5,168.0,45.0,Traditional,0.47,1.31
+Karnataka,2023,Kharif,Groundnut,489.0,30.1,90.0,23.0,Hybrid,2.33,2.49
+Maharashtra,2021,Kharif,Rice,851.0,28.8,72.0,15.0,Traditional,2.24,4.56
+Andhra Pradesh,2019,Kharif,Maize,682.0,27.3,163.0,46.0,Traditional,2.68,5.39
+Telangana,2018,Rabi,Chickpea,335.0,20.8,75.0,46.0,Traditional,4.62,1.74
+Telangana,2024,Kharif,Groundnut,402.0,29.7,82.0,27.0,Traditional,3.65,1.97
+Telangana,2019,Kharif,Cotton,495.0,29.4,53.0,15.0,Traditional,2.2,1.8
+Karnataka,2022,Kharif,Groundnut,899.0,28.6,128.0,33.0,Traditional,3.92,2.16
+Karnataka,2020,Kharif,Groundnut,760.0,31.2,125.0,58.0,Traditional,1.23,2.32
+Andhra Pradesh,2019,Kharif,Maize,835.0,27.7,119.0,57.0,Hybrid,2.65,4.17
+Punjab,2019,Rabi,Chickpea,473.0,22.0,118.0,76.0,Hybrid,5.51,1.98
+Tamil Nadu,2015,Rabi,Chickpea,484.0,19.0,206.0,69.0,Traditional,5.72,1.44
+Tamil Nadu,2018,Kharif,Groundnut,729.0,29.6,112.0,24.0,Hybrid,3.73,3.21
+Tamil Nadu,2024,Rabi,Chickpea,445.0,21.8,139.0,53.0,Traditional,0.63,1.78
+Maharashtra,2016,Kharif,Rice,1584.0,28.5,48.0,53.0,Traditional,3.12,3.86
+Maharashtra,2018,Rabi,Wheat,339.0,24.9,96.0,36.0,Hybrid,4.32,4.26
+Telangana,2017,Kharif,Maize,556.0,31.1,113.0,19.0,Hybrid,1.85,3.88
+Punjab,2022,Rabi,Chickpea,220.0,21.3,169.0,70.0,Traditional,1.88,1.83
+Punjab,2024,Kharif,Groundnut,649.0,25.9,68.0,34.0,Traditional,0.36,1.81
+Telangana,2024,Rabi,Chickpea,575.0,21.9,115.0,27.0,Hybrid,1.72,1.61
+Tamil Nadu,2015,Rabi,Chickpea,273.0,18.8,80.0,72.0,Hybrid,0.93,2.3
+Punjab,2024,Kharif,Maize,550.0,28.4,182.0,38.0,Traditional,1.28,3.87
+Punjab,2020,Rabi,Wheat,533.0,18.7,75.0,71.0,Hybrid,2.34,6.12
+Telangana,2017,Rabi,Wheat,432.0,20.5,154.0,46.0,Hybrid,0.33,5.79
+Andhra Pradesh,2018,Rabi,Wheat,630.0,22.0,106.0,47.0,Traditional,2.32,4.03
+Karnataka,2019,Rabi,Chickpea,491.0,18.2,131.0,44.0,Hybrid,10.53,1.79
+Punjab,2017,Kharif,Maize,792.0,28.3,98.0,22.0,Hybrid,1.65,3.75
+Andhra Pradesh,2015,Rabi,Wheat,428.0,22.6,31.0,57.0,Traditional,2.46,4.25
+Karnataka,2022,Kharif,Maize,895.0,27.9,73.0,43.0,Traditional,7.65,4.47
+Tamil Nadu,2024,Kharif,Cotton,615.0,28.8,84.0,67.0,Traditional,3.09,2.01
+Tamil Nadu,2019,Kharif,Groundnut,781.0,29.6,160.0,57.0,Hybrid,5.61,2.37
+Punjab,2020,Kharif,Rice,1589.0,29.0,141.0,14.0,Hybrid,1.57,5.25
+Tamil Nadu,2021,Kharif,Cotton,790.0,31.1,163.0,41.0,Hybrid,1.26,2.45
+Andhra Pradesh,2018,Kharif,Groundnut,389.0,30.9,93.0,71.0,Traditional,2.93,2.46
+Andhra Pradesh,2021,Kharif,Groundnut,404.0,32.2,92.0,39.0,Hybrid,0.64,2.65
+Telangana,2020,Kharif,Groundnut,544.0,29.5,107.0,41.0,Traditional,1.26,2.22
+Telangana,2021,Rabi,Wheat,432.0,22.0,113.0,19.0,Traditional,2.4,4.88
+Karnataka,2019,Rabi,Wheat,537.0,20.1,153.0,58.0,Hybrid,8.5,5.33
+Tamil Nadu,2016,Kharif,Groundnut,573.0,25.0,112.0,38.0,Traditional,1.94,1.92
+Andhra Pradesh,2021,Kharif,Maize,779.0,31.7,107.0,44.0,Traditional,0.17,3.58
+Karnataka,2023,Rabi,Chickpea,308.0,20.8,174.0,19.0,Hybrid,0.74,1.73
+Andhra Pradesh,2022,Kharif,Maize,918.0,28.1,124.0,21.0,Hybrid,4.35,3.63
+Maharashtra,2021,Kharif,Rice,1388.0,26.8,55.0,43.0,Hybrid,0.72,5.42
+Andhra Pradesh,2022,Kharif,Maize,875.0,30.8,93.0,32.0,Hybrid,2.02,4.19
+Telangana,2024,Kharif,Cotton,871.0,30.5,145.0,8.0,Hybrid,2.9,2.01
+Telangana,2015,Kharif,Cotton,677.0,30.6,113.0,31.0,Traditional,5.85,1.77
+Andhra Pradesh,2019,Kharif,Cotton,1292.0,26.1,128.0,58.0,Hybrid,1.7,1.95
+Andhra Pradesh,2020,Rabi,Wheat,757.0,25.0,97.0,31.0,Hybrid,3.01,3.13
+Karnataka,2015,Kharif,Cotton,583.0,30.6,162.0,9.0,Traditional,4.81,1.68
+Andhra Pradesh,2019,Kharif,Groundnut,493.0,28.4,168.0,7.0,Traditional,4.61,2.34
+Maharashtra,2021,Rabi,Wheat,728.0,20.8,150.0,44.0,Hybrid,1.59,5.48
+Telangana,2020,Kharif,Rice,1134.0,28.8,136.0,73.0,Hybrid,0.58,5.58
+Telangana,2020,Kharif,Rice,1487.0,28.8,121.0,51.0,Hybrid,0.55,5.81
+Punjab,2018,Rabi,Chickpea,429.0,23.7,180.0,7.0,Hybrid,2.48,1.68
+Tamil Nadu,2020,Kharif,Rice,994.0,30.5,58.0,29.0,Traditional,2.8,4.21
+Punjab,2023,Rabi,Wheat,84.0,22.1,130.0,65.0,Traditional,1.04,3.68
+Maharashtra,2022,Kharif,Rice,1323.0,29.9,85.0,48.0,Hybrid,1.37,5.61
+Tamil Nadu,2018,Kharif,Rice,1156.0,29.7,139.0,54.0,Traditional,2.66,5.11
+Maharashtra,2020,Kharif,Cotton,1068.0,29.9,118.0,22.0,Traditional,0.64,1.62
+Maharashtra,2018,Kharif,Rice,753.0,27.6,116.0,32.0,Hybrid,0.95,5.78
+Punjab,2020,Rabi,Wheat,474.0,23.3,140.0,8.0,Traditional,2.77,4.11
+Maharashtra,2016,Kharif,Rice,1669.0,27.8,126.0,41.0,Hybrid,1.35,6.53
+Maharashtra,2020,Kharif,Maize,621.0,28.9,110.0,41.0,Hybrid,1.84,5.45
+Maharashtra,2024,Kharif,Maize,361.0,29.5,148.0,60.0,Traditional,4.98,3.89
+Maharashtra,2021,Kharif,Cotton,453.0,30.2,188.0,63.0,Traditional,3.34,2.09
+Telangana,2019,Kharif,Cotton,618.0,26.5,117.0,36.0,Hybrid,3.9,2.6
+Karnataka,2018,Rabi,Wheat,623.0,23.0,83.0,65.0,Traditional,2.92,4.22
+Tamil Nadu,2017,Kharif,Groundnut,630.0,30.5,75.0,41.0,Hybrid,2.95,2.06
+Telangana,2016,Rabi,Wheat,327.0,19.7,144.0,57.0,Traditional,1.24,5.55
+Andhra Pradesh,2024,Rabi,Chickpea,414.0,22.7,135.0,13.0,Hybrid,7.62,1.97
+Tamil Nadu,2020,Kharif,Rice,1340.0,32.1,78.0,40.0,Traditional,2.06,4.93
+Maharashtra,2016,Kharif,Groundnut,782.0,28.5,163.0,70.0,Hybrid,1.56,3.34
+Maharashtra,2021,Kharif,Cotton,630.0,27.4,135.0,67.0,Hybrid,2.55,2.59
+Punjab,2022,Kharif,Groundnut,770.0,27.5,137.0,66.0,Traditional,0.88,2.23
+Maharashtra,2020,Kharif,Cotton,410.0,29.2,165.0,11.0,Hybrid,1.62,1.97
+Telangana,2015,Kharif,Maize,594.0,28.5,158.0,37.0,Traditional,3.89,5.05
+Andhra Pradesh,2024,Rabi,Chickpea,98.0,25.5,145.0,57.0,Hybrid,1.17,1.79
+Maharashtra,2017,Kharif,Maize,655.0,31.0,130.0,74.0,Traditional,3.52,3.91
+Punjab,2017,Rabi,Wheat,314.0,21.8,97.0,17.0,Hybrid,0.43,4.57
+Tamil Nadu,2019,Rabi,Chickpea,543.0,22.4,114.0,25.0,Traditional,2.31,1.51
+Andhra Pradesh,2016,Kharif,Cotton,882.0,31.1,132.0,49.0,Hybrid,2.94,2.16
+Tamil Nadu,2016,Rabi,Wheat,505.0,22.0,223.0,35.0,Hybrid,0.7,5.24
+Andhra Pradesh,2022,Rabi,Wheat,391.0,21.0,144.0,49.0,Traditional,3.54,4.73
+Karnataka,2021,Kharif,Maize,504.0,27.6,55.0,43.0,Hybrid,1.77,4.4
+Andhra Pradesh,2021,Rabi,Wheat,613.0,17.2,129.0,54.0,Hybrid,4.36,5.52
+Karnataka,2023,Kharif,Rice,1553.0,29.0,103.0,11.0,Traditional,2.43,4.13
+Andhra Pradesh,2024,Rabi,Chickpea,604.0,22.8,77.0,79.0,Traditional,0.32,1.63
+Telangana,2020,Rabi,Chickpea,446.0,23.7,130.0,38.0,Traditional,0.98,1.44
+Tamil Nadu,2015,Kharif,Rice,1059.0,23.7,171.0,57.0,Traditional,3.91,3.98
+Telangana,2018,Rabi,Wheat,319.0,22.8,86.0,83.0,Traditional,2.93,4.38
+Karnataka,2022,Kharif,Rice,768.0,31.0,132.0,20.0,Traditional,8.02,4.3
+Andhra Pradesh,2019,Rabi,Wheat,455.0,17.9,144.0,64.0,Hybrid,2.05,5.1
+Karnataka,2018,Kharif,Maize,708.0,28.5,140.0,55.0,Hybrid,1.3,5.21
+Tamil Nadu,2019,Rabi,Wheat,598.0,25.1,134.0,53.0,Hybrid,2.72,5.14
+Karnataka,2022,Rabi,Wheat,506.0,20.7,134.0,69.0,Traditional,1.46,4.51
+Punjab,2018,Kharif,Rice,1569.0,26.9,119.0,77.0,Traditional,8.18,5.48
+Maharashtra,2016,Rabi,Chickpea,297.0,19.7,75.0,55.0,Traditional,5.44,1.59
+Tamil Nadu,2020,Kharif,Groundnut,849.0,27.8,112.0,68.0,Traditional,0.9,2.52
+Telangana,2021,Kharif,Groundnut,578.0,24.4,82.0,42.0,Traditional,2.44,1.9
+Telangana,2017,Rabi,Chickpea,360.0,25.2,0.0,57.0,Hybrid,1.08,1.52
+Punjab,2017,Kharif,Maize,454.0,30.5,138.0,36.0,Traditional,0.55,3.58
+Tamil Nadu,2016,Rabi,Chickpea,593.0,19.2,83.0,32.0,Hybrid,0.61,1.41
+Telangana,2018,Kharif,Maize,1104.0,29.6,76.0,59.0,Traditional,3.37,3.84
+Andhra Pradesh,2022,Kharif,Groundnut,706.0,28.4,158.0,65.0,Traditional,1.35,2.9
+Telangana,2018,Kharif,Cotton,693.0,27.8,111.0,52.0,Hybrid,0.3,2.32
+Punjab,2024,Kharif,Rice,981.0,26.4,126.0,58.0,Traditional,6.22,4.15
+Andhra Pradesh,2019,Rabi,Wheat,702.0,19.4,138.0,70.0,Hybrid,6.02,5.08
+Karnataka,2019,Kharif,Cotton,546.0,30.5,111.0,79.0,Traditional,4.56,1.86
+Punjab,2022,Kharif,Maize,332.0,30.7,111.0,29.0,Traditional,3.84,3.01
+Maharashtra,2015,Kharif,Maize,687.0,25.7,180.0,13.0,Hybrid,2.1,4.27
+Karnataka,2022,Kharif,Groundnut,439.0,30.8,98.0,64.0,Hybrid,3.38,2.53
+Punjab,2017,Rabi,Chickpea,772.0,24.5,92.0,35.0,Hybrid,0.86,1.16
+Andhra Pradesh,2023,Rabi,Wheat,315.0,20.7,138.0,31.0,Hybrid,0.47,5.64
+Andhra Pradesh,2020,Rabi,Chickpea,445.0,22.9,74.0,51.0,Traditional,0.22,1.53
+Andhra Pradesh,2021,Kharif,Groundnut,577.0,27.1,125.0,47.0,Traditional,3.81,2.42
+Karnataka,2020,Rabi,Chickpea,347.0,22.1,87.0,13.0,Traditional,2.78,1.49
+Telangana,2019,Kharif,Cotton,735.0,31.2,155.0,90.0,Hybrid,0.34,2.27
+Tamil Nadu,2022,Kharif,Cotton,583.0,25.9,170.0,48.0,Hybrid,3.64,2.42
+Punjab,2023,Kharif,Maize,665.0,31.2,164.0,62.0,Traditional,2.15,4.27
+Tamil Nadu,2022,Kharif,Groundnut,454.0,29.2,90.0,20.0,Hybrid,2.55,2.21
+Tamil Nadu,2016,Kharif,Groundnut,989.0,29.7,149.0,30.0,Hybrid,9.98,2.23
+Punjab,2021,Kharif,Rice,1256.0,26.9,106.0,39.0,Traditional,1.61,4.98
+Punjab,2018,Kharif,Cotton,879.0,31.7,124.0,39.0,Hybrid,3.14,2.48
+Punjab,2019,Kharif,Rice,1364.0,27.7,135.0,72.0,Traditional,1.73,5.46
+Andhra Pradesh,2019,Kharif,Maize,860.0,27.7,133.0,31.0,Traditional,6.42,4.07
+Andhra Pradesh,2016,Kharif,Groundnut,807.0,30.0,109.0,31.0,Traditional,2.79,1.95
+Andhra Pradesh,2019,Kharif,Rice,599.0,29.9,182.0,11.0,Traditional,1.88,4.71
+Telangana,2015,Kharif,Groundnut,385.0,29.4,88.0,53.0,Traditional,3.26,2.24
+Andhra Pradesh,2017,Kharif,Rice,1791.0,27.2,73.0,63.0,Hybrid,4.05,6.0
+Punjab,2019,Kharif,Rice,977.0,31.1,105.0,48.0,Traditional,4.38,3.54
+Tamil Nadu,2023,Kharif,Maize,592.0,31.2,78.0,69.0,Traditional,9.09,4.1
+Tamil Nadu,2017,Kharif,Groundnut,770.0,28.0,96.0,24.0,Hybrid,2.0,2.47
+Andhra Pradesh,2017,Rabi,Chickpea,629.0,23.9,135.0,30.0,Traditional,4.82,1.16
+Telangana,2022,Rabi,Wheat,433.0,18.1,67.0,62.0,Hybrid,1.12,5.08
+Punjab,2023,Rabi,Wheat,451.0,19.2,137.0,46.0,Traditional,5.04,3.83
+Maharashtra,2024,Rabi,Chickpea,206.0,23.6,175.0,31.0,Traditional,6.97,1.23
+Tamil Nadu,2020,Kharif,Rice,1928.0,32.2,168.0,43.0,Traditional,1.63,4.42
+Maharashtra,2020,Kharif,Maize,581.0,27.9,127.0,64.0,Traditional,4.29,4.02
+Maharashtra,2024,Rabi,Wheat,399.0,24.8,125.0,91.0,Traditional,1.14,5.27
+Telangana,2024,Kharif,Cotton,743.0,28.5,8.0,51.0,Hybrid,7.96,2.19
+Tamil Nadu,2023,Kharif,Maize,666.0,28.6,106.0,39.0,Traditional,1.82,4.28
+Tamil Nadu,2015,Kharif,Groundnut,770.0,28.8,102.0,30.0,Hybrid,3.37,2.64
+Telangana,2021,Kharif,Groundnut,581.0,28.9,101.0,94.0,Hybrid,2.9,3.46
+Andhra Pradesh,2017,Kharif,Cotton,460.0,25.7,156.0,63.0,Hybrid,1.42,2.43
+Telangana,2023,Kharif,Rice,1599.0,28.3,163.0,49.0,Traditional,2.25,4.82
+Maharashtra,2020,Rabi,Wheat,356.0,22.5,179.0,10.0,Traditional,1.8,5.09
+Karnataka,2024,Kharif,Cotton,572.0,27.0,134.0,93.0,Traditional,0.34,2.68
+Telangana,2022,Kharif,Maize,746.0,28.0,126.0,26.0,Traditional,5.5,4.66
+Karnataka,2018,Kharif,Cotton,876.0,28.7,41.0,41.0,Traditional,3.7,1.97
+Tamil Nadu,2018,Kharif,Cotton,694.0,26.9,114.0,73.0,Hybrid,1.74,2.64
+Maharashtra,2022,Rabi,Wheat,300.0,20.7,43.0,39.0,Traditional,4.55,4.51
+Andhra Pradesh,2019,Rabi,Chickpea,168.0,21.3,65.0,23.0,Hybrid,1.0,1.35
+Telangana,2017,Kharif,Cotton,606.0,29.8,109.0,69.0,Hybrid,2.48,2.27
+Telangana,2015,Kharif,Groundnut,626.0,28.9,70.0,72.0,Hybrid,4.34,2.63
+Maharashtra,2021,Kharif,Groundnut,672.0,29.8,117.0,26.0,Hybrid,0.23,2.56
+Karnataka,2016,Rabi,Chickpea,397.0,22.0,152.0,79.0,Traditional,2.08,1.9
+Tamil Nadu,2016,Kharif,Maize,839.0,32.0,73.0,68.0,Traditional,1.78,3.16
+Maharashtra,2020,Kharif,Cotton,780.0,28.4,183.0,46.0,Traditional,2.6,2.24
+Tamil Nadu,2023,Kharif,Rice,1163.0,29.9,66.0,28.0,Traditional,2.08,4.24
+Maharashtra,2017,Kharif,Rice,1401.0,28.2,120.0,82.0,Hybrid,1.93,6.21
+Telangana,2016,Kharif,Maize,911.0,28.9,97.0,72.0,Traditional,1.96,5.48
+Andhra Pradesh,2020,Kharif,Rice,1390.0,30.2,117.0,38.0,Traditional,5.52,4.88
+Telangana,2017,Kharif,Cotton,745.0,29.6,150.0,82.0,Traditional,2.98,1.89
+Punjab,2024,Rabi,Chickpea,465.0,20.8,133.0,37.0,Traditional,2.64,1.6
+Telangana,2018,Rabi,Chickpea,360.0,23.6,164.0,49.0,Traditional,3.6,1.45
+Karnataka,2023,Rabi,Chickpea,409.0,21.0,146.0,89.0,Hybrid,2.41,2.34
+Karnataka,2015,Kharif,Cotton,431.0,29.3,108.0,62.0,Traditional,1.22,2.35
+Telangana,2024,Rabi,Chickpea,363.0,19.2,101.0,80.0,Traditional,3.43,1.48
+Punjab,2015,Kharif,Cotton,800.0,32.0,144.0,59.0,Traditional,1.82,1.98
+Punjab,2022,Rabi,Wheat,410.0,22.6,129.0,81.0,Traditional,1.86,4.49
+Karnataka,2019,Rabi,Chickpea,450.0,20.2,88.0,35.0,Hybrid,1.68,1.74
+Maharashtra,2023,Kharif,Maize,765.0,25.9,102.0,23.0,Traditional,4.9,3.25
+Punjab,2022,Kharif,Maize,501.0,28.1,148.0,35.0,Hybrid,2.63,5.36
+Andhra Pradesh,2023,Kharif,Cotton,836.0,28.9,130.0,30.0,Traditional,2.44,1.72
+Karnataka,2021,Kharif,Rice,1283.0,25.9,118.0,47.0,Hybrid,2.35,5.8
+Punjab,2020,Kharif,Rice,1446.0,28.7,160.0,49.0,Hybrid,3.39,5.86
+Maharashtra,2024,Kharif,Groundnut,502.0,28.4,85.0,30.0,Hybrid,3.7,2.62
+Punjab,2023,Kharif,Groundnut,737.0,30.2,63.0,17.0,Traditional,3.82,1.86
+Maharashtra,2020,Kharif,Rice,1463.0,30.1,107.0,65.0,Traditional,3.07,4.58
+Karnataka,2015,Rabi,Wheat,302.0,21.1,156.0,61.0,Traditional,1.23,5.28
+Punjab,2022,Rabi,Chickpea,668.0,20.0,169.0,38.0,Hybrid,6.13,1.72
+Punjab,2024,Rabi,Chickpea,175.0,24.0,98.0,36.0,Traditional,2.58,1.29
+Tamil Nadu,2017,Kharif,Rice,1195.0,30.7,57.0,29.0,Hybrid,1.58,4.58
+Punjab,2023,Kharif,Maize,1061.0,31.6,125.0,9.0,Traditional,2.6,3.3
+Karnataka,2024,Kharif,Cotton,568.0,27.6,58.0,48.0,Hybrid,0.83,2.81
+Punjab,2018,Kharif,Maize,486.0,28.4,178.0,39.0,Hybrid,2.4,4.77
+Punjab,2017,Kharif,Groundnut,672.0,28.8,181.0,42.0,Hybrid,1.85,3.13
+Andhra Pradesh,2023,Kharif,Groundnut,672.0,29.5,72.0,74.0,Hybrid,4.29,2.94
+Maharashtra,2023,Rabi,Chickpea,496.0,20.0,0.0,51.0,Traditional,6.88,1.41
+Punjab,2023,Kharif,Groundnut,372.0,26.3,138.0,67.0,Traditional,1.86,2.03
+Karnataka,2019,Kharif,Cotton,680.0,27.1,165.0,45.0,Hybrid,7.55,2.81
+Karnataka,2019,Kharif,Groundnut,295.0,27.9,121.0,49.0,Traditional,3.58,1.84
+Punjab,2016,Kharif,Maize,702.0,29.5,39.0,65.0,Hybrid,2.97,4.34
+Tamil Nadu,2017,Kharif,Cotton,810.0,31.1,155.0,26.0,Hybrid,2.68,2.46
+Punjab,2018,Kharif,Maize,636.0,31.4,108.0,42.0,Traditional,1.67,3.2
+Karnataka,2018,Kharif,Groundnut,545.0,29.7,64.0,49.0,Hybrid,2.32,2.57
+Tamil Nadu,2017,Kharif,Rice,1279.0,27.8,112.0,33.0,Hybrid,3.48,6.24
+Tamil Nadu,2018,Kharif,Maize,548.0,27.5,191.0,46.0,Traditional,2.76,3.84
+Karnataka,2020,Rabi,Chickpea,400.0,21.0,134.0,28.0,Traditional,1.89,1.44
+Maharashtra,2019,Rabi,Wheat,447.0,22.9,133.0,59.0,Traditional,6.38,3.85
+Tamil Nadu,2019,Kharif,Groundnut,638.0,28.3,73.0,64.0,Traditional,0.17,2.37
+Punjab,2022,Kharif,Maize,485.0,29.5,160.0,11.0,Hybrid,1.86,3.89
+Maharashtra,2019,Kharif,Cotton,425.0,23.7,146.0,43.0,Traditional,2.52,1.92
+Andhra Pradesh,2020,Kharif,Rice,1585.0,28.6,166.0,37.0,Hybrid,4.91,5.68
+Karnataka,2020,Kharif,Cotton,918.0,28.9,166.0,79.0,Hybrid,0.97,2.91
+Tamil Nadu,2019,Kharif,Maize,533.0,28.1,155.0,53.0,Hybrid,0.47,5.84
+Tamil Nadu,2018,Kharif,Groundnut,620.0,28.8,67.0,19.0,Traditional,4.19,1.81
+Andhra Pradesh,2021,Kharif,Maize,913.0,33.3,131.0,23.0,Traditional,2.91,3.26
+Telangana,2019,Rabi,Chickpea,541.0,21.7,102.0,35.0,Traditional,2.9,1.77
+Maharashtra,2017,Kharif,Groundnut,607.0,28.2,116.0,78.0,Hybrid,5.65,3.02
+Tamil Nadu,2017,Kharif,Rice,1063.0,28.1,117.0,47.0,Hybrid,0.88,5.67
+Telangana,2021,Kharif,Rice,1044.0,31.4,82.0,70.0,Hybrid,3.45,5.56
+Punjab,2019,Kharif,Maize,608.0,26.1,95.0,15.0,Traditional,4.65,3.55
+Maharashtra,2017,Kharif,Cotton,550.0,28.5,94.0,39.0,Hybrid,2.59,2.46
+Telangana,2015,Rabi,Chickpea,428.0,18.0,193.0,66.0,Traditional,1.47,1.69
+Andhra Pradesh,2015,Kharif,Cotton,1174.0,30.0,80.0,35.0,Hybrid,1.77,1.91
+Tamil Nadu,2024,Kharif,Cotton,945.0,31.5,130.0,71.0,Hybrid,2.99,2.28
+Andhra Pradesh,2024,Kharif,Rice,1295.0,26.1,120.0,53.0,Hybrid,3.57,5.51
+Andhra Pradesh,2018,Kharif,Maize,777.0,26.6,99.0,86.0,Traditional,1.61,4.23
+Punjab,2023,Kharif,Cotton,985.0,30.1,97.0,26.0,Hybrid,1.92,2.01
+Tamil Nadu,2015,Kharif,Groundnut,376.0,28.3,99.0,38.0,Hybrid,2.8,2.75
+Telangana,2017,Rabi,Wheat,343.0,21.2,185.0,56.0,Traditional,0.47,5.73
+Karnataka,2022,Kharif,Cotton,808.0,28.1,158.0,24.0,Hybrid,3.38,2.59
+Punjab,2023,Kharif,Rice,1374.0,30.2,22.0,24.0,Traditional,1.76,4.13
+Telangana,2019,Kharif,Rice,1540.0,30.9,108.0,36.0,Traditional,7.43,4.44
+Punjab,2023,Rabi,Chickpea,260.0,22.2,143.0,20.0,Traditional,1.78,1.29
+Telangana,2016,Rabi,Wheat,409.0,19.8,85.0,18.0,Traditional,1.41,3.87
+Telangana,2019,Kharif,Maize,548.0,30.1,135.0,41.0,Hybrid,1.58,3.74
+Tamil Nadu,2024,Kharif,Groundnut,564.0,29.2,75.0,3.0,Traditional,4.27,1.69
+Andhra Pradesh,2020,Rabi,Wheat,328.0,19.6,41.0,37.0,Traditional,2.38,3.41
+Telangana,2023,Rabi,Chickpea,230.0,21.8,41.0,47.0,Traditional,6.68,1.22
+Punjab,2022,Kharif,Maize,637.0,31.8,124.0,82.0,Hybrid,2.71,4.08
+Tamil Nadu,2021,Rabi,Chickpea,559.0,24.4,86.0,9.0,Hybrid,0.76,1.38
+Punjab,2023,Kharif,Rice,1612.0,26.9,143.0,68.0,Hybrid,1.25,5.55
+Andhra Pradesh,2024,Kharif,Groundnut,442.0,27.6,119.0,76.0,Traditional,2.22,2.61
+Punjab,2015,Kharif,Cotton,985.0,26.6,108.0,40.0,Traditional,4.03,2.16
+Andhra Pradesh,2019,Rabi,Wheat,270.0,19.2,71.0,90.0,Hybrid,4.74,4.51
+Telangana,2021,Rabi,Wheat,340.0,24.6,106.0,61.0,Traditional,4.1,3.78
+Maharashtra,2023,Rabi,Chickpea,481.0,20.4,169.0,59.0,Hybrid,4.22,1.78
+Tamil Nadu,2018,Kharif,Rice,938.0,29.9,131.0,68.0,Hybrid,1.73,6.46
+Telangana,2019,Kharif,Maize,771.0,29.5,158.0,14.0,Traditional,1.06,4.37
+Karnataka,2020,Rabi,Wheat,616.0,21.8,154.0,41.0,Hybrid,1.05,5.31
+Punjab,2021,Rabi,Chickpea,461.0,22.7,118.0,43.0,Traditional,2.96,1.35
+Tamil Nadu,2024,Rabi,Wheat,276.0,26.2,108.0,23.0,Hybrid,3.68,4.44
+Andhra Pradesh,2022,Kharif,Cotton,499.0,26.8,172.0,55.0,Traditional,4.66,2.1
+Tamil Nadu,2021,Kharif,Maize,700.0,30.0,178.0,27.0,Hybrid,3.22,5.25
+Karnataka,2019,Kharif,Rice,1530.0,30.6,143.0,63.0,Hybrid,1.98,5.76
+Punjab,2020,Rabi,Wheat,442.0,21.8,115.0,28.0,Hybrid,4.34,4.67
+Tamil Nadu,2019,Kharif,Maize,552.0,27.6,130.0,65.0,Traditional,2.85,5.5
+Telangana,2019,Kharif,Rice,1366.0,32.1,24.0,61.0,Hybrid,0.65,4.97
+Andhra Pradesh,2016,Kharif,Cotton,980.0,27.0,142.0,19.0,Traditional,3.96,1.94
+Andhra Pradesh,2019,Kharif,Rice,1050.0,31.7,81.0,20.0,Traditional,2.54,4.36
+Maharashtra,2019,Kharif,Rice,1386.0,27.5,45.0,90.0,Traditional,8.08,5.42
+Punjab,2016,Kharif,Rice,928.0,30.5,98.0,33.0,Hybrid,1.43,5.16
+Andhra Pradesh,2015,Kharif,Rice,1032.0,28.9,113.0,31.0,Hybrid,2.4,4.88
+Tamil Nadu,2022,Kharif,Maize,683.0,29.0,120.0,66.0,Traditional,5.99,4.76
+Telangana,2023,Kharif,Cotton,685.0,29.2,123.0,63.0,Hybrid,0.89,2.69
+Tamil Nadu,2023,Kharif,Groundnut,613.0,25.4,90.0,39.0,Hybrid,4.97,2.45
+Punjab,2021,Kharif,Rice,1153.0,26.8,138.0,8.0,Hybrid,0.98,5.55
+Andhra Pradesh,2018,Kharif,Maize,906.0,30.4,211.0,34.0,Hybrid,3.28,5.19
+Punjab,2019,Kharif,Cotton,627.0,29.2,18.0,44.0,Traditional,2.59,1.83
+Telangana,2018,Kharif,Cotton,1005.0,31.3,113.0,33.0,Hybrid,4.38,2.41
+Andhra Pradesh,2015,Kharif,Groundnut,905.0,29.4,119.0,49.0,Hybrid,2.17,2.65
+Karnataka,2019,Kharif,Cotton,1088.0,28.6,168.0,79.0,Traditional,1.74,2.16
+Punjab,2017,Kharif,Groundnut,1060.0,29.7,176.0,66.0,Traditional,7.13,2.32
+Maharashtra,2023,Kharif,Cotton,1228.0,27.5,114.0,29.0,Traditional,1.1,1.93
+Andhra Pradesh,2020,Kharif,Maize,563.0,24.7,71.0,37.0,Hybrid,5.7,3.91
+Maharashtra,2022,Rabi,Chickpea,292.0,23.3,127.0,17.0,Traditional,2.95,1.52
+Tamil Nadu,2024,Kharif,Rice,812.0,31.3,103.0,75.0,Hybrid,2.18,5.51
+Maharashtra,2017,Rabi,Wheat,449.0,22.3,79.0,63.0,Hybrid,4.84,5.69
+Andhra Pradesh,2017,Rabi,Wheat,259.0,25.0,105.0,33.0,Traditional,4.14,3.66
+Tamil Nadu,2022,Kharif,Cotton,819.0,31.4,72.0,7.0,Hybrid,3.76,2.18
+Karnataka,2015,Kharif,Cotton,809.0,29.9,144.0,54.0,Traditional,0.91,2.29
+Andhra Pradesh,2021,Kharif,Maize,603.0,29.0,167.0,36.0,Hybrid,1.06,5.24
+Tamil Nadu,2018,Kharif,Cotton,862.0,32.1,164.0,29.0,Traditional,4.76,1.8
+Karnataka,2018,Rabi,Chickpea,421.0,25.0,152.0,44.0,Traditional,1.16,1.13
+Punjab,2015,Kharif,Cotton,879.0,28.9,51.0,78.0,Hybrid,2.78,2.24
+Karnataka,2020,Kharif,Cotton,999.0,29.4,132.0,47.0,Traditional,3.42,2.2
+Andhra Pradesh,2018,Rabi,Wheat,552.0,24.4,110.0,39.0,Hybrid,1.8,4.51
+Maharashtra,2023,Rabi,Chickpea,418.0,20.2,23.0,39.0,Hybrid,4.31,1.52
+Tamil Nadu,2024,Kharif,Cotton,1004.0,32.1,82.0,13.0,Traditional,1.73,1.67
+Punjab,2018,Kharif,Cotton,250.0,26.1,119.0,51.0,Traditional,1.67,1.61
+Maharashtra,2024,Rabi,Chickpea,389.0,19.6,122.0,55.0,Hybrid,2.76,1.56
+Telangana,2016,Kharif,Groundnut,405.0,30.0,94.0,62.0,Hybrid,2.4,2.9
+Telangana,2018,Rabi,Chickpea,352.0,22.5,190.0,34.0,Hybrid,1.97,1.98
+Andhra Pradesh,2024,Kharif,Rice,887.0,28.3,130.0,40.0,Hybrid,1.02,5.43
+Karnataka,2019,Rabi,Wheat,479.0,24.3,138.0,68.0,Traditional,6.14,4.33
+Telangana,2015,Kharif,Groundnut,659.0,27.9,97.0,61.0,Hybrid,10.94,2.67
+Maharashtra,2019,Rabi,Chickpea,409.0,19.3,188.0,2.0,Hybrid,1.19,1.81
+Karnataka,2020,Kharif,Rice,593.0,28.6,112.0,28.0,Traditional,2.56,5.16
+Karnataka,2024,Kharif,Cotton,1166.0,26.6,188.0,30.0,Traditional,0.29,1.75
+Punjab,2017,Rabi,Wheat,182.0,22.1,139.0,61.0,Traditional,2.59,4.31
+Karnataka,2021,Rabi,Wheat,392.0,22.2,122.0,16.0,Hybrid,6.26,5.13
+Maharashtra,2022,Rabi,Wheat,590.0,19.7,86.0,7.0,Hybrid,4.8,3.82
+Andhra Pradesh,2019,Kharif,Cotton,804.0,31.1,188.0,36.0,Traditional,0.46,2.3
+Karnataka,2016,Kharif,Cotton,732.0,27.7,68.0,24.0,Hybrid,7.17,2.12
+Karnataka,2021,Rabi,Wheat,382.0,21.5,115.0,64.0,Hybrid,0.52,6.67
+Punjab,2023,Rabi,Chickpea,409.0,19.6,119.0,7.0,Traditional,4.39,1.38
+Karnataka,2015,Kharif,Maize,1023.0,30.4,64.0,52.0,Traditional,2.23,3.39
+Andhra Pradesh,2015,Kharif,Groundnut,888.0,29.3,114.0,24.0,Hybrid,4.21,2.5
+Telangana,2023,Rabi,Chickpea,492.0,19.5,131.0,32.0,Traditional,4.16,1.41
+Maharashtra,2017,Rabi,Chickpea,301.0,20.9,69.0,46.0,Traditional,3.94,1.23
+Tamil Nadu,2022,Rabi,Wheat,252.0,20.8,97.0,94.0,Hybrid,4.02,4.7
+Maharashtra,2019,Kharif,Groundnut,721.0,31.1,113.0,25.0,Traditional,3.2,1.87
+Punjab,2018,Rabi,Wheat,303.0,20.3,49.0,63.0,Hybrid,2.77,5.29
+Telangana,2024,Kharif,Maize,1091.0,26.8,116.0,17.0,Traditional,1.32,2.91
+Andhra Pradesh,2015,Rabi,Wheat,355.0,18.3,110.0,9.0,Hybrid,1.06,4.79
+Andhra Pradesh,2022,Rabi,Chickpea,392.0,25.2,64.0,34.0,Hybrid,0.55,1.69
+Karnataka,2023,Kharif,Groundnut,434.0,29.6,170.0,50.0,Traditional,2.75,2.36
+Tamil Nadu,2015,Kharif,Cotton,711.0,31.7,58.0,62.0,Traditional,2.62,1.79
+Andhra Pradesh,2021,Rabi,Chickpea,297.0,21.2,36.0,35.0,Traditional,2.51,1.23
+Punjab,2023,Kharif,Cotton,314.0,30.8,103.0,29.0,Traditional,3.56,1.51
+Tamil Nadu,2016,Kharif,Cotton,593.0,29.1,121.0,42.0,Hybrid,2.93,2.22
+Telangana,2016,Kharif,Groundnut,481.0,29.3,138.0,37.0,Traditional,4.39,2.26
+Karnataka,2016,Rabi,Wheat,597.0,20.2,157.0,10.0,Traditional,2.01,3.86
+Maharashtra,2022,Kharif,Rice,736.0,28.2,108.0,91.0,Traditional,3.83,5.73
+Punjab,2018,Kharif,Cotton,821.0,29.8,129.0,49.0,Traditional,1.26,1.71
+Tamil Nadu,2024,Rabi,Chickpea,381.0,18.0,46.0,8.0,Traditional,1.1,1.38
+Telangana,2019,Rabi,Wheat,754.0,22.2,176.0,3.0,Traditional,1.12,3.42
+Maharashtra,2017,Kharif,Cotton,863.0,27.8,102.0,74.0,Hybrid,3.26,2.77
+Tamil Nadu,2021,Rabi,Wheat,261.0,24.1,106.0,55.0,Hybrid,5.61,5.5
+Andhra Pradesh,2017,Rabi,Chickpea,453.0,23.7,103.0,79.0,Hybrid,0.81,1.65
+Tamil Nadu,2021,Rabi,Wheat,433.0,23.7,114.0,33.0,Traditional,2.53,4.6
+Punjab,2015,Kharif,Groundnut,635.0,27.0,119.0,31.0,Hybrid,1.29,2.48
+Telangana,2016,Kharif,Cotton,787.0,31.1,55.0,30.0,Traditional,1.81,2.04
+Tamil Nadu,2016,Kharif,Cotton,1076.0,29.3,81.0,56.0,Traditional,3.6,1.85
+Telangana,2021,Kharif,Maize,401.0,26.4,154.0,62.0,Hybrid,4.21,5.33
+Maharashtra,2023,Kharif,Maize,666.0,31.9,105.0,77.0,Hybrid,5.35,5.4
+Tamil Nadu,2021,Rabi,Chickpea,507.0,23.5,118.0,16.0,Hybrid,0.83,1.68
+Telangana,2023,Kharif,Groundnut,927.0,31.3,92.0,67.0,Hybrid,6.38,2.16
+Tamil Nadu,2018,Rabi,Chickpea,380.0,21.9,113.0,5.0,Traditional,4.55,1.22
+Telangana,2020,Kharif,Cotton,622.0,27.0,56.0,61.0,Traditional,2.19,2.04
+Punjab,2022,Kharif,Maize,735.0,30.0,129.0,17.0,Traditional,0.48,3.87
+Telangana,2024,Kharif,Maize,426.0,29.3,137.0,38.0,Traditional,2.95,4.1
+Telangana,2015,Rabi,Wheat,278.0,23.7,102.0,32.0,Hybrid,2.72,5.29
+Andhra Pradesh,2023,Kharif,Maize,588.0,28.3,122.0,71.0,Hybrid,2.12,6.03
+Tamil Nadu,2020,Kharif,Maize,495.0,30.5,128.0,69.0,Hybrid,2.25,4.83
+Maharashtra,2024,Rabi,Wheat,735.0,22.7,128.0,31.0,Traditional,1.13,4.12
+Telangana,2020,Kharif,Rice,1194.0,31.4,64.0,13.0,Traditional,0.44,4.53
+Tamil Nadu,2022,Kharif,Cotton,648.0,30.9,125.0,74.0,Traditional,1.82,1.78
+Maharashtra,2017,Kharif,Cotton,982.0,30.1,82.0,62.0,Hybrid,1.54,2.21
+Punjab,2015,Rabi,Chickpea,321.0,22.0,171.0,83.0,Traditional,3.13,1.76
+Andhra Pradesh,2022,Kharif,Groundnut,481.0,30.1,157.0,77.0,Hybrid,3.48,2.72
+Maharashtra,2015,Kharif,Cotton,828.0,30.2,102.0,31.0,Traditional,1.25,1.95
+Tamil Nadu,2017,Kharif,Rice,1285.0,28.8,93.0,44.0,Traditional,3.05,4.68
+Karnataka,2020,Rabi,Wheat,523.0,22.9,111.0,24.0,Traditional,3.34,4.11
+Telangana,2018,Kharif,Cotton,967.0,30.2,99.0,31.0,Traditional,1.45,1.7
+Karnataka,2022,Kharif,Maize,861.0,28.6,168.0,31.0,Hybrid,1.54,4.39
+Tamil Nadu,2017,Rabi,Chickpea,236.0,22.3,236.0,79.0,Traditional,1.69,1.74
+Punjab,2024,Kharif,Maize,457.0,26.6,143.0,20.0,Hybrid,2.05,4.09
+Telangana,2017,Kharif,Rice,1464.0,30.7,191.0,46.0,Traditional,2.41,5.01
+Andhra Pradesh,2020,Rabi,Chickpea,279.0,23.3,39.0,48.0,Traditional,2.15,0.96
+Punjab,2015,Kharif,Maize,690.0,29.5,148.0,69.0,Hybrid,5.69,5.75
+Andhra Pradesh,2017,Kharif,Rice,1341.0,26.3,117.0,36.0,Traditional,6.2,4.36
+Karnataka,2023,Kharif,Rice,558.0,28.3,177.0,48.0,Traditional,1.57,4.62
+Tamil Nadu,2017,Kharif,Maize,915.0,28.7,152.0,38.0,Traditional,4.82,4.38
+Punjab,2018,Rabi,Chickpea,423.0,25.3,91.0,12.0,Hybrid,5.33,1.62
+Punjab,2015,Kharif,Groundnut,439.0,27.9,0.0,23.0,Hybrid,2.4,2.44
+Tamil Nadu,2023,Kharif,Groundnut,423.0,28.1,108.0,44.0,Traditional,1.26,2.49
+Andhra Pradesh,2023,Rabi,Wheat,463.0,22.3,138.0,18.0,Hybrid,9.83,5.19
+Tamil Nadu,2018,Kharif,Maize,465.0,30.4,141.0,54.0,Hybrid,1.65,5.1
+Punjab,2023,Kharif,Cotton,955.0,29.5,158.0,37.0,Traditional,1.67,1.79
+Telangana,2021,Kharif,Cotton,1065.0,26.5,114.0,70.0,Hybrid,14.43,2.31
+Telangana,2015,Kharif,Maize,544.0,28.3,15.0,32.0,Hybrid,2.04,4.8
+Maharashtra,2019,Kharif,Groundnut,404.0,30.4,104.0,89.0,Traditional,2.48,2.09
+Punjab,2015,Kharif,Cotton,619.0,30.0,98.0,26.0,Hybrid,1.02,2.36
+Andhra Pradesh,2019,Kharif,Maize,731.0,27.6,136.0,65.0,Hybrid,1.5,4.98
+Karnataka,2015,Rabi,Chickpea,292.0,19.9,115.0,29.0,Hybrid,2.0,1.68
+Andhra Pradesh,2020,Kharif,Cotton,990.0,29.3,115.0,64.0,Hybrid,0.41,2.16
+Punjab,2015,Rabi,Wheat,361.0,22.4,56.0,61.0,Hybrid,4.81,4.64
+Karnataka,2016,Rabi,Wheat,360.0,21.3,59.0,19.0,Traditional,3.26,3.1
+Maharashtra,2019,Rabi,Chickpea,341.0,23.2,167.0,63.0,Hybrid,3.27,1.8
+Telangana,2022,Kharif,Rice,815.0,32.6,139.0,25.0,Hybrid,1.87,5.86
+Andhra Pradesh,2017,Rabi,Chickpea,349.0,17.9,199.0,33.0,Traditional,0.4,1.27
+Punjab,2024,Kharif,Rice,1378.0,28.5,133.0,58.0,Traditional,11.74,5.55
+Punjab,2021,Kharif,Cotton,958.0,31.3,106.0,41.0,Hybrid,1.72,1.95
+Telangana,2015,Kharif,Groundnut,392.0,30.4,141.0,48.0,Traditional,2.57,2.05
+Tamil Nadu,2017,Kharif,Cotton,1248.0,30.7,108.0,79.0,Hybrid,1.71,2.22
+Telangana,2018,Kharif,Groundnut,348.0,27.1,104.0,26.0,Hybrid,1.04,2.4
+Andhra Pradesh,2023,Rabi,Chickpea,438.0,17.7,110.0,18.0,Traditional,2.39,1.3
+Andhra Pradesh,2024,Rabi,Chickpea,325.0,20.7,130.0,51.0,Hybrid,2.04,2.16
+Karnataka,2015,Kharif,Rice,669.0,31.5,163.0,55.0,Traditional,4.54,4.86
+Andhra Pradesh,2024,Rabi,Wheat,389.0,24.0,153.0,34.0,Traditional,2.2,4.65
+Karnataka,2019,Rabi,Wheat,586.0,24.3,98.0,52.0,Hybrid,0.35,3.92
+Andhra Pradesh,2020,Kharif,Cotton,1078.0,28.0,142.0,39.0,Traditional,7.22,2.1
+Andhra Pradesh,2019,Kharif,Groundnut,582.0,28.1,96.0,42.0,Hybrid,3.45,3.2
+Andhra Pradesh,2017,Kharif,Cotton,677.0,27.1,108.0,21.0,Traditional,0.51,1.96
+Maharashtra,2020,Kharif,Rice,1405.0,27.7,169.0,31.0,Traditional,0.7,4.48
+Tamil Nadu,2016,Rabi,Wheat,360.0,20.5,82.0,60.0,Traditional,1.06,4.73
+Tamil Nadu,2017,Rabi,Wheat,443.0,21.8,50.0,43.0,Traditional,7.12,4.13
+Punjab,2023,Kharif,Groundnut,599.0,28.4,179.0,8.0,Traditional,1.51,2.5
+Karnataka,2018,Kharif,Groundnut,673.0,30.3,191.0,25.0,Hybrid,1.49,2.96
+Punjab,2018,Kharif,Groundnut,612.0,28.6,125.0,59.0,Hybrid,2.96,2.82
+Andhra Pradesh,2024,Kharif,Maize,851.0,24.9,178.0,51.0,Hybrid,1.52,4.82
+Maharashtra,2021,Kharif,Rice,1330.0,28.4,132.0,53.0,Traditional,6.02,4.8
+Telangana,2024,Kharif,Rice,1398.0,24.8,130.0,54.0,Traditional,6.39,4.83
+Andhra Pradesh,2016,Rabi,Chickpea,393.0,23.6,48.0,75.0,Traditional,1.06,1.5
+Tamil Nadu,2022,Rabi,Chickpea,322.0,21.6,131.0,64.0,Traditional,3.15,1.8
+Maharashtra,2022,Kharif,Cotton,690.0,28.1,120.0,25.0,Hybrid,3.44,2.27
+Punjab,2023,Kharif,Rice,1502.0,28.4,139.0,55.0,Traditional,2.44,5.15
+Andhra Pradesh,2023,Rabi,Chickpea,155.0,23.5,67.0,58.0,Traditional,1.34,1.09
+Karnataka,2021,Kharif,Maize,1092.0,29.1,137.0,15.0,Hybrid,4.06,4.58
+Maharashtra,2023,Kharif,Groundnut,809.0,27.0,92.0,51.0,Hybrid,0.39,2.12
+Telangana,2023,Kharif,Cotton,532.0,28.5,139.0,31.0,Traditional,7.49,1.86
+Andhra Pradesh,2022,Kharif,Groundnut,570.0,29.6,82.0,40.0,Hybrid,2.44,2.46
+Andhra Pradesh,2020,Rabi,Chickpea,438.0,23.5,69.0,60.0,Hybrid,1.42,1.64
+Karnataka,2015,Kharif,Rice,1189.0,30.9,107.0,34.0,Traditional,1.44,4.78
+Punjab,2020,Kharif,Maize,654.0,29.0,193.0,34.0,Traditional,1.79,5.05
+Punjab,2015,Rabi,Chickpea,346.0,17.9,41.0,7.0,Traditional,2.82,1.16
+Andhra Pradesh,2024,Kharif,Maize,817.0,28.7,230.0,32.0,Traditional,3.08,4.65
+Andhra Pradesh,2023,Rabi,Chickpea,328.0,24.8,157.0,23.0,Traditional,2.35,1.44
+Tamil Nadu,2023,Rabi,Wheat,490.0,19.6,157.0,55.0,Traditional,4.31,4.45
+Andhra Pradesh,2016,Kharif,Groundnut,669.0,31.1,62.0,59.0,Traditional,1.66,2.18
+Maharashtra,2016,Kharif,Rice,1256.0,30.3,115.0,48.0,Traditional,4.61,4.58
+Tamil Nadu,2019,Kharif,Maize,509.0,30.3,120.0,22.0,Traditional,2.08,3.67
+Karnataka,2022,Kharif,Maize,609.0,29.7,104.0,7.0,Traditional,1.99,3.61
+Andhra Pradesh,2021,Rabi,Chickpea,285.0,21.8,97.0,29.0,Hybrid,6.05,1.78
+Telangana,2016,Kharif,Groundnut,267.0,30.7,98.0,38.0,Traditional,4.94,2.06
+Punjab,2021,Rabi,Wheat,464.0,23.6,116.0,38.0,Traditional,2.06,4.11
+Punjab,2023,Rabi,Chickpea,448.0,25.9,199.0,73.0,Traditional,1.79,1.6
+Andhra Pradesh,2020,Rabi,Wheat,343.0,19.8,92.0,12.0,Hybrid,0.16,4.8
+Telangana,2022,Kharif,Groundnut,607.0,26.0,98.0,40.0,Traditional,1.64,2.13
+Telangana,2021,Kharif,Maize,216.0,29.3,132.0,20.0,Traditional,1.26,3.14
+Karnataka,2015,Kharif,Rice,1081.0,29.6,155.0,56.0,Hybrid,8.17,6.27
+Karnataka,2018,Kharif,Cotton,220.0,31.0,188.0,61.0,Hybrid,4.76,2.2
+Punjab,2018,Kharif,Cotton,754.0,30.7,154.0,52.0,Traditional,0.09,2.44
+Tamil Nadu,2024,Kharif,Rice,1689.0,26.5,75.0,78.0,Traditional,3.41,4.62
+Tamil Nadu,2024,Kharif,Maize,462.0,30.0,80.0,92.0,Traditional,3.5,5.17
+Andhra Pradesh,2016,Rabi,Chickpea,339.0,21.3,161.0,37.0,Hybrid,3.41,1.81
+Karnataka,2017,Kharif,Groundnut,423.0,29.9,138.0,31.0,Traditional,2.93,2.17
+Punjab,2022,Kharif,Cotton,1041.0,27.0,145.0,52.0,Hybrid,0.56,2.45
+Telangana,2020,Rabi,Chickpea,368.0,20.0,52.0,24.0,Hybrid,1.67,1.75
+Tamil Nadu,2017,Kharif,Cotton,830.0,31.0,60.0,67.0,Traditional,1.04,1.78
+Andhra Pradesh,2019,Rabi,Chickpea,568.0,27.1,106.0,63.0,Hybrid,1.83,1.38
+Telangana,2021,Kharif,Groundnut,780.0,27.6,135.0,72.0,Traditional,2.25,2.28
+Tamil Nadu,2021,Rabi,Wheat,599.0,25.9,128.0,46.0,Traditional,2.48,3.69
+Maharashtra,2023,Kharif,Cotton,649.0,28.0,155.0,23.0,Traditional,1.31,1.91
+Andhra Pradesh,2015,Kharif,Maize,881.0,25.7,77.0,37.0,Hybrid,3.69,4.59
+Andhra Pradesh,2020,Kharif,Groundnut,388.0,28.9,156.0,55.0,Traditional,2.56,2.26
+Punjab,2017,Kharif,Cotton,726.0,28.1,66.0,54.0,Hybrid,3.07,2.0
+Tamil Nadu,2016,Rabi,Wheat,614.0,23.3,76.0,54.0,Hybrid,3.17,4.92
+Tamil Nadu,2022,Kharif,Maize,557.0,24.6,85.0,13.0,Hybrid,1.93,3.43
+Punjab,2021,Rabi,Wheat,414.0,22.7,60.0,48.0,Hybrid,0.72,5.23
+Maharashtra,2023,Kharif,Groundnut,550.0,27.1,103.0,15.0,Traditional,3.46,2.27
+Punjab,2019,Kharif,Cotton,590.0,29.6,117.0,35.0,Traditional,1.46,1.78
+Maharashtra,2017,Rabi,Chickpea,355.0,24.8,135.0,47.0,Traditional,2.04,1.27
+Punjab,2023,Kharif,Rice,1640.0,30.0,133.0,47.0,Hybrid,4.88,4.7
+Andhra Pradesh,2024,Kharif,Cotton,636.0,28.8,142.0,37.0,Hybrid,1.77,2.56
+Tamil Nadu,2019,Kharif,Maize,838.0,31.0,102.0,29.0,Hybrid,1.83,4.86
+Telangana,2021,Rabi,Wheat,617.0,21.5,119.0,33.0,Hybrid,13.04,4.69
+Telangana,2024,Kharif,Rice,1255.0,26.8,142.0,40.0,Traditional,4.62,5.17
+Maharashtra,2017,Kharif,Rice,1024.0,27.8,197.0,53.0,Hybrid,5.04,5.69
+Andhra Pradesh,2022,Kharif,Groundnut,387.0,28.2,81.0,71.0,Traditional,3.12,2.62
+Andhra Pradesh,2019,Kharif,Cotton,722.0,30.6,121.0,46.0,Hybrid,2.28,2.58
+Punjab,2018,Kharif,Rice,950.0,28.5,115.0,37.0,Traditional,6.64,4.22
+Telangana,2024,Kharif,Rice,1450.0,28.4,191.0,6.0,Hybrid,3.49,5.83
+Andhra Pradesh,2021,Kharif,Rice,1034.0,26.2,152.0,8.0,Traditional,4.4,4.74
+Telangana,2015,Kharif,Cotton,828.0,28.5,36.0,54.0,Hybrid,1.98,2.52
+Tamil Nadu,2018,Kharif,Maize,801.0,31.9,144.0,19.0,Traditional,4.91,3.51
+Karnataka,2020,Kharif,Rice,1652.0,27.1,187.0,63.0,Hybrid,2.99,5.6
+Karnataka,2020,Kharif,Groundnut,778.0,27.3,179.0,83.0,Hybrid,1.73,3.5
+Punjab,2021,Kharif,Cotton,994.0,26.8,130.0,79.0,Traditional,2.8,2.32
+Punjab,2021,Rabi,Wheat,379.0,19.6,169.0,56.0,Traditional,5.07,3.74
+Maharashtra,2016,Kharif,Groundnut,704.0,28.9,119.0,15.0,Hybrid,1.97,2.72
+Andhra Pradesh,2023,Kharif,Maize,918.0,29.4,152.0,25.0,Traditional,2.01,3.95
+Telangana,2019,Rabi,Wheat,488.0,22.5,108.0,4.0,Hybrid,1.17,3.97
+Tamil Nadu,2021,Rabi,Wheat,244.0,19.1,126.0,49.0,Hybrid,2.02,4.73
+Punjab,2022,Kharif,Cotton,972.0,28.9,119.0,36.0,Traditional,0.3,1.54
+Maharashtra,2015,Kharif,Rice,1287.0,28.7,105.0,7.0,Hybrid,1.83,4.44
+Tamil Nadu,2016,Rabi,Wheat,477.0,25.3,59.0,54.0,Traditional,2.28,4.49
+Karnataka,2021,Rabi,Chickpea,428.0,21.9,121.0,26.0,Hybrid,3.9,1.69
+Telangana,2015,Kharif,Cotton,817.0,28.4,79.0,51.0,Traditional,2.23,1.86
+Telangana,2023,Kharif,Cotton,249.0,27.9,128.0,35.0,Traditional,0.94,1.67
+Telangana,2018,Rabi,Wheat,620.0,24.7,136.0,31.0,Hybrid,4.23,4.16
+Karnataka,2022,Kharif,Groundnut,629.0,28.9,105.0,50.0,Traditional,2.55,2.75
+Punjab,2021,Kharif,Rice,1077.0,26.1,107.0,13.0,Traditional,2.6,4.02
+Punjab,2021,Rabi,Chickpea,387.0,23.1,176.0,22.0,Traditional,1.96,1.66
+Telangana,2020,Rabi,Wheat,760.0,24.3,57.0,55.0,Hybrid,1.71,3.88
+Andhra Pradesh,2023,Kharif,Rice,1146.0,32.2,86.0,44.0,Hybrid,3.91,4.55
+Maharashtra,2015,Kharif,Maize,699.0,29.0,98.0,44.0,Traditional,3.81,3.82
+Telangana,2022,Kharif,Groundnut,926.0,31.6,167.0,56.0,Traditional,3.47,2.11
+Andhra Pradesh,2020,Rabi,Wheat,319.0,23.8,100.0,48.0,Traditional,4.6,3.49
+Maharashtra,2023,Kharif,Maize,696.0,31.3,104.0,28.0,Hybrid,2.97,3.97
+Karnataka,2017,Kharif,Maize,592.0,31.6,100.0,64.0,Traditional,2.52,4.58
+Karnataka,2016,Kharif,Groundnut,695.0,27.2,27.0,95.0,Hybrid,5.1,2.5
+Punjab,2015,Kharif,Groundnut,729.0,28.5,92.0,70.0,Traditional,9.03,1.96
+Telangana,2019,Kharif,Rice,1271.0,31.4,76.0,44.0,Traditional,4.81,4.83
+Tamil Nadu,2023,Kharif,Maize,564.0,29.0,68.0,4.0,Traditional,8.02,3.29
+Punjab,2020,Kharif,Groundnut,647.0,31.5,102.0,4.0,Hybrid,2.56,2.47
+Maharashtra,2020,Kharif,Rice,1026.0,30.1,173.0,9.0,Hybrid,3.04,4.61
+Punjab,2020,Kharif,Groundnut,562.0,28.6,84.0,24.0,Hybrid,2.5,2.52
+Karnataka,2024,Kharif,Cotton,729.0,28.2,50.0,43.0,Traditional,2.85,1.82
+Karnataka,2024,Rabi,Chickpea,398.0,21.2,144.0,52.0,Traditional,1.01,1.58
+Maharashtra,2024,Rabi,Chickpea,216.0,22.1,117.0,44.0,Hybrid,1.86,1.66
+Punjab,2015,Kharif,Cotton,863.0,30.9,97.0,54.0,Traditional,3.07,1.96
+Telangana,2017,Kharif,Maize,685.0,26.8,109.0,45.0,Hybrid,3.48,5.04
+Tamil Nadu,2020,Kharif,Maize,549.0,28.5,148.0,52.0,Traditional,0.87,4.4
+Punjab,2020,Rabi,Wheat,578.0,23.7,100.0,35.0,Traditional,3.2,5.1
+Punjab,2020,Kharif,Maize,721.0,29.6,92.0,52.0,Hybrid,2.02,5.27
+Maharashtra,2018,Kharif,Groundnut,738.0,31.1,80.0,38.0,Traditional,2.6,1.94
+Punjab,2023,Kharif,Maize,381.0,32.5,134.0,28.0,Hybrid,0.23,3.7
+Punjab,2021,Rabi,Wheat,349.0,21.9,163.0,9.0,Hybrid,2.64,4.95
+Telangana,2016,Kharif,Rice,894.0,28.4,165.0,10.0,Traditional,6.66,4.54
+Andhra Pradesh,2019,Kharif,Groundnut,321.0,29.5,117.0,47.0,Traditional,7.04,2.06
+Telangana,2023,Kharif,Groundnut,393.0,29.9,70.0,66.0,Traditional,8.75,2.19
+Punjab,2016,Rabi,Wheat,234.0,23.1,162.0,54.0,Traditional,0.21,5.18
+Maharashtra,2019,Rabi,Wheat,583.0,22.1,152.0,8.0,Hybrid,0.87,4.47
+Andhra Pradesh,2024,Rabi,Chickpea,327.0,20.5,97.0,54.0,Hybrid,7.94,2.3
+Maharashtra,2019,Kharif,Rice,1010.0,26.9,168.0,60.0,Traditional,0.43,4.12
+Telangana,2023,Kharif,Maize,844.0,30.6,100.0,48.0,Hybrid,5.53,3.49
+Punjab,2023,Kharif,Groundnut,851.0,30.7,118.0,55.0,Traditional,2.34,1.98
+Karnataka,2023,Rabi,Wheat,578.0,19.5,99.0,78.0,Traditional,2.21,5.12
+Telangana,2018,Rabi,Chickpea,351.0,23.2,84.0,68.0,Hybrid,3.11,1.8
+Andhra Pradesh,2021,Kharif,Groundnut,840.0,23.8,133.0,44.0,Hybrid,1.11,2.35
+Andhra Pradesh,2022,Kharif,Cotton,269.0,30.2,156.0,36.0,Hybrid,6.29,1.94
+Punjab,2018,Kharif,Groundnut,775.0,27.9,135.0,17.0,Traditional,1.06,2.43
+Andhra Pradesh,2018,Kharif,Cotton,524.0,28.4,148.0,15.0,Hybrid,1.0,2.34
+Punjab,2016,Kharif,Groundnut,543.0,29.2,125.0,16.0,Hybrid,1.77,2.91
+Telangana,2022,Kharif,Maize,901.0,27.2,102.0,89.0,Hybrid,6.97,4.82
+Maharashtra,2020,Rabi,Wheat,466.0,21.9,165.0,50.0,Hybrid,0.7,6.45
+Punjab,2019,Kharif,Groundnut,840.0,31.9,103.0,56.0,Hybrid,1.69,2.52
+Punjab,2023,Kharif,Cotton,899.0,29.4,120.0,91.0,Hybrid,1.4,2.55
+Tamil Nadu,2016,Kharif,Groundnut,495.0,30.7,153.0,41.0,Hybrid,3.64,2.59
+Telangana,2023,Rabi,Wheat,452.0,25.6,137.0,77.0,Traditional,5.01,4.49
+Punjab,2016,Rabi,Wheat,418.0,22.3,185.0,31.0,Traditional,0.95,4.48
+Telangana,2018,Rabi,Chickpea,417.0,23.4,138.0,31.0,Traditional,3.34,1.44
+Punjab,2024,Kharif,Rice,568.0,28.4,115.0,25.0,Traditional,1.78,3.19
+Punjab,2015,Kharif,Groundnut,597.0,30.4,103.0,54.0,Hybrid,1.47,2.49
+Tamil Nadu,2019,Rabi,Wheat,646.0,22.3,124.0,51.0,Traditional,2.13,3.74
+Karnataka,2024,Kharif,Maize,800.0,26.9,231.0,31.0,Traditional,1.67,3.73
+Punjab,2022,Kharif,Groundnut,803.0,29.9,145.0,68.0,Hybrid,7.36,2.85
+Andhra Pradesh,2023,Kharif,Cotton,923.0,28.9,88.0,21.0,Traditional,5.08,1.56
+Andhra Pradesh,2023,Kharif,Maize,474.0,29.5,109.0,38.0,Hybrid,4.24,5.27
+Punjab,2021,Kharif,Cotton,695.0,26.7,110.0,74.0,Hybrid,4.41,2.48
+Maharashtra,2022,Kharif,Groundnut,571.0,27.1,149.0,49.0,Traditional,0.74,2.68
+Maharashtra,2015,Rabi,Wheat,610.0,21.7,163.0,44.0,Hybrid,4.06,5.31
+Andhra Pradesh,2022,Rabi,Wheat,545.0,23.5,148.0,55.0,Hybrid,1.16,5.03
+Karnataka,2018,Kharif,Cotton,736.0,29.3,200.0,58.0,Hybrid,0.93,2.41
+Tamil Nadu,2020,Rabi,Chickpea,311.0,22.7,89.0,76.0,Traditional,0.71,1.45
+Tamil Nadu,2016,Rabi,Chickpea,362.0,23.2,122.0,20.0,Hybrid,1.92,1.95
+Punjab,2017,Kharif,Rice,713.0,29.1,135.0,34.0,Hybrid,0.3,4.72
+Karnataka,2017,Kharif,Rice,841.0,26.1,79.0,71.0,Hybrid,0.91,5.19
+Telangana,2021,Kharif,Groundnut,643.0,29.7,169.0,54.0,Hybrid,1.13,2.75
+Punjab,2022,Kharif,Maize,761.0,24.5,77.0,39.0,Traditional,3.32,3.95
+Karnataka,2022,Kharif,Rice,920.0,28.3,63.0,38.0,Hybrid,1.54,5.31
+Telangana,2017,Kharif,Groundnut,655.0,30.6,96.0,49.0,Traditional,0.33,2.04
+Andhra Pradesh,2020,Kharif,Cotton,569.0,26.5,128.0,37.0,Traditional,2.43,1.86
+Punjab,2024,Rabi,Chickpea,441.0,22.5,113.0,60.0,Hybrid,1.55,1.8
+Telangana,2024,Rabi,Wheat,416.0,20.5,131.0,83.0,Traditional,1.34,4.51
+Maharashtra,2018,Rabi,Chickpea,424.0,18.5,91.0,40.0,Traditional,1.81,1.37
+Maharashtra,2015,Kharif,Cotton,607.0,26.7,73.0,18.0,Hybrid,3.51,2.04
+Punjab,2020,Kharif,Cotton,354.0,31.0,76.0,48.0,Traditional,3.51,2.0
+Karnataka,2016,Kharif,Rice,1058.0,29.3,88.0,42.0,Hybrid,0.57,5.43
+Telangana,2024,Rabi,Chickpea,438.0,21.6,60.0,58.0,Hybrid,3.95,1.66
+Maharashtra,2022,Kharif,Maize,759.0,28.5,58.0,61.0,Traditional,1.83,4.5
+Maharashtra,2022,Kharif,Cotton,631.0,30.0,92.0,56.0,Traditional,1.52,2.09
+Telangana,2024,Kharif,Rice,1002.0,29.6,81.0,23.0,Hybrid,3.71,4.41
+Tamil Nadu,2023,Kharif,Groundnut,778.0,28.1,128.0,25.0,Hybrid,1.92,2.45
+Karnataka,2020,Kharif,Cotton,602.0,31.4,121.0,30.0,Traditional,2.92,1.68
+Maharashtra,2023,Rabi,Wheat,398.0,22.7,152.0,37.0,Hybrid,0.49,5.41
+Karnataka,2019,Kharif,Groundnut,575.0,28.6,173.0,30.0,Hybrid,6.73,3.1
+Punjab,2018,Kharif,Rice,465.0,28.3,122.0,44.0,Hybrid,1.16,5.86
+Maharashtra,2020,Kharif,Cotton,1061.0,27.2,134.0,29.0,Traditional,4.46,1.66
+Andhra Pradesh,2021,Rabi,Chickpea,407.0,22.1,72.0,21.0,Traditional,4.49,1.38
+Andhra Pradesh,2023,Kharif,Maize,855.0,31.6,159.0,93.0,Traditional,1.34,4.72
+Karnataka,2016,Kharif,Maize,771.0,27.3,145.0,7.0,Traditional,1.45,4.22
+Maharashtra,2017,Kharif,Rice,1589.0,29.7,116.0,35.0,Traditional,1.2,4.47
+Telangana,2022,Rabi,Chickpea,493.0,23.0,182.0,77.0,Hybrid,5.04,2.15
+Karnataka,2021,Rabi,Wheat,671.0,24.2,167.0,13.0,Traditional,1.28,2.7
+Maharashtra,2022,Rabi,Chickpea,413.0,23.4,189.0,44.0,Traditional,3.31,1.66
+Telangana,2015,Rabi,Wheat,448.0,23.4,28.0,36.0,Traditional,3.89,3.46
+Andhra Pradesh,2017,Rabi,Wheat,820.0,21.0,128.0,6.0,Traditional,4.48,2.97
+Tamil Nadu,2024,Rabi,Chickpea,399.0,22.6,92.0,88.0,Hybrid,7.74,1.73
+Telangana,2017,Kharif,Rice,1468.0,29.4,109.0,48.0,Traditional,0.7,5.63
+Andhra Pradesh,2018,Rabi,Wheat,335.0,25.2,105.0,38.0,Traditional,2.27,3.86
+Punjab,2019,Kharif,Cotton,742.0,28.1,103.0,36.0,Hybrid,1.71,2.36
+Karnataka,2018,Kharif,Groundnut,94.0,31.0,92.0,15.0,Traditional,2.76,1.32
+Karnataka,2019,Kharif,Maize,872.0,26.7,49.0,65.0,Hybrid,2.88,4.68
+Telangana,2015,Kharif,Cotton,580.0,29.7,133.0,65.0,Hybrid,1.03,2.57
+Tamil Nadu,2021,Kharif,Cotton,1068.0,32.7,217.0,77.0,Traditional,2.98,2.04
+Telangana,2018,Kharif,Cotton,1134.0,30.8,96.0,3.0,Hybrid,2.45,1.63
+Karnataka,2019,Kharif,Groundnut,479.0,32.6,130.0,14.0,Hybrid,2.68,2.01
+Tamil Nadu,2023,Rabi,Chickpea,516.0,20.6,147.0,9.0,Traditional,1.96,1.35
+Tamil Nadu,2022,Rabi,Chickpea,458.0,26.0,185.0,10.0,Hybrid,1.26,1.62
+Andhra Pradesh,2023,Rabi,Wheat,428.0,22.2,134.0,83.0,Hybrid,3.67,4.99
+Andhra Pradesh,2019,Kharif,Rice,931.0,28.9,88.0,40.0,Hybrid,1.16,5.57
+Telangana,2020,Rabi,Chickpea,485.0,23.1,41.0,63.0,Hybrid,1.41,1.6
+Andhra Pradesh,2021,Kharif,Rice,635.0,25.9,151.0,47.0,Hybrid,0.48,5.13
+Telangana,2018,Kharif,Maize,743.0,29.0,91.0,36.0,Hybrid,9.45,4.73
+Telangana,2017,Rabi,Wheat,512.0,21.8,179.0,29.0,Hybrid,4.36,5.89
+Telangana,2017,Rabi,Wheat,241.0,20.8,152.0,56.0,Traditional,2.37,3.63
+Karnataka,2017,Kharif,Cotton,778.0,28.1,146.0,84.0,Traditional,0.94,2.39
+Telangana,2016,Kharif,Rice,1286.0,30.4,86.0,26.0,Traditional,6.91,3.87
+Andhra Pradesh,2022,Rabi,Chickpea,577.0,23.7,131.0,61.0,Traditional,12.5,1.57
+Punjab,2020,Rabi,Wheat,552.0,21.8,120.0,42.0,Traditional,3.37,4.52
+Telangana,2024,Rabi,Chickpea,449.0,23.9,112.0,33.0,Traditional,1.19,1.52
+Telangana,2020,Rabi,Wheat,219.0,23.8,120.0,47.0,Hybrid,4.38,4.21
+Punjab,2017,Kharif,Cotton,441.0,28.2,91.0,19.0,Hybrid,2.4,1.91
+Karnataka,2018,Rabi,Chickpea,326.0,20.8,142.0,40.0,Hybrid,1.06,1.67
+Andhra Pradesh,2024,Kharif,Rice,809.0,27.0,87.0,61.0,Hybrid,2.64,6.59
+Punjab,2015,Kharif,Maize,606.0,28.7,93.0,17.0,Hybrid,1.53,4.72
+Karnataka,2019,Kharif,Rice,1033.0,28.7,138.0,51.0,Traditional,0.81,4.31
+Punjab,2018,Rabi,Chickpea,545.0,20.6,174.0,68.0,Traditional,5.15,1.28
+Punjab,2019,Kharif,Maize,729.0,26.2,138.0,19.0,Traditional,1.93,3.45
+Punjab,2022,Kharif,Cotton,889.0,29.7,62.0,43.0,Traditional,0.78,1.75
+Andhra Pradesh,2023,Kharif,Groundnut,572.0,28.3,89.0,56.0,Hybrid,1.38,3.26
+Karnataka,2021,Kharif,Groundnut,471.0,27.6,56.0,81.0,Hybrid,0.9,2.84
+Karnataka,2021,Kharif,Groundnut,593.0,29.4,43.0,56.0,Traditional,1.95,2.08
+Telangana,2016,Kharif,Groundnut,431.0,28.7,190.0,44.0,Traditional,1.64,2.07
+Punjab,2023,Kharif,Rice,1341.0,27.4,95.0,27.0,Traditional,4.73,5.37
+Tamil Nadu,2019,Kharif,Groundnut,128.0,29.7,177.0,29.0,Traditional,0.56,1.48
+Andhra Pradesh,2016,Kharif,Maize,570.0,28.7,221.0,11.0,Hybrid,3.28,4.42
+Maharashtra,2023,Rabi,Chickpea,601.0,22.7,139.0,57.0,Traditional,5.57,1.27
+Karnataka,2016,Rabi,Wheat,482.0,20.9,223.0,77.0,Traditional,1.84,6.76
+Karnataka,2020,Kharif,Maize,1361.0,27.6,104.0,24.0,Hybrid,12.72,2.88
+Tamil Nadu,2015,Rabi,Chickpea,371.0,21.9,100.0,77.0,Hybrid,1.29,2.09
+Punjab,2019,Kharif,Groundnut,441.0,32.1,111.0,58.0,Traditional,1.15,2.2
+Tamil Nadu,2017,Kharif,Maize,305.0,26.6,126.0,35.0,Traditional,4.71,3.47
+Telangana,2021,Kharif,Groundnut,633.0,27.4,85.0,15.0,Hybrid,1.71,2.84
+Punjab,2016,Kharif,Rice,1307.0,27.8,44.0,52.0,Traditional,4.3,5.64
+Tamil Nadu,2015,Kharif,Groundnut,841.0,28.9,161.0,44.0,Traditional,3.56,2.15
+Tamil Nadu,2019,Kharif,Maize,379.0,27.1,34.0,63.0,Hybrid,0.42,4.09
+Tamil Nadu,2021,Kharif,Rice,529.0,32.0,97.0,20.0,Hybrid,1.94,4.19
+Karnataka,2019,Rabi,Chickpea,344.0,21.1,123.0,35.0,Hybrid,3.24,1.76
+Punjab,2018,Rabi,Chickpea,375.0,23.2,92.0,40.0,Traditional,2.64,1.26
+Karnataka,2020,Rabi,Wheat,409.0,19.7,124.0,65.0,Hybrid,4.25,5.42
+Tamil Nadu,2024,Kharif,Cotton,823.0,31.8,143.0,29.0,Traditional,5.39,1.92
+Punjab,2018,Kharif,Maize,429.0,26.6,60.0,10.0,Hybrid,1.48,3.57
+Tamil Nadu,2015,Rabi,Wheat,294.0,22.4,116.0,32.0,Hybrid,1.08,3.96
+Maharashtra,2021,Kharif,Maize,937.0,29.2,129.0,26.0,Traditional,1.4,3.98
+Telangana,2022,Rabi,Chickpea,269.0,25.1,126.0,5.0,Traditional,4.37,1.25
+Andhra Pradesh,2015,Rabi,Chickpea,369.0,21.9,91.0,34.0,Traditional,0.6,1.4
+Andhra Pradesh,2016,Rabi,Wheat,196.0,20.2,118.0,29.0,Hybrid,9.72,4.01
+Punjab,2018,Kharif,Cotton,686.0,30.4,119.0,71.0,Traditional,6.14,2.08
+Punjab,2015,Kharif,Rice,1300.0,28.5,129.0,57.0,Traditional,1.23,5.11
+Karnataka,2016,Kharif,Rice,1310.0,30.0,184.0,66.0,Traditional,3.05,5.35
+Tamil Nadu,2018,Kharif,Groundnut,531.0,29.5,116.0,81.0,Traditional,2.25,2.53
+Maharashtra,2019,Rabi,Wheat,682.0,20.9,169.0,80.0,Hybrid,1.34,5.38
+Telangana,2019,Kharif,Rice,774.0,29.4,103.0,58.0,Hybrid,2.47,6.94
+Tamil Nadu,2016,Kharif,Groundnut,779.0,28.5,162.0,20.0,Traditional,6.63,2.33
+Andhra Pradesh,2015,Kharif,Cotton,839.0,31.9,113.0,9.0,Hybrid,9.9,1.79
+Punjab,2022,Kharif,Maize,425.0,28.9,105.0,15.0,Hybrid,4.0,4.07
+Punjab,2019,Kharif,Rice,1944.0,27.9,119.0,62.0,Traditional,1.53,4.2
+Tamil Nadu,2017,Kharif,Cotton,637.0,29.0,206.0,24.0,Traditional,0.5,1.99
+Karnataka,2020,Kharif,Maize,892.0,30.0,146.0,19.0,Hybrid,3.25,4.1
+Tamil Nadu,2023,Kharif,Rice,1257.0,31.0,188.0,32.0,Hybrid,1.83,5.33
+Telangana,2022,Kharif,Maize,575.0,31.9,108.0,81.0,Traditional,0.84,4.16
+Andhra Pradesh,2023,Kharif,Groundnut,499.0,31.8,154.0,39.0,Traditional,5.11,2.38
+Telangana,2015,Rabi,Chickpea,344.0,20.9,97.0,20.0,Traditional,2.24,1.44
+Andhra Pradesh,2015,Kharif,Rice,1984.0,26.2,120.0,26.0,Traditional,0.89,3.05
+Telangana,2017,Kharif,Cotton,681.0,27.7,67.0,75.0,Traditional,5.65,1.83
+Telangana,2021,Rabi,Chickpea,441.0,21.8,58.0,59.0,Traditional,4.98,1.37
+Punjab,2024,Kharif,Maize,367.0,24.8,131.0,65.0,Traditional,5.28,3.69
+Andhra Pradesh,2021,Rabi,Chickpea,417.0,21.8,76.0,43.0,Traditional,2.46,1.42
+Karnataka,2020,Rabi,Chickpea,416.0,21.6,117.0,25.0,Hybrid,1.62,2.16
+Maharashtra,2018,Rabi,Wheat,210.0,24.6,153.0,23.0,Hybrid,0.99,3.7
+Karnataka,2016,Rabi,Chickpea,322.0,21.1,55.0,20.0,Hybrid,4.78,1.56
+Punjab,2022,Kharif,Cotton,682.0,29.1,152.0,57.0,Hybrid,0.9,2.79
+Telangana,2016,Kharif,Cotton,690.0,31.6,123.0,14.0,Hybrid,5.42,2.34
+Telangana,2019,Kharif,Cotton,461.0,30.5,109.0,52.0,Traditional,1.92,1.78
+Maharashtra,2016,Kharif,Cotton,668.0,30.9,85.0,21.0,Traditional,3.34,1.72
+Telangana,2019,Kharif,Cotton,318.0,26.1,152.0,32.0,Hybrid,3.94,1.91
+Telangana,2015,Kharif,Maize,579.0,32.5,174.0,39.0,Hybrid,1.6,4.28
+Tamil Nadu,2021,Kharif,Maize,1031.0,26.2,113.0,68.0,Traditional,0.6,3.59
+Maharashtra,2016,Kharif,Groundnut,726.0,27.9,119.0,54.0,Traditional,1.7,2.16
+Punjab,2019,Kharif,Cotton,664.0,28.9,128.0,17.0,Traditional,3.81,1.81
+Maharashtra,2020,Rabi,Chickpea,451.0,24.7,146.0,58.0,Hybrid,0.24,1.6
+Karnataka,2016,Kharif,Cotton,479.0,29.4,153.0,48.0,Hybrid,3.29,2.36
+Andhra Pradesh,2024,Rabi,Wheat,436.0,25.0,157.0,55.0,Hybrid,9.47,5.4
+Maharashtra,2024,Kharif,Rice,1292.0,26.8,167.0,26.0,Hybrid,1.92,6.19
+Karnataka,2023,Kharif,Rice,1103.0,30.0,169.0,74.0,Hybrid,2.55,5.94
+Andhra Pradesh,2023,Rabi,Chickpea,661.0,24.1,94.0,34.0,Hybrid,1.06,1.38
+Maharashtra,2015,Kharif,Cotton,849.0,28.3,171.0,36.0,Hybrid,8.93,2.82
+Punjab,2019,Kharif,Maize,560.0,29.0,114.0,47.0,Hybrid,3.38,5.37
+Karnataka,2016,Kharif,Groundnut,642.0,29.3,108.0,16.0,Hybrid,2.69,2.65
+Andhra Pradesh,2018,Kharif,Rice,1703.0,28.6,128.0,39.0,Traditional,1.99,4.27
+Maharashtra,2022,Kharif,Cotton,767.0,30.0,128.0,18.0,Hybrid,2.04,2.55
+Karnataka,2024,Rabi,Chickpea,169.0,21.5,112.0,87.0,Traditional,5.96,1.96
+Telangana,2023,Kharif,Groundnut,656.0,29.6,158.0,89.0,Traditional,1.99,2.83
+Telangana,2021,Kharif,Maize,604.0,27.7,40.0,44.0,Hybrid,9.79,4.69
+Andhra Pradesh,2015,Kharif,Cotton,693.0,26.2,94.0,38.0,Traditional,1.16,2.16
+Telangana,2016,Kharif,Groundnut,360.0,28.5,164.0,41.0,Hybrid,1.5,2.43
+Maharashtra,2019,Rabi,Chickpea,291.0,19.4,111.0,16.0,Traditional,3.31,1.43
+Tamil Nadu,2019,Kharif,Cotton,1112.0,28.1,75.0,32.0,Traditional,6.54,2.15
+Punjab,2015,Rabi,Chickpea,394.0,19.3,121.0,62.0,Hybrid,2.3,1.96
+Maharashtra,2019,Rabi,Wheat,436.0,20.8,127.0,24.0,Traditional,1.94,4.93
+Telangana,2024,Kharif,Groundnut,345.0,31.7,128.0,37.0,Hybrid,0.61,2.79
+Telangana,2023,Rabi,Wheat,476.0,23.1,72.0,40.0,Hybrid,2.9,4.99
+Telangana,2023,Rabi,Wheat,442.0,22.1,148.0,46.0,Hybrid,0.9,5.43
+Andhra Pradesh,2019,Kharif,Maize,829.0,32.2,107.0,74.0,Traditional,3.46,3.6
+Andhra Pradesh,2017,Rabi,Wheat,364.0,20.0,104.0,19.0,Hybrid,1.25,4.69
+Andhra Pradesh,2020,Rabi,Wheat,629.0,20.5,148.0,49.0,Traditional,1.63,4.79
+Andhra Pradesh,2015,Rabi,Chickpea,421.0,25.7,81.0,58.0,Hybrid,2.94,1.73
+Karnataka,2024,Kharif,Maize,662.0,30.6,86.0,74.0,Traditional,4.39,3.99
+Punjab,2020,Kharif,Rice,701.0,31.4,217.0,52.0,Traditional,1.63,4.8
+Andhra Pradesh,2024,Kharif,Rice,1215.0,27.8,122.0,37.0,Hybrid,2.49,5.94
+Maharashtra,2020,Kharif,Rice,1637.0,29.7,183.0,38.0,Traditional,6.57,4.61
+Maharashtra,2015,Kharif,Rice,1226.0,23.2,62.0,22.0,Traditional,2.01,4.03
+Andhra Pradesh,2020,Kharif,Maize,1077.0,31.6,154.0,64.0,Hybrid,0.32,4.77
+Karnataka,2017,Kharif,Cotton,263.0,26.1,73.0,51.0,Hybrid,0.81,1.88
+Maharashtra,2023,Kharif,Maize,722.0,32.4,165.0,48.0,Hybrid,2.0,4.69
+Punjab,2019,Kharif,Rice,1061.0,27.2,157.0,23.0,Traditional,1.18,4.41
+Karnataka,2017,Kharif,Rice,1317.0,27.3,149.0,57.0,Hybrid,1.52,5.63
+Maharashtra,2015,Kharif,Maize,557.0,27.4,156.0,60.0,Traditional,2.62,3.88
+Punjab,2023,Kharif,Rice,1312.0,28.0,123.0,11.0,Traditional,3.25,3.98
+Karnataka,2022,Rabi,Chickpea,252.0,21.6,120.0,28.0,Traditional,3.03,1.25
+Maharashtra,2021,Kharif,Rice,1078.0,26.0,85.0,72.0,Traditional,4.43,4.69
+Karnataka,2023,Kharif,Cotton,692.0,29.9,84.0,24.0,Traditional,3.02,1.81
+Andhra Pradesh,2016,Rabi,Wheat,492.0,24.5,145.0,41.0,Traditional,2.75,4.0
+Andhra Pradesh,2019,Kharif,Rice,735.0,28.7,66.0,14.0,Hybrid,4.73,4.36
+Telangana,2021,Kharif,Cotton,475.0,33.3,147.0,40.0,Hybrid,2.09,1.9
+Telangana,2024,Rabi,Wheat,418.0,22.9,117.0,50.0,Traditional,0.84,5.03
+Andhra Pradesh,2024,Rabi,Wheat,377.0,19.0,79.0,24.0,Hybrid,0.51,4.88
+Andhra Pradesh,2017,Kharif,Rice,1497.0,29.2,64.0,44.0,Traditional,0.75,4.16
+Andhra Pradesh,2020,Rabi,Chickpea,420.0,18.7,221.0,57.0,Hybrid,5.94,1.51
+Telangana,2022,Kharif,Cotton,756.0,29.1,86.0,22.0,Hybrid,7.49,1.94
+Punjab,2020,Kharif,Rice,585.0,26.9,64.0,42.0,Hybrid,4.31,4.13
+Karnataka,2023,Kharif,Maize,781.0,32.3,137.0,56.0,Hybrid,1.94,3.7
+Andhra Pradesh,2016,Kharif,Rice,1371.0,26.9,194.0,77.0,Traditional,4.03,5.87
+Punjab,2017,Rabi,Wheat,417.0,21.7,183.0,43.0,Traditional,2.44,5.24
+Andhra Pradesh,2017,Kharif,Cotton,664.0,27.0,76.0,24.0,Hybrid,3.37,2.29
+Maharashtra,2018,Rabi,Wheat,559.0,21.5,132.0,13.0,Traditional,4.17,3.97
+Tamil Nadu,2016,Kharif,Cotton,823.0,27.3,107.0,26.0,Traditional,0.1,1.95
+Maharashtra,2024,Kharif,Cotton,640.0,33.0,61.0,42.0,Traditional,2.03,1.62
+Telangana,2021,Kharif,Cotton,618.0,28.2,142.0,39.0,Traditional,2.13,1.99
+Tamil Nadu,2020,Kharif,Cotton,634.0,29.0,78.0,52.0,Hybrid,1.14,2.83
+Tamil Nadu,2016,Kharif,Maize,1148.0,28.7,97.0,13.0,Traditional,1.35,3.19
+Punjab,2021,Kharif,Rice,1183.0,27.0,180.0,18.0,Hybrid,4.6,5.13
+Telangana,2021,Kharif,Cotton,843.0,25.6,168.0,23.0,Hybrid,3.04,2.32
+Telangana,2020,Kharif,Groundnut,574.0,28.6,88.0,40.0,Traditional,5.72,2.4
+Tamil Nadu,2019,Kharif,Groundnut,876.0,28.1,95.0,37.0,Traditional,1.68,2.14
+Punjab,2023,Kharif,Groundnut,763.0,30.8,143.0,14.0,Traditional,1.37,2.28
+Tamil Nadu,2016,Rabi,Wheat,341.0,22.6,147.0,73.0,Traditional,3.05,4.64
+Tamil Nadu,2017,Kharif,Groundnut,562.0,32.2,145.0,54.0,Traditional,1.41,2.13
+Punjab,2022,Kharif,Cotton,455.0,29.7,99.0,30.0,Traditional,2.71,1.77
+Karnataka,2023,Rabi,Chickpea,591.0,18.5,29.0,78.0,Hybrid,0.53,1.7
+Tamil Nadu,2015,Kharif,Cotton,551.0,29.8,127.0,38.0,Traditional,1.48,1.84
+Tamil Nadu,2015,Rabi,Chickpea,399.0,20.1,99.0,59.0,Traditional,1.39,1.48
+Telangana,2021,Kharif,Cotton,799.0,27.9,134.0,16.0,Hybrid,1.49,2.75
+Andhra Pradesh,2024,Kharif,Cotton,325.0,29.3,173.0,88.0,Hybrid,1.53,2.68
+Andhra Pradesh,2022,Rabi,Chickpea,502.0,22.0,62.0,80.0,Hybrid,1.66,1.58
+Maharashtra,2022,Rabi,Chickpea,320.0,24.2,140.0,40.0,Traditional,1.59,1.34
+Karnataka,2024,Rabi,Chickpea,586.0,21.6,153.0,8.0,Traditional,1.12,1.2
+Tamil Nadu,2023,Kharif,Cotton,413.0,26.7,102.0,56.0,Hybrid,0.98,2.0
+Telangana,2024,Kharif,Cotton,700.0,30.2,133.0,30.0,Traditional,2.31,1.88
+Tamil Nadu,2022,Kharif,Groundnut,545.0,27.2,170.0,53.0,Hybrid,4.14,3.0
+Telangana,2020,Rabi,Wheat,312.0,26.0,102.0,11.0,Hybrid,1.26,4.84
+Tamil Nadu,2019,Kharif,Rice,1451.0,26.4,108.0,17.0,Hybrid,1.57,5.81
+Telangana,2018,Rabi,Chickpea,472.0,21.5,59.0,39.0,Traditional,0.83,1.41
+Punjab,2023,Kharif,Cotton,125.0,29.5,207.0,58.0,Traditional,5.21,2.39
+Telangana,2015,Rabi,Wheat,307.0,23.2,96.0,61.0,Hybrid,3.78,4.59
+Andhra Pradesh,2024,Kharif,Maize,373.0,28.6,107.0,12.0,Traditional,0.27,3.57
+Karnataka,2019,Kharif,Maize,831.0,28.8,156.0,41.0,Traditional,4.35,4.52
+Karnataka,2021,Rabi,Wheat,423.0,23.7,61.0,45.0,Traditional,3.34,3.69
+Punjab,2021,Kharif,Cotton,1280.0,31.9,95.0,30.0,Traditional,0.73,1.59
+Punjab,2023,Rabi,Wheat,603.0,18.9,70.0,36.0,Hybrid,2.65,4.74
+Punjab,2020,Kharif,Groundnut,894.0,27.3,162.0,63.0,Hybrid,10.6,2.92
+Punjab,2019,Rabi,Wheat,250.0,24.8,150.0,78.0,Hybrid,3.38,4.73
+Tamil Nadu,2017,Rabi,Wheat,179.0,21.2,167.0,59.0,Traditional,1.66,4.13
+Karnataka,2020,Kharif,Groundnut,470.0,28.5,126.0,27.0,Hybrid,3.01,2.67
+Andhra Pradesh,2021,Rabi,Wheat,451.0,23.8,166.0,68.0,Traditional,0.64,3.26
+Karnataka,2022,Kharif,Rice,1222.0,28.9,92.0,12.0,Hybrid,3.22,4.99
+Andhra Pradesh,2018,Kharif,Maize,242.0,27.6,124.0,33.0,Traditional,0.96,4.23
+Andhra Pradesh,2018,Kharif,Rice,1967.0,29.3,188.0,59.0,Hybrid,1.7,4.47
+Maharashtra,2017,Rabi,Wheat,585.0,23.3,103.0,62.0,Hybrid,6.78,5.29
+Tamil Nadu,2020,Kharif,Groundnut,204.0,31.9,100.0,42.0,Traditional,0.68,1.72
+Maharashtra,2020,Kharif,Cotton,740.0,30.4,65.0,44.0,Traditional,1.91,1.59
+Maharashtra,2015,Kharif,Cotton,566.0,30.0,122.0,50.0,Hybrid,5.57,2.11
+Maharashtra,2022,Kharif,Maize,930.0,30.4,53.0,60.0,Traditional,1.14,3.32
+Tamil Nadu,2023,Rabi,Wheat,381.0,22.4,110.0,15.0,Hybrid,4.64,4.23
+Tamil Nadu,2015,Kharif,Rice,1040.0,29.2,91.0,58.0,Hybrid,2.45,5.37
+Telangana,2023,Rabi,Wheat,402.0,20.1,109.0,47.0,Traditional,4.41,5.12
+Maharashtra,2019,Rabi,Wheat,511.0,19.3,105.0,42.0,Hybrid,1.0,5.38
+Andhra Pradesh,2019,Kharif,Rice,970.0,29.8,202.0,48.0,Traditional,2.77,5.15
+Punjab,2023,Kharif,Groundnut,642.0,30.8,169.0,36.0,Traditional,2.61,1.81
+Maharashtra,2019,Kharif,Rice,1303.0,29.7,88.0,54.0,Hybrid,3.2,4.19
+Punjab,2016,Rabi,Chickpea,307.0,24.0,129.0,53.0,Traditional,2.19,1.47
+Punjab,2024,Kharif,Cotton,647.0,29.8,106.0,66.0,Traditional,4.51,2.03
+Andhra Pradesh,2018,Kharif,Cotton,902.0,28.8,118.0,75.0,Traditional,6.06,2.2
+Maharashtra,2020,Kharif,Cotton,582.0,27.1,94.0,48.0,Traditional,2.61,2.05
+Punjab,2024,Kharif,Maize,465.0,27.4,84.0,46.0,Hybrid,0.98,4.82
+Karnataka,2015,Rabi,Chickpea,406.0,22.4,92.0,9.0,Traditional,2.24,1.51
+Karnataka,2024,Kharif,Cotton,841.0,25.8,124.0,10.0,Traditional,3.7,2.22
+Andhra Pradesh,2021,Kharif,Groundnut,460.0,30.1,171.0,29.0,Hybrid,2.09,2.53
+Punjab,2022,Rabi,Wheat,344.0,23.0,120.0,41.0,Traditional,0.68,3.92
+Karnataka,2016,Kharif,Cotton,928.0,27.2,186.0,76.0,Traditional,3.47,2.38
+Karnataka,2021,Kharif,Groundnut,583.0,28.3,87.0,76.0,Hybrid,11.61,2.67
+Andhra Pradesh,2018,Kharif,Cotton,835.0,29.6,153.0,24.0,Traditional,0.72,2.03
+Karnataka,2022,Kharif,Cotton,1059.0,28.7,54.0,34.0,Traditional,2.3,1.81
+Karnataka,2020,Kharif,Groundnut,784.0,29.2,174.0,63.0,Hybrid,3.87,3.07
+Andhra Pradesh,2021,Kharif,Rice,616.0,30.5,114.0,23.0,Hybrid,4.39,5.37
+Punjab,2016,Rabi,Wheat,476.0,20.9,151.0,86.0,Hybrid,8.01,5.9
+Punjab,2016,Rabi,Chickpea,297.0,21.8,91.0,33.0,Hybrid,1.29,1.57
+Tamil Nadu,2022,Kharif,Maize,738.0,29.3,50.0,78.0,Traditional,3.02,3.89
+Tamil Nadu,2021,Kharif,Rice,1286.0,30.6,157.0,98.0,Traditional,1.43,5.45
+Telangana,2021,Kharif,Cotton,297.0,31.2,142.0,73.0,Hybrid,6.32,2.24
+Maharashtra,2021,Kharif,Cotton,574.0,29.6,179.0,63.0,Traditional,0.7,1.76
+Punjab,2015,Kharif,Groundnut,479.0,27.8,98.0,13.0,Traditional,2.32,2.02
+Maharashtra,2019,Kharif,Groundnut,272.0,26.8,106.0,59.0,Hybrid,2.67,2.22
+Telangana,2020,Rabi,Chickpea,303.0,19.4,100.0,24.0,Traditional,2.26,1.44
+Telangana,2016,Rabi,Wheat,230.0,22.0,129.0,64.0,Traditional,5.3,4.28
+Tamil Nadu,2015,Kharif,Cotton,1002.0,31.3,133.0,46.0,Traditional,1.05,2.05
+Andhra Pradesh,2016,Kharif,Groundnut,748.0,28.5,100.0,9.0,Traditional,4.08,2.36
+Tamil Nadu,2016,Kharif,Groundnut,389.0,26.3,127.0,39.0,Traditional,3.35,2.41
+Andhra Pradesh,2015,Kharif,Maize,829.0,33.5,110.0,70.0,Traditional,2.76,4.19
+Karnataka,2019,Rabi,Wheat,325.0,22.5,101.0,20.0,Hybrid,4.21,5.09
+Andhra Pradesh,2024,Rabi,Chickpea,323.0,21.5,105.0,86.0,Hybrid,2.17,2.17
+Telangana,2018,Kharif,Maize,739.0,25.4,248.0,55.0,Hybrid,1.81,5.37
+Andhra Pradesh,2020,Kharif,Maize,379.0,27.0,105.0,66.0,Traditional,0.95,3.86
+Karnataka,2024,Rabi,Wheat,881.0,22.8,135.0,12.0,Traditional,3.58,2.27
+Karnataka,2022,Kharif,Maize,950.0,23.5,197.0,43.0,Traditional,0.69,3.39
+Karnataka,2024,Kharif,Groundnut,957.0,31.3,83.0,81.0,Hybrid,2.01,2.4
+Tamil Nadu,2024,Kharif,Rice,1370.0,27.0,194.0,52.0,Hybrid,4.26,5.24
+Andhra Pradesh,2023,Kharif,Maize,776.0,26.5,163.0,69.0,Hybrid,1.34,4.96
+Karnataka,2016,Kharif,Groundnut,676.0,26.6,87.0,37.0,Hybrid,1.11,2.74
+Andhra Pradesh,2015,Kharif,Maize,1056.0,32.3,115.0,45.0,Traditional,0.34,3.32
+Andhra Pradesh,2023,Kharif,Rice,1005.0,29.9,92.0,36.0,Traditional,2.38,4.74
+Andhra Pradesh,2016,Kharif,Cotton,802.0,28.1,58.0,51.0,Hybrid,5.51,2.39
+Maharashtra,2017,Rabi,Wheat,729.0,19.4,36.0,75.0,Hybrid,1.97,4.45
+Punjab,2020,Kharif,Rice,949.0,31.8,121.0,21.0,Traditional,2.96,4.46
+Maharashtra,2020,Rabi,Wheat,323.0,21.3,91.0,25.0,Hybrid,3.31,5.38
