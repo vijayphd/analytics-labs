@@ -154,7 +154,7 @@ The A/B test, linear programme and market baskets are generated inside their not
 - Each lab fits a **60 to 90 minute session**: walk through it live, then set the *try next* items as homework.
 - Because the data has documented built-in effects, you can grade answers against a known truth.
 - Fork the repository and swap in your own datasets with the same column names; the notebooks still run.
-- The theory behind the labs is in the free textbooks at [yuvijen.com](https://yuvijen.com): [Business Analytics](https://business-analytics.yuvijen.com/), [Decision Science](https://decision-science.yuvijen.com/), [Business Forecasting with R](https://business-forecasting-with-r.yuvijen.com/), [R Programming](https://r-programming.yuvijen.com/) and [HR Metrics and Analytics](https://hr-metrics-and-analytics.yuvijen.com/).
+- The theory behind the labs is in the free textbooks at [yuvijen.com](https://yuvijen.com): [Decision Science](https://decision-science.yuvijen.com/), [R Programming](https://r-programming.yuvijen.com/) and [HR Metrics and Analytics](https://hr-metrics-and-analytics.yuvijen.com/).
 
 ## Related repositories
 
