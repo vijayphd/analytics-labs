@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Analytics Labs"
+abstract: "26 hands-on business analytics labs in Python and R, built around real decisions: statistics, regression, machine learning, forecasting, optimisation, marketing and research methods."
+authors:
+  - name: "Vijayakumar P"
+    website: "https://vijayphd.com"
+license: MIT
+repository-code: "https://github.com/vijayphd/analytics-labs"
+url: "https://github.com/vijayphd/analytics-labs"
