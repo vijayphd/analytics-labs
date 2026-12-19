@@ -172,4 +172,4 @@ Code is [MIT](LICENSE). Data is [CC BY 4.0](https://github.com/vijayphd/teaching
 
 ---
 
-<sub>Made by [Dr. Vijayakumar P](https://vijayphd.com) · Ph.D. (Management), MBA, UGC JRF · free open textbooks at [yuvijen.com](https://yuvijen.com) · [YouTube](https://www.youtube.com/@Yuvijen) · [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)</sub>
+<sub>Made by [Dr. Vijayakumar P](https://vijayphd.com) · Ph.D. (Management), MBA, UGC JRF · free open textbooks at [yuvijen.com](https://yuvijen.com) · [YouTube](https://www.youtube.com/@profvijayphd) · [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)</sub>
